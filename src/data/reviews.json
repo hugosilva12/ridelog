@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "rev-01",
+  "placeId": "pl-wat-pho",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "A start worthy of a journey",
+  "comment": "I went on foot early in the morning, before the heat. The reclining Buddha is one of those things photos never do justice to, and the mosaic floor is cool on bare feet. The ticket costs 300 baht and includes a bottle of cold water. I left my helmet and gloves in a locker at the entrance.",
+  "photos": [
+   "/photos/thailand-temple/wat-pho-estupas.jpg"
+  ],
+  "visitDate": "2026-11-03",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-julien",
+   "u-ines"
+  ],
+  "createdAt": "2026-11-03T14:40:00Z",
+  "tripEntryId": "e-th-01"
+ },
+ {
+  "id": "rev-02",
+  "placeId": "pl-yaowarat",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Street dinner I will never forget",
+  "comment": "Fried oysters with egg, bird's nest soup and a sugarcane juice that tastes like summer. Walking there at the end of the day is an experience for every sense. For bikers: don't bring the bike, the traffic at night is chaotic and there is no parking.",
+  "photos": [
+   "/photos/thailand-city/chinatown-banguecoque.jpg",
+   "/photos/thailand-food/cozinhar-rua.jpg"
+  ],
+  "visitDate": "2026-11-04",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": false,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 2,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-ethan"
+  ],
+  "createdAt": "2026-11-05T01:10:00Z",
+  "tripEntryId": "e-th-02"
+ },
+ {
+  "id": "rev-03",
+  "placeId": "pl-yaowarat",
+  "authorId": "u-julien",
+  "rating": 4,
+  "title": "Eat well, eat a lot",
+  "comment": "I went in January with my wife. We tried eight dishes in two hours and left happy. It is busy and smoky, but the quality of the stalls is top class. I recommend the oysters from a corner stall with a queue of locals.",
+  "photos": [
+   "/photos/thailand-city/rua-neon-noite.jpg"
+  ],
+  "visitDate": "2026-01-12",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": false,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 2,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-chiara"
+  ],
+  "createdAt": "2026-01-14T09:30:00Z"
+ },
+ {
+  "id": "rev-04",
+  "placeId": "pl-ayutthaya-mahathat",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Roots that embrace the Buddha",
+  "comment": "I arrived mid-afternoon and there were already few people. The Buddha head is in a fenced-off area, but you can stand right next to it and hear the silence. Entry is 50 baht. I left the bike in the shade in a dirt car park, no problems.",
+  "photos": [
+   "/photos/thailand-temple/ayutthaya-ruinas-arvores.jpg",
+   "/photos/thailand-temple/ayutthaya-buda-caido.jpg"
+  ],
+  "visitDate": "2026-11-05",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ines",
+   "u-ethan",
+   "u-klaus",
+   "u-rafael",
+   "u-james"
+  ],
+  "createdAt": "2026-11-05T13:55:00Z",
+  "tripEntryId": "e-th-03"
+ },
+ {
+  "id": "rev-05",
+  "placeId": "pl-ayutthaya-mahathat",
+  "authorId": "u-chiara",
+  "rating": 5,
+  "title": "Light and brick",
+  "comment": "I spent a whole afternoon with an 85 mm lens trying to get the Buddha head to show me its best angle. The late afternoon light is magical. Bring repellent, the mosquitoes there are relentless.",
+  "photos": [
+   "/photos/thailand-temple/ayutthaya-templos-tijolo.jpg"
+  ],
+  "visitDate": "2025-12-10",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-ines",
+   "u-alvaro",
+   "u-liam"
+  ],
+  "createdAt": "2025-12-12T15:00:00Z"
+ },
+ {
+  "id": "rev-06",
+  "placeId": "pl-chaiwatthanaram",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "The best sunset in Ayutthaya",
+  "comment": "I came back on purpose at the end of the day to watch the sun cross the towers. The colours go from gold to pink in twenty minutes. There is a fried fish stall at the exit for 60 baht that tastes great.",
+  "photos": [
+   "/photos/thailand-temple/ayutthaya-torre.jpg",
+   "/photos/thailand-temple/templo-dourado-por-do-sol.jpg"
+  ],
+  "visitDate": "2026-11-06",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-ines",
+   "u-lucia",
+   "u-klaus",
+   "u-anouk"
+  ],
+  "createdAt": "2026-11-06T13:20:00Z",
+  "tripEntryId": "e-th-04"
+ },
+ {
+  "id": "rev-07",
+  "placeId": "pl-nakhon-sawan-rio",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Lunch by the river, at 35 degrees",
+  "comment": "I arrived drenched in sweat from Hwy 32 and found shade with a fan. I ordered fried rice with egg (70 baht) and an iced tea. Nothing special gastronomically, but the view over the river saved the day.",
+  "photos": [
+   "/photos/thailand-food/arroz-frito-ovo.jpg"
+  ],
+  "visitDate": "2026-11-07",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-liam",
+   "u-ines",
+   "u-julien",
+   "u-rafael",
+   "u-lucia",
+   "u-james"
+  ],
+  "createdAt": "2026-11-07T11:00:00Z",
+  "tripEntryId": "e-th-05"
+ },
+ {
+  "id": "rev-08",
+  "placeId": "pl-kamphaeng-guesthouse",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Simple, clean and with a cat",
+  "comment": "350 baht a night with a fan, private bathroom and slow wi-fi. The kind owner kept the bike in the closed courtyard. The cat is optional but included.",
+  "photos": [
+   "/photos/camp-hotel/cama-quarto.jpg"
+  ],
+  "visitDate": "2026-11-07",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-chiara",
+   "u-julien",
+   "u-rafael",
+   "u-liam"
+  ],
+  "createdAt": "2026-11-08T03:00:00Z",
+  "tripEntryId": "e-th-06"
+ },
+ {
+  "id": "rev-09",
+  "placeId": "pl-sukhothai-park",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "A park with no rush",
+  "comment": "Bicycle hire for 30 baht, entry 100 baht. I pedalled for two hours among lotus ponds and temples. Flat, shaded paths. The best thing is to arrive early and stay until sunset.",
+  "photos": [
+   "/photos/thailand-temple/sukhothai-torres.jpg",
+   "/photos/thailand-temple/sukhothai-buda.jpg"
+  ],
+  "visitDate": "2026-11-08",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-liam"
+  ],
+  "createdAt": "2026-11-08T14:15:00Z",
+  "tripEntryId": "e-th-07"
+ },
+ {
+  "id": "rev-10",
+  "placeId": "pl-sukhothai-park",
+  "authorId": "u-klaus",
+  "rating": 5,
+  "title": "History at an easy pace",
+  "comment": "I have already visited Ayutthaya and Angkor, but Sukhothai has a special harmony. I did the circuit by bicycle on a day of light rain and did not regret it. Hotel with motorbike parking 200 m away.",
+  "photos": [
+   "/photos/thailand-temple/sukhothai-buda.jpg"
+  ],
+  "visitDate": "2025-02-18",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ethan",
+   "u-lucia",
+   "u-ines"
+  ],
+  "createdAt": "2025-02-20T10:10:00Z"
+ },
+ {
+  "id": "rev-11",
+  "placeId": "pl-wat-si-chum",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Getting up early pays off",
+  "comment": "I arrived at 6:30 and it was almost empty. The Buddha is immense, the wall almost embraces it and the light comes in from above. Complete silence, I only heard birds. Entry is included in the general ticket.",
+  "photos": [
+   "/photos/thailand-temple/sukhothai-buda.jpg"
+  ],
+  "visitDate": "2026-11-09",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-liam",
+   "u-klaus",
+   "u-anouk",
+   "u-lucia",
+   "u-chiara"
+  ],
+  "createdAt": "2026-11-09T01:20:00Z",
+  "tripEntryId": "e-th-08"
+ },
+ {
+  "id": "rev-12",
+  "placeId": "pl-cm-hostel",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Hostel with atmosphere and parking",
+  "comment": "Clean bunk beds, air conditioning, a garden and a shared kitchen. Covered parking right at the door for bikes. 280 baht a night in the dorm. Street noise until 11 pm, nothing serious.",
+  "photos": [
+   "/photos/camp-hotel/beliche-hostel.jpg"
+  ],
+  "visitDate": "2026-11-11",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-lucia",
+   "u-liam",
+   "u-ines",
+   "u-klaus",
+   "u-james",
+   "u-anouk"
+  ],
+  "createdAt": "2026-11-12T08:00:00Z",
+  "tripEntryId": "e-th-10"
+ },
+ {
+  "id": "rev-13",
+  "placeId": "pl-nimman-garage",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "A mechanic you can trust in Chiang Mai",
+  "comment": "Oil change, chain tensioned and new front pads in 3 hours for 1,150 baht. Khun Somchai explained everything to me and gave back the old parts so I could see them. I went back for a check before leaving town.",
+  "photos": [
+   "/photos/workshop-fuel/mota-em-reparacao.jpg",
+   "/photos/workshop-fuel/reparacao-oficina.jpg"
+  ],
+  "visitDate": "2026-11-12",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-anouk",
+   "u-james",
+   "u-ethan",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-11-12T10:30:00Z",
+  "tripEntryId": "e-th-11"
+ },
+ {
+  "id": "rev-14",
+  "placeId": "pl-nimman-garage",
+  "authorId": "u-chiara",
+  "rating": 4,
+  "title": "Good service, waiting lists",
+  "comment": "I took the Himalayan in for a brake pad service. They were quick but only have space with a booking. The price is reasonable and they speak enough English.",
+  "photos": [
+   "/photos/workshop-fuel/mecanico-garagem.jpg"
+  ],
+  "visitDate": "2025-12-22",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-lucia",
+   "u-rafael"
+  ],
+  "createdAt": "2025-12-23T08:30:00Z"
+ },
+ {
+  "id": "rev-15",
+  "placeId": "pl-doi-suthep",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Ride up, walk down with a light soul",
+  "comment": "The road up to the temple is wide and in good condition. Motorbike parking is free. 306 steps or a funicular for 50 baht, I chose the steps. Lots of people at the end of the day, go early.",
+  "photos": [
+   "/photos/thailand-temple/templo-reflexo.jpg"
+  ],
+  "visitDate": "2026-11-13",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 5,
+   "difficulty": 2,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-liam"
+  ],
+  "createdAt": "2026-11-13T15:30:00Z",
+  "tripEntryId": "e-th-12"
+ },
+ {
+  "id": "rev-16",
+  "placeId": "pl-soppong-khaosoi",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "The khao soi of my life",
+  "comment": "Roadside eatery, plastic tables and a lady who has been stirring the curry since five in the morning. Chicken khao soi for 60 baht, spicy to taste. I stayed for a second bowl.",
+  "photos": [
+   "/photos/thailand-food/khao-soi-tigela.jpg"
+  ],
+  "visitDate": "2026-11-16",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-ethan",
+   "u-james",
+   "u-anouk"
+  ],
+  "createdAt": "2026-11-16T07:00:00Z",
+  "tripEntryId": "e-th-16"
+ },
+ {
+  "id": "rev-17",
+  "placeId": "pl-soppong-khaosoi",
+  "authorId": "u-liam",
+  "rating": 5,
+  "title": "Perfect pit stop on the loop",
+  "comment": "I stopped here halfway round the Mae Hong Son loop in February. Creamy curry and crispy noodles, 60 baht. I recommend asking for the marinated egg.",
+  "photos": [
+   "/photos/thailand-food/caril-tailandes.jpg"
+  ],
+  "visitDate": "2026-02-09",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-klaus",
+   "u-ines",
+   "u-james",
+   "u-ethan",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-02-10T09:00:00Z"
+ },
+ {
+  "id": "rev-18",
+  "placeId": "pl-mae-malai-fuel",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Last fuel station before the challenge",
+  "comment": "95 petrol at 41 baht a litre, clean toilet and iced coffee with condensed milk. Good shade for the bike. I filled the tank to the brim before the curves.",
+  "photos": [
+   "/photos/workshop-fuel/mota-vermelha-bomba.jpg"
+  ],
+  "visitDate": "2026-11-14",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-anouk",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-11-14T03:20:00Z",
+  "tripEntryId": "e-th-13"
+ },
+ {
+  "id": "rev-19",
+  "placeId": "pl-hwy1095",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "762 curves and a permanent smile",
+  "comment": "Good tarmac, few people on the bends in the morning and dense forest on both sides. Overtaking minibuses needs attention. Stopping at the viewpoints every 20 curves is worth it. Fog until 9 am.",
+  "photos": [
+   "/photos/thailand-road/estrada-montanha-vista.jpg",
+   "/photos/thailand-road/curva-sinal-amarelo.jpg"
+  ],
+  "visitDate": "2026-11-14",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-ines",
+   "u-lucia",
+   "u-anouk"
+  ],
+  "createdAt": "2026-11-14T10:40:00Z",
+  "tripEntryId": "e-th-14"
+ },
+ {
+  "id": "rev-20",
+  "placeId": "pl-hwy1095",
+  "authorId": "u-julien",
+  "rating": 5,
+  "title": "For lovers of bends",
+  "comment": "The perfect road for a DesertX: fast curves, rays of sunlight through the treetops. Watch out for minibuses swinging wide on the bends. I stopped at kilometre 41 for a coffee.",
+  "photos": [
+   "/photos/thailand-road/aerea-estrada-floresta.jpg"
+  ],
+  "visitDate": "2026-01-18",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-chiara",
+   "u-liam",
+   "u-james"
+  ],
+  "createdAt": "2026-01-20T12:00:00Z"
+ },
+ {
+  "id": "rev-21",
+  "placeId": "pl-hwy1095",
+  "authorId": "u-liam",
+  "rating": 4,
+  "title": "Very good, but busy",
+  "comment": "In February I hit a lot of tourist traffic on scooters. The curves are fantastic, but you need patience. The Versys loved it.",
+  "photos": [
+   "/photos/thailand-road/curva-arvores.jpg"
+  ],
+  "visitDate": "2026-02-07",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-ines",
+   "u-ethan",
+   "u-klaus",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-02-08T10:00:00Z"
+ },
+ {
+  "id": "rev-22",
+  "placeId": "pl-pai-canyon",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Earth ridges at sunset",
+  "comment": "Arriving at 5 pm and watching the sun go down over the ridges is a reward for the 762 curves. The path has narrow sections, two metres wide, with a drop. Wear shoes with grip, not flip-flops.",
+  "photos": [
+   "/photos/thailand-road/aerea-colinas-verdes.jpg"
+  ],
+  "visitDate": "2026-11-14",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": false,
+   "offroadAccess": true,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-rafael",
+   "u-lucia",
+   "u-ines",
+   "u-chiara",
+   "u-anouk",
+   "u-james"
+  ],
+  "createdAt": "2026-11-14T13:00:00Z",
+  "tripEntryId": "e-th-14"
+ },
+ {
+  "id": "rev-23",
+  "placeId": "pl-mae-yen",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Early, cold and very calm",
+  "comment": "353 steps at sunrise, with dogs keeping me company. The view over the misty Pai valley is truly special. Free motorbike parking at the foot of the stairs.",
+  "photos": [
+   "/photos/thailand-road/aldeia-aerea.jpg"
+  ],
+  "visitDate": "2026-11-15",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-james",
+   "u-chiara",
+   "u-julien",
+   "u-anouk",
+   "u-ines",
+   "u-klaus"
+  ],
+  "createdAt": "2026-11-15T01:40:00Z",
+  "tripEntryId": "e-th-15"
+ },
+ {
+  "id": "rev-24",
+  "placeId": "pl-doi-kong-mu",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Fog sliding down the valley",
+  "comment": "I climbed at 5:40, dark and cold. Well worth it: fog filling the valley and the white temple glowing. Hot tea from the lady at the top for 20 baht.",
+  "photos": [
+   "/photos/thailand-road/relvado-montanha.jpg"
+  ],
+  "visitDate": "2026-11-17",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-liam",
+   "u-lucia"
+  ],
+  "createdAt": "2026-11-17T01:10:00Z",
+  "tripEntryId": "e-th-18"
+ },
+ {
+  "id": "rev-25",
+  "placeId": "pl-mae-sariang-river",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "River, balcony and mosquitoes",
+  "comment": "Wooden room for 500 baht, breakfast of rice with egg. The view of the Moei at the end of the day is lovely. Merciless mosquitoes, use repellent.",
+  "photos": [
+   "/photos/camp-hotel/dormitorio-luz.jpg"
+  ],
+  "visitDate": "2026-11-18",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-ines",
+   "u-klaus",
+   "u-chiara",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-11-18T14:00:00Z",
+  "tripEntryId": "e-th-19"
+ },
+ {
+  "id": "rev-26",
+  "placeId": "pl-doi-inthanon",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "9 degrees at the summit and lots of fog",
+  "comment": "The climb is gentle up to 1,800 m, then it is cold and damp. You pay 20 baht per bike at the gate. At the summit I wore a down jacket and gloves. Waterfalls along the road: Wachirathan and Siriphum.",
+  "photos": [
+   "/photos/thailand-jungle/cascata-grande.jpg",
+   "/photos/thailand-jungle/nevoeiro-arvores.jpg"
+  ],
+  "visitDate": "2026-11-20",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-klaus",
+   "u-julien",
+   "u-liam",
+   "u-james",
+   "u-ines",
+   "u-lucia"
+  ],
+  "createdAt": "2026-11-20T08:20:00Z",
+  "tripEntryId": "e-th-21"
+ },
+ {
+  "id": "rev-27",
+  "placeId": "pl-doi-inthanon",
+  "authorId": "u-chiara",
+  "rating": 5,
+  "title": "Fog and moss, happy photographers",
+  "comment": "I spent the morning on the Ang Ka and Kew Mae Pan trails. The fog made the trees look like paper. Bring a waterproof, even in the dry season.",
+  "photos": [
+   "/photos/thailand-jungle/nevoeiro-arvores.jpg"
+  ],
+  "visitDate": "2025-12-18",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-ethan",
+   "u-klaus",
+   "u-lucia"
+  ],
+  "createdAt": "2025-12-19T11:00:00Z"
+ },
+ {
+  "id": "rev-28",
+  "placeId": "pl-white-temple",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Crazy white art",
+  "comment": "Entry 100 baht for foreigners. I arrived early and wandered without a crowd. The details of the sculptures, somewhere between sacred and pop, are surprising. No shorts or bare shoulders.",
+  "photos": [
+   "/photos/thailand-temple/templo-branco-dragao.jpg",
+   "/photos/thailand-temple/templo-branco-detalhes.jpg"
+  ],
+  "visitDate": "2026-11-24",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 5,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ethan",
+   "u-chiara",
+   "u-julien",
+   "u-anouk"
+  ],
+  "createdAt": "2026-11-24T04:00:00Z",
+  "tripEntryId": "e-th-23"
+ },
+ {
+  "id": "rev-29",
+  "placeId": "pl-white-temple",
+  "authorId": "u-ines",
+  "rating": 3,
+  "title": "Beautiful, but swarming with tourists",
+  "comment": "I went at 11 am, the worst time. Loads of coaches, shoving and selfie sticks. The temple is lovely, but I only truly enjoyed it when I found an empty angle. Go early.",
+  "photos": [
+   "/photos/thailand-temple/chiang-mai-templo-branco.jpg"
+  ],
+  "visitDate": "2026-01-06",
+  "priceLevel": 2,
+  "recommended": false,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-julien",
+   "u-klaus",
+   "u-alvaro",
+   "u-lucia",
+   "u-james",
+   "u-rafael"
+  ],
+  "createdAt": "2026-01-08T09:00:00Z"
+ },
+ {
+  "id": "rev-30",
+  "placeId": "pl-mae-salong",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Tea and tight bends",
+  "comment": "A technical climb with very tight bends and immaculate tarmac. I stopped at a tea house to taste oolong and eat Yunnan noodles. The 5 pm chill caught me unprepared.",
+  "photos": [
+   "/photos/thailand-road/aerea-colinas-verdes.jpg"
+  ],
+  "visitDate": "2026-11-26",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-rafael",
+   "u-klaus"
+  ],
+  "createdAt": "2026-11-26T09:00:00Z",
+  "tripEntryId": "e-th-24"
+ },
+ {
+  "id": "rev-31",
+  "placeId": "pl-phitsanulok-market",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Morning glory on fire",
+  "comment": "I had dinner by the river in a floating restaurant: flaming morning glory, grilled fish and rice for 140 baht. Quick service, local atmosphere. Makeshift parking but safe.",
+  "photos": [
+   "/photos/thailand-food/barraca-noturna.jpg"
+  ],
+  "visitDate": "2026-11-28",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-james"
+  ],
+  "createdAt": "2026-11-29T01:00:00Z",
+  "tripEntryId": "e-th-25"
+ },
+ {
+  "id": "rev-32",
+  "placeId": "pl-chatuchak-garage",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "New tyres without the wait",
+  "comment": "They had the Dunlops I wanted and fitted them in two hours. They also changed the air filter. I would rather pay more for service than put up with slow bureaucracy, but this was fair: 3,400 baht all included.",
+  "photos": [
+   "/photos/workshop-fuel/reparacao-motor.jpg"
+  ],
+  "visitDate": "2026-11-30",
+  "priceLevel": 3,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-chiara",
+   "u-liam",
+   "u-ines",
+   "u-lucia"
+  ],
+  "createdAt": "2026-11-30T09:00:00Z",
+  "tripEntryId": "e-th-26"
+ },
+ {
+  "id": "rev-33",
+  "placeId": "pl-hua-hin-beach",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Warm sea, plastic chairs",
+  "comment": "Long, flat beach, ideal for sunset. I walked with the water up to my knees and saw horses galloping. More commercial than I expected, but pleasant.",
+  "photos": [
+   "/photos/thailand-beach/praia-do-alto.jpg"
+  ],
+  "visitDate": "2026-12-02",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-ethan",
+   "u-anouk",
+   "u-liam",
+   "u-alvaro"
+  ],
+  "createdAt": "2026-12-02T14:10:00Z",
+  "tripEntryId": "e-th-27"
+ },
+ {
+  "id": "rev-34",
+  "placeId": "pl-khao-sok",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Forest and emerald lake",
+  "comment": "Kayak trip on Cheow Lan lake, with karsts, monkeys and silence. I slept in a floating house for 700 baht with dinner. Access is by a good road, but the last few hundred metres are dirt.",
+  "photos": [
+   "/photos/thailand-beach/karsts-praia.jpg",
+   "/photos/thailand-jungle/cascata-selva.jpg"
+  ],
+  "visitDate": "2026-12-05",
+  "priceLevel": 3,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": true,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ethan",
+   "u-liam",
+   "u-ines",
+   "u-james",
+   "u-julien",
+   "u-anouk"
+  ],
+  "createdAt": "2026-12-06T04:00:00Z",
+  "tripEntryId": "e-th-29"
+ },
+ {
+  "id": "rev-35",
+  "placeId": "pl-khao-sok",
+  "authorId": "u-ethan",
+  "rating": 5,
+  "title": "The jungle I will never forget",
+  "comment": "I did two days of hiking and kayaking. I saw a gibbon and a hornbill. The floating cabin was the best place I have ever slept. Bring repellent and light clothing.",
+  "photos": [
+   "/photos/camp-hotel/tendas-agua.jpg"
+  ],
+  "visitDate": "2026-02-20",
+  "priceLevel": 3,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": true,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-anouk",
+   "u-rafael",
+   "u-liam",
+   "u-james",
+   "u-sean"
+  ],
+  "createdAt": "2026-02-23T07:00:00Z"
+ },
+ {
+  "id": "rev-36",
+  "placeId": "pl-phuket-old-town",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Neighbourhood mee hokkien",
+  "comment": "Old wooden house, ceiling fans and an enormous plate of thick noodles with prawn, squid and dark sauce, 120 baht. They close at 9 pm, so turn up early.",
+  "photos": [
+   "/photos/thailand-food/noodles-ovo.jpg"
+  ],
+  "visitDate": "2026-12-08",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": false,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-rafael",
+   "u-julien",
+   "u-ines",
+   "u-klaus"
+  ],
+  "createdAt": "2026-12-08T15:30:00Z",
+  "tripEntryId": "e-th-30"
+ },
+ {
+  "id": "rev-37",
+  "placeId": "pl-promthep",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "Memorable sunset",
+  "comment": "I went up at 5 pm and there was already a sea of people, but the place is big enough. Free motorbike parking. Fishing boats about to merge with the horizon. Bring a jacket for the wind.",
+  "photos": [
+   "/photos/thailand-beach/mar-dia.jpg"
+  ],
+  "visitDate": "2026-12-10",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-klaus"
+  ],
+  "createdAt": "2026-12-10T12:00:00Z",
+  "tripEntryId": "e-th-31"
+ },
+ {
+  "id": "rev-38",
+  "placeId": "pl-ao-nang-cafe",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Mango sticky rice with a view",
+  "comment": "Cafe with wooden tables on the sand, stable wi-fi and mango sticky rice for 120 baht. Touristy, of course, but well done. Good shade for the bike.",
+  "photos": [
+   "/photos/thailand-beach/barcos-madeira.jpg"
+  ],
+  "visitDate": "2026-12-14",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-lucia",
+   "u-anouk",
+   "u-ines"
+  ],
+  "createdAt": "2026-12-14T11:00:00Z",
+  "tripEntryId": "e-th-32"
+ },
+ {
+  "id": "rev-39",
+  "placeId": "pl-tiger-cave",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "1,237 steps that hurt and pay off",
+  "comment": "I climbed at 7:30 in the heat, with water in my backpack and monkeys eyeing my snack. At the top, the golden Buddha and a 360-degree view. With wobbly legs, I went down slowly. Free entry.",
+  "photos": [
+   "/photos/thailand-beach/ilha-vista-aerea.jpg"
+  ],
+  "visitDate": "2026-12-19",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ines"
+  ],
+  "createdAt": "2026-12-19T04:20:00Z",
+  "tripEntryId": "e-th-33"
+ },
+ {
+  "id": "rev-40",
+  "placeId": "pl-krabi-pier",
+  "authorId": "u-sean",
+  "rating": 4,
+  "title": "Quiet end of the afternoon",
+  "comment": "Wooden cafe on the pier with a view of the boats. I sat for an hour watching the day fade and thinking about the journey home. Iced coffee for 60 baht.",
+  "photos": [
+   "/photos/thailand-beach/longtail-ancorados.jpg"
+  ],
+  "visitDate": "2026-12-22",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-alvaro",
+   "u-ethan",
+   "u-lucia",
+   "u-anouk",
+   "u-chiara"
+  ],
+  "createdAt": "2026-12-22T12:00:00Z",
+  "tripEntryId": "e-th-34"
+ },
+ {
+  "id": "rev-41",
+  "placeId": "pl-pai-cafe",
+  "authorId": "u-chiara",
+  "rating": 4,
+  "title": "Proper espresso and perfect light",
+  "comment": "I spent three mornings here editing photos. The coffee is very good, the banana cake is addictive and the owner keeps bikes at the back. Good internet.",
+  "photos": [
+   "/photos/thailand-food/barraca-cozinheiro.jpg"
+  ],
+  "visitDate": "2025-12-28",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 3
+  },
+  "helpfulBy": [
+   "u-ines"
+  ],
+  "createdAt": "2025-12-30T08:00:00Z"
+ },
+ {
+  "id": "rev-42",
+  "placeId": "pl-n222",
+  "authorId": "u-sean",
+  "rating": 5,
+  "title": "The most beautiful road in the country",
+  "comment": "Terraced vineyards and a green river, smooth tarmac and generous curves. I stopped at two wine estates to taste wine. Bring time and the will to stop; going through at 80 km/h is a crime.",
+  "photos": [
+   "/photos/europe-road/portugal-estrada-curva.jpg"
+  ],
+  "visitDate": "2025-06-15",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-liam",
+   "u-julien"
+  ],
+  "createdAt": "2025-06-16T09:00:00Z",
+  "tripEntryId": "e-pt-02"
+ },
+ {
+  "id": "rev-43",
+  "placeId": "pl-stelvio",
+  "authorId": "u-ines",
+  "rating": 5,
+  "title": "Forty-eight curves of glory",
+  "comment": "I left at 7 am to avoid the crowds and got the pass almost empty. The hairpins demand technique and a good clutch. At the summit, cafes packed with bikes. Bring layers, it is 8 degrees.",
+  "photos": [
+   "/photos/europe-road/alpes-picos.jpg"
+  ],
+  "visitDate": "2026-07-10",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 4,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-rafael",
+   "u-chiara"
+  ],
+  "createdAt": "2026-07-11T08:00:00Z",
+  "tripEntryId": "e-dolomitas-03"
+ },
+ {
+  "id": "rev-44",
+  "placeId": "pl-tizi-tichka",
+  "authorId": "u-lucia",
+  "rating": 4,
+  "title": "Beautiful pass, uneven tarmac",
+  "comment": "Incredible views of the High Atlas, but watch out for potholes, slow lorries and blind bends. The cafe at the top has good mint tea and reasonable prices.",
+  "photos": [
+   "/photos/europe-road/marrocos-estrada-sol.jpg"
+  ],
+  "visitDate": "2026-03-13",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 3,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-liam",
+   "u-anouk",
+   "u-james"
+  ],
+  "createdAt": "2026-03-14T10:00:00Z",
+  "tripEntryId": "e-marrocos-03"
+ },
+ {
+  "id": "rev-45",
+  "placeId": "pl-skogafoss",
+  "authorId": "u-anouk",
+  "rating": 5,
+  "title": "Rainbow at any time",
+  "comment": "I arrived in the morning in the rain and stayed until the afternoon in the sun. The rainbow in the curtain of water is permanent. Cafe next door with lamb soup at an Icelandic price (expensive).",
+  "photos": [
+   "/photos/world/islandia-campo-montanha.jpg"
+  ],
+  "visitDate": "2026-08-11",
+  "priceLevel": 3,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 5,
+   "difficulty": 1,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-ines"
+  ],
+  "createdAt": "2026-08-12T09:00:00Z",
+  "tripEntryId": "e-islandia-04"
+ },
+ {
+  "id": "rev-46",
+  "placeId": "pl-kuang-si",
+  "authorId": "u-chiara",
+  "rating": 5,
+  "title": "Turquoise water and silence",
+  "comment": "I arrived at 8 am and had the pools to myself for twenty minutes. Icy swim, photogenic waterfall and a bear sanctuary on the way. Entry 55,000 kip.",
+  "photos": [
+   "/photos/world/laos-aldeia-rio.jpg"
+  ],
+  "visitDate": "2026-12-08",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 5
+  },
+  "helpfulBy": [
+   "u-james",
+   "u-rafael",
+   "u-liam",
+   "u-klaus"
+  ],
+  "createdAt": "2026-12-09T05:00:00Z",
+  "tripEntryId": "e-laos-04"
+ },
+ {
+  "id": "rev-47",
+  "placeId": "pl-wat-pho",
+  "authorId": "u-klaus",
+  "rating": 4,
+  "title": "Crowded temple, but worth it",
+  "comment": "I visited in blistering heat. The Buddha is monumental. I prefer ruins, but I admit this is a marvel. Come early or at the end of the afternoon.",
+  "photos": [
+   "/photos/thailand-temple/wat-pho-estupas.jpg"
+  ],
+  "visitDate": "2025-01-30",
+  "priceLevel": 2,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": false,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-lucia"
+  ],
+  "createdAt": "2025-02-01T10:00:00Z"
+ },
+ {
+  "id": "rev-48",
+  "placeId": "pl-ao-nang-cafe",
+  "authorId": "u-rafael",
+  "rating": 3,
+  "title": "Pretty, but too touristy",
+  "comment": "I went in March. The cafe is friendly but the prices are higher than in the rest of Krabi. The view of the longtails makes up for it, and the mango sticky rice is good.",
+  "photos": [
+   "/photos/thailand-beach/longtail-areia.jpg"
+  ],
+  "visitDate": "2026-03-22",
+  "priceLevel": 3,
+  "recommended": true,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": false,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-chiara"
+  ],
+  "createdAt": "2026-03-24T07:00:00Z"
+ },
+ {
+  "id": "rev-49",
+  "placeId": "pl-chatuchak-garage",
+  "authorId": "u-alvaro",
+  "rating": 2,
+  "title": "They took a long time",
+  "comment": "I had a simple service and they took almost a day. The work was done well, but the mechanic never knew what I had asked for. Lacks organisation. Reasonable price.",
+  "photos": [
+   "/photos/workshop-fuel/mota-garagem-maquina.jpg"
+  ],
+  "visitDate": "2026-04-20",
+  "priceLevel": 2,
+  "recommended": false,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 3,
+   "difficulty": 1,
+   "scenic": 2
+  },
+  "helpfulBy": [
+   "u-chiara",
+   "u-james",
+   "u-lucia",
+   "u-sean",
+   "u-ines",
+   "u-rafael"
+  ],
+  "createdAt": "2026-04-21T09:00:00Z"
+ },
+ {
+  "id": "rev-50",
+  "placeId": "pl-promthep",
+  "authorId": "u-james",
+  "rating": 3,
+  "title": "Very crowded at the end of the day",
+  "comment": "Beautiful sunset but the viewpoint is overrun with tourist coaches. In three minutes I found a spot for the bike and just as many for the photo. Arrive 1 hour early.",
+  "photos": [
+   "/photos/thailand-beach/barcos-ilha-pedra.jpg"
+  ],
+  "visitDate": "2026-01-27",
+  "priceLevel": 1,
+  "recommended": false,
+  "bikerFriendly": false,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": false,
+   "roadQuality": 4,
+   "difficulty": 2,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-lucia",
+   "u-ethan",
+   "u-sean"
+  ],
+  "createdAt": "2026-01-28T09:00:00Z"
+ },
+ {
+  "id": "rev-51",
+  "placeId": "pl-chong-kham",
+  "authorId": "u-sean",
+  "tripEntryId": "e-th-17",
+  "rating": 4,
+  "title": "Calm lake at dusk",
+  "comment": "A walk around the lake at the end of the day, with the Burmese temples lit up and the water like a mirror. There are food stalls at 40 baht along the shore. Everything is five minutes' walk from any central hotel.",
+  "photos": [
+   "/photos/thailand-temple/edificio-branco-agua.jpg"
+  ],
+  "visitDate": "2026-11-16",
+  "priceLevel": 1,
+  "recommended": true,
+  "bikerFriendly": true,
+  "features": {
+   "secureParking": true,
+   "pavedAccess": true,
+   "offroadAccess": false,
+   "gearSpace": true,
+   "roadQuality": 4,
+   "difficulty": 1,
+   "scenic": 4
+  },
+  "helpfulBy": [
+   "u-klaus",
+   "u-chiara"
+  ],
+  "createdAt": "2026-11-16T15:00:00Z"
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "id": "m-01",
+  "fromId": "u-james",
+  "toId": "u-ines",
+  "text": "Inês, I've been reading your Dolomites report. Did Dona Greta handle the Stelvio well?",
+  "createdAt": "2026-10-10T20:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-02",
+  "fromId": "u-ines",
+  "toId": "u-james",
+  "text": "She handled it better than I did! I went up at 7am to avoid the crowds. If you go next year, set off early.",
+  "createdAt": "2026-10-10T21:15:00Z",
+  "read": true
+ },
+ {
+  "id": "m-03",
+  "fromId": "u-klaus",
+  "toId": "u-sean",
+  "text": "Sean, I heard you're starting the trip in Bangkok. Good luck. A tip from an old sea dog: always carry a copy of your insurance and bike documents, on paper and on your phone.",
+  "createdAt": "2026-11-02T08:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-04",
+  "fromId": "u-sean",
+  "toId": "u-klaus",
+  "text": "Thanks, Klaus. I already have everything in duplicate. The bike is a second-hand Honda CRF300L, I'll see how it behaves.",
+  "createdAt": "2026-11-02T09:30:00Z",
+  "read": true
+ },
+ {
+  "id": "m-05",
+  "fromId": "u-klaus",
+  "toId": "u-sean",
+  "text": "Good choice, light and easy to repair. The Japanese learned from our German headaches.",
+  "createdAt": "2026-11-02T10:10:00Z",
+  "read": true
+ },
+ {
+  "id": "m-06",
+  "fromId": "u-sean",
+  "toId": "u-chiara",
+  "text": "Hi Chiara! I saw you're in Laos in December. I've been in Thailand since the 3rd, in Sukhothai today. If you pass near Chiang Mai or Pai, let me know.",
+  "createdAt": "2026-11-09T12:20:00Z",
+  "read": true
+ },
+ {
+  "id": "m-07",
+  "fromId": "u-chiara",
+  "toId": "u-sean",
+  "text": "Ciao Sean! Thanks for the heads-up. I only head to Laos on 1 December, but I was in Chiang Mai at the end of last year. One tip: Hwy 1095 early in the morning, before 9am. It's a different road.",
+  "createdAt": "2026-11-09T15:05:00Z",
+  "read": true
+ },
+ {
+  "id": "m-08",
+  "fromId": "u-sean",
+  "toId": "u-chiara",
+  "text": "Already did that! I left Chiang Mai at 8:30, dreamy fog and almost no traffic. What's your favourite café in Pai?",
+  "createdAt": "2026-11-09T16:40:00Z",
+  "read": true
+ },
+ {
+  "id": "m-09",
+  "fromId": "u-chiara",
+  "toId": "u-sean",
+  "text": "A bamboo one by the river, with banana cake. Ask for \"Mali\". If I meet you one day in Nong Khiaw I'll buy you a khao soi.",
+  "createdAt": "2026-11-09T18:10:00Z",
+  "read": true
+ },
+ {
+  "id": "m-10",
+  "fromId": "u-alvaro",
+  "toId": "u-sean",
+  "text": "Sean! I saw your post about the garage. If the chain was dry, tensioning and lubing is enough, but check whether the sprocket teeth are worn. If they're hook-shaped, replace the whole kit.",
+  "createdAt": "2026-11-12T09:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-11",
+  "fromId": "u-sean",
+  "toId": "u-alvaro",
+  "text": "Thanks, Álvaro. The mechanic showed me the sprocket: it still had life in it. I'll send you a photo later.",
+  "createdAt": "2026-11-12T10:45:00Z",
+  "read": true
+ },
+ {
+  "id": "m-12",
+  "fromId": "u-alvaro",
+  "toId": "u-sean",
+  "text": "Perfect. By the way, did your tyres cope well on the wet road? I'm asking for Mongolia.",
+  "createdAt": "2026-11-12T11:20:00Z",
+  "read": true
+ },
+ {
+  "id": "m-13",
+  "fromId": "u-rafael",
+  "toId": "u-sean",
+  "text": "Hi Sean! I'm Rafael, from São Paulo. I'm planning a trip to Thailand in February with a rented NC750X. Is that Chiang Mai garage you mentioned reliable?",
+  "createdAt": "2026-11-12T22:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-14",
+  "fromId": "u-sean",
+  "toId": "u-rafael",
+  "text": "Hi Rafael. The garage in Nimman is very good, ask for Khun Somchai. They charge local prices and explain everything. Drop the bike off first thing in the morning.",
+  "createdAt": "2026-11-13T05:10:00Z",
+  "read": true
+ },
+ {
+  "id": "m-15",
+  "fromId": "u-rafael",
+  "toId": "u-sean",
+  "text": "Thanks! And as for tyres, is it worth bringing mine or buying there?",
+  "createdAt": "2026-11-13T08:30:00Z",
+  "read": true
+ },
+ {
+  "id": "m-16",
+  "fromId": "u-sean",
+  "toId": "u-rafael",
+  "text": "Buy there. Bangkok has stock of Dunlop and Michelin touring tyres. I paid 1,800 baht for the pair. Shipping tyres from Europe would cost more.",
+  "createdAt": "2026-11-13T09:15:00Z",
+  "read": true
+ },
+ {
+  "id": "m-17",
+  "fromId": "u-liam",
+  "toId": "u-sean",
+  "text": "I heard you rode the 762 curves. Congratulations. I did them in February and almost stopped at every bend to take photos.",
+  "createdAt": "2026-11-14T13:20:00Z",
+  "read": true
+ },
+ {
+  "id": "m-18",
+  "fromId": "u-sean",
+  "toId": "u-liam",
+  "text": "I stopped at plenty! And the condensed-milk coffee in Mae Malai is a ritual. One question: did you run into a lot of people on scooters?",
+  "createdAt": "2026-11-14T14:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-19",
+  "fromId": "u-liam",
+  "toId": "u-sean",
+  "text": "Quite a few in the late afternoon. In the morning it was still reasonable. When you get to Mae Hong Son, don't miss the morning market.",
+  "createdAt": "2026-11-14T14:35:00Z",
+  "read": true
+ },
+ {
+  "id": "m-20",
+  "fromId": "u-klaus",
+  "toId": "u-sean",
+  "text": "I read your Doi Inthanon post. 9 degrees in the middle of Thailand? It reminds me of my first days in Patagonia. Look after your hands, summer gloves are deceptive.",
+  "createdAt": "2026-11-21T11:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-21",
+  "fromId": "u-sean",
+  "toId": "u-klaus",
+  "text": "I learned at the cost of frozen fingers. And how's Ruta 40 going for you? I've seen the glacier photos, wow.",
+  "createdAt": "2026-11-21T13:20:00Z",
+  "read": true
+ },
+ {
+  "id": "m-22",
+  "fromId": "u-sean",
+  "toId": "u-alvaro",
+  "text": "Álvaro, update: after 1,500 km the stock tyres were bald. In Bangkok I fitted Dunlop Trailmax and it became a different bike. Recommended.",
+  "createdAt": "2026-11-26T18:30:00Z",
+  "read": true
+ },
+ {
+  "id": "m-23",
+  "fromId": "u-lucia",
+  "toId": "u-alvaro",
+  "text": "Álvaro, have you looked at the Madrid-Ulaanbaatar flight prices? They've gone up enormously.",
+  "createdAt": "2026-12-01T19:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-24",
+  "fromId": "u-alvaro",
+  "toId": "u-lucia",
+  "text": "Yes! But if we book in January we'll get better fares. I've already spoken to the bike shipping company.",
+  "createdAt": "2026-12-01T19:12:00Z",
+  "read": true
+ },
+ {
+  "id": "m-25",
+  "fromId": "u-lucia",
+  "toId": "u-alvaro",
+  "text": "Good. I'll handle the maps, you handle the tyres. Deal?",
+  "createdAt": "2026-12-01T19:20:00Z",
+  "read": true
+ },
+ {
+  "id": "m-26",
+  "fromId": "u-sean",
+  "toId": "u-ines",
+  "text": "Inês, your Dolomites trip was one of my favourites to read. I'm planning Vietnam for March, Ho Chi Minh route. Any tips on bringing a bike over or renting one there?",
+  "createdAt": "2026-12-05T10:30:00Z",
+  "read": true
+ },
+ {
+  "id": "m-27",
+  "fromId": "u-ines",
+  "toId": "u-sean",
+  "text": "Sean! Thanks. I've no direct experience of Vietnam, but a friend rented in Hanoi from a company that has Honda CRFs and Africa Twins. They charge 30 to 40 euros a day. It's worth checking the bike's paperwork, that's the annoying part.",
+  "createdAt": "2026-12-05T13:00:00Z",
+  "read": true
+ },
+ {
+  "id": "m-28",
+  "fromId": "u-sean",
+  "toId": "u-ines",
+  "text": "That's what I wanted to know. I think I'll rent, shipping the CRF would be a bureaucratic nightmare.",
+  "createdAt": "2026-12-05T13:40:00Z",
+  "read": true
+ },
+ {
+  "id": "m-29",
+  "fromId": "u-ines",
+  "toId": "u-sean",
+  "text": "Smart. And bring a quality rain jacket, the storms in the north are serious. I'll send you my friend's contact tomorrow.",
+  "createdAt": "2026-12-05T14:05:00Z",
+  "read": true
+ },
+ {
+  "id": "m-30",
+  "fromId": "u-klaus",
+  "toId": "u-sean",
+  "text": "Breathtaking wind and still not a single day of rain. I've reached El Calafate and next I'm heading to El Chaltén. Write to me when you go to Vietnam, I have a mechanic friend in Hanoi.",
+  "createdAt": "2026-12-11T20:10:00Z",
+  "read": true
+ },
+ {
+  "id": "m-31",
+  "fromId": "u-sean",
+  "toId": "u-chiara",
+  "text": "Chiara, I saw your Kuang Si post. The photos are incredible. I'm in Krabi thinking of heading up to Laos in January. Is the road from Vientiane to Luang Prabang worth it?",
+  "createdAt": "2026-12-18T09:45:00Z",
+  "read": true
+ },
+ {
+  "id": "m-32",
+  "fromId": "u-chiara",
+  "toId": "u-sean",
+  "text": "Without a doubt, but bring patience: the stretch between Vang Vieng and Kasi has potholes and lorries. The rest is gorgeous. I've got three more days of riding in the north before heading back to Vientiane.",
+  "createdAt": "2026-12-18T14:30:00Z",
+  "read": false
+ },
+ {
+  "id": "m-33",
+  "fromId": "u-ines",
+  "toId": "u-sean",
+  "text": "I've already emailed you the contact. Safe travels through southern Thailand!",
+  "createdAt": "2026-12-19T17:50:00Z",
+  "read": false
+ },
+ {
+  "id": "m-34",
+  "fromId": "u-liam",
+  "toId": "u-sean",
+  "text": "Sean, are you thinking of coming to Laos? I know a place in Vang Vieng with covered parking for bikes. I can pass you the contact.",
+  "createdAt": "2026-12-20T07:30:00Z",
+  "read": false
+ },
+ {
+  "id": "m-35",
+  "fromId": "u-rafael",
+  "toId": "u-sean",
+  "text": "Sean, I saw you got to Krabi. What now? Any idea about getting back to Bangkok? I'm thinking of going from Phuket to Chiang Mai along the coast.",
+  "createdAt": "2026-12-21T21:00:00Z",
+  "read": false
+ },
+ {
+  "id": "m-36",
+  "fromId": "u-chiara",
+  "toId": "u-sean",
+  "text": "If you really go in January, let me know: I can lend you a paper map with everything I've found. Good road!",
+  "createdAt": "2026-12-22T19:15:00Z",
+  "read": false
+ }
+]

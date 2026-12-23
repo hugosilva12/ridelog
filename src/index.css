@@ -1,0 +1,82 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+@import '@fontsource/barlow-condensed/800.css';
+@import 'leaflet/dist/leaflet.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-asphalt: #151718;
+  --color-asphalt-2: #1f2224;
+  --color-asphalt-3: #2b2f31;
+  --color-orange: #ff632e;
+  --color-orange-dark: #e04a17;
+  --color-paper: #f7f6f2;
+  --color-forest: #344d41;
+  --color-forest-light: #4a6a5a;
+  --color-sand: #e8dfcf;
+  --color-sand-light: #f1ebdf;
+  --color-slate: #747b80;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --shadow-card: 0 1px 2px rgb(21 23 24 / 0.05), 0 8px 24px -8px rgb(21 23 24 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(21 23 24 / 0.06), 0 20px 40px -12px rgb(21 23 24 / 0.25);
+  --radius-card: 1.5rem;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper font-sans text-asphalt antialiased;
+    overscroll-behavior-y: none;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display uppercase tracking-tight;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 2px;
+  }
+  button, a, [role='button'] { touch-action: manipulation; }
+}
+
+@layer components {
+  .display-xl { @apply font-display text-[clamp(3.5rem,11vw,9rem)] leading-[0.88] font-extrabold uppercase tracking-tight; }
+  .display-lg { @apply font-display text-[clamp(2.5rem,6vw,5rem)] leading-[0.92] font-bold uppercase tracking-tight; }
+  .eyebrow { @apply font-display text-sm font-semibold uppercase tracking-[0.22em] text-orange; }
+  .card { @apply rounded-[var(--radius-card)] bg-white shadow-card; }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  .road-line {
+    background-image: repeating-linear-gradient(to bottom, var(--color-orange) 0 10px, transparent 10px 20px);
+    width: 3px;
+  }
+}
+
+/* Leaflet polish */
+.leaflet-container { font-family: var(--font-sans); background: var(--color-sand-light); border-radius: inherit; }
+.leaflet-popup-content-wrapper { border-radius: 1rem; padding: 0; overflow: hidden; box-shadow: var(--shadow-lift); }
+.leaflet-popup-content { margin: 0; width: 240px !important; }
+.leaflet-popup-close-button { color: white !important; text-shadow: 0 1px 3px rgb(0 0 0 / .6); z-index: 5; }
+.rl-marker {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--color-asphalt); color: white; font: 700 13px var(--font-display);
+  border: 2px solid white; box-shadow: 0 4px 10px rgb(0 0 0 / .3); transition: transform .2s, background .2s;
+}
+.rl-marker.active { background: var(--color-orange); transform: scale(1.35); z-index: 1000 !important; }
+.rl-marker.start { background: var(--color-forest); }
+.rl-marker.current { background: var(--color-orange); animation: pulse 2s infinite; }
+.rl-marker.dest { background: white; color: var(--color-asphalt); border-color: var(--color-asphalt); }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(255 99 46 / .6); } 70% { box-shadow: 0 0 0 14px rgb(255 99 46 / 0); } 100% { box-shadow: 0 0 0 0 rgb(255 99 46 / 0); } }
+
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Touch devices pinch-zoom; hide +/- so they don't collide with floating controls */
+@media (max-width: 1023px) { .leaflet-control-zoom { display: none; } }

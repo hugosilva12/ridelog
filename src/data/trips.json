@@ -1,0 +1,215 @@
+[
+  {
+    "id": "trip-thailand",
+    "authorId": "u-sean",
+    "title": "Lost in Thailand 🇹🇭",
+    "description": "Six weeks on the road in the Land of Smiles, from Bangkok to the beaches of Krabi, taking in the ruins of Ayutthaya and Sukhothai and the 762 curves to Pai. A second-hand Honda CRF300L, a map unfolded at every stop and plenty of khao soi along the way. The best day? Always the next one.",
+    "cover": "/photos/thailand-road/aerea-colinas-verdes.jpg",
+    "startDate": "2026-11-03",
+    "motorcycleId": "bike-crf300l",
+    "countries": [
+      "Thailand"
+    ],
+    "startPlace": "Bangkok",
+    "plannedDestination": "Krabi",
+    "visibility": "public",
+    "status": "ongoing",
+    "tripType": "aventura",
+    "timezone": "Asia/Bangkok"
+  },
+  {
+    "id": "trip-portugal",
+    "authorId": "u-sean",
+    "title": "Portugal from end to end",
+    "description": "Nine days from Miranda do Douro to Sagres on the old Ténéré: granite plateaus, Douro vineyards, Alentejo plains and a sunset at the end of the world. I discovered that my country has breathtaking roads less than two hours from home.",
+    "cover": "/photos/europe-road/portugal-estrada-curva.jpg",
+    "startDate": "2025-06-14",
+    "motorcycleId": "bike-xt660",
+    "countries": [
+      "Portugal"
+    ],
+    "startPlace": "Miranda do Douro",
+    "plannedDestination": "Sagres",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "touring",
+    "timezone": "Europe/Lisbon",
+    "endDate": "2025-06-22"
+  },
+  {
+    "id": "trip-vietnam-2027",
+    "authorId": "u-sean",
+    "title": "Vietnam — Ho Chi Minh Trail (2027)",
+    "description": "In planning: riding down Vietnam from Hanoi to Saigon on the legendary Ho Chi Minh Road, via Phong Nha and the Hai Van Pass. Still choosing months, deciding whether to rent or ship the bike, and whether there's time for Mu Cang Chai.",
+    "cover": "/photos/world/vietname-arrozais-mu-cang-chai.jpg",
+    "startDate": "2027-03-01",
+    "motorcycleId": "bike-crf300l",
+    "countries": [
+      "Vietnam"
+    ],
+    "startPlace": "Hanoi",
+    "plannedDestination": "Ho Chi Minh",
+    "visibility": "private",
+    "status": "planning",
+    "tripType": "aventura",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  {
+    "id": "trip-dolomitas",
+    "authorId": "u-ines",
+    "title": "Alps and Dolomites on a GS",
+    "description": "Fourteen days linking Coimbra to Cortina d'Ampezzo along the twistiest roads in the Alps: Stelvio, Gavia, Furka and Passo Pordoi. I slept in mountain huts, ate too much polenta and learned that Dona Greta can handle 2,800 metres of altitude with dignity.",
+    "cover": "/photos/europe-road/dolomitas-seceda.jpg",
+    "startDate": "2026-07-04",
+    "motorcycleId": "bike-gs1250",
+    "countries": [
+      "Portugal",
+      "Spain",
+      "France",
+      "Switzerland",
+      "Italy"
+    ],
+    "startPlace": "Coimbra",
+    "plannedDestination": "Cortina d'Ampezzo",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "estrada",
+    "timezone": "Europe/Rome",
+    "endDate": "2026-07-17"
+  },
+  {
+    "id": "trip-marrocos",
+    "authorId": "u-lucia",
+    "title": "Morocco — from the Atlas to the Merzouga dunes",
+    "description": "Fifteen days among Atlas waterfalls, pink gorges, stony tracks and nights under a sky without light. Álvaro and I set off from Algeciras, crossed the High Atlas and finished in Merzouga, laughing at the sand that got into our helmets.",
+    "cover": "/photos/europe-road/marrocos-estrada-deserto.jpg",
+    "startDate": "2026-03-07",
+    "motorcycleId": "bike-tenere-lucia",
+    "countries": [
+      "Spain",
+      "Morocco"
+    ],
+    "startPlace": "Algeciras",
+    "plannedDestination": "Merzouga",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "off-road",
+    "timezone": "Africa/Casablanca",
+    "endDate": "2026-03-21"
+  },
+  {
+    "id": "trip-islandia",
+    "authorId": "u-anouk",
+    "title": "Iceland — Ring Road",
+    "description": "One thousand three hundred kilometres of wind, waterfalls and volcanic valleys. Arrival by ferry at Seyðisfjörður, an anti-clockwise lap of the Ring Road, always watching the weather forecasts and the raindrops sliding down the visor. Spoiler: every gust was worth it.",
+    "cover": "/photos/world/islandia-estrada-falesia.jpg",
+    "startDate": "2026-08-01",
+    "motorcycleId": "bike-890",
+    "countries": [
+      "Iceland"
+    ],
+    "startPlace": "Seyðisfjörður",
+    "plannedDestination": "Reykjavik",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "aventura",
+    "timezone": "Atlantic/Reykjavik",
+    "endDate": "2026-08-14"
+  },
+  {
+    "id": "trip-patagonia",
+    "authorId": "u-klaus",
+    "title": "Patagonia — Ruta 40 south to north",
+    "description": "The trip of a lifetime, in real time: from Ushuaia, at the end of the world, north along Ruta 40, among glaciers, 90 km/h winds and endless steppe. I'm crossing Argentina and Chile on an Africa Twin with 89,000 km and a permanent smile.",
+    "cover": "/photos/world/patagonia-glaciar.jpg",
+    "startDate": "2026-11-28",
+    "motorcycleId": "bike-africatwin",
+    "countries": [
+      "Argentina",
+      "Chile"
+    ],
+    "startPlace": "Ushuaia",
+    "plannedDestination": "Bariloche",
+    "visibility": "public",
+    "status": "ongoing",
+    "tripType": "aventura",
+    "timezone": "America/Argentina/Buenos_Aires"
+  },
+  {
+    "id": "trip-nc500",
+    "authorId": "u-james",
+    "title": "NC500 — North Coast 500",
+    "description": "Six hundred kilometres in five days around the Highlands, with single-track roads, sheep as traffic and a fog worthy of a gothic novel. Ginger and I got three sunny days out of five, which in Scotland is almost a miracle.",
+    "cover": "/photos/world/escocia-kilchurn.jpg",
+    "startDate": "2026-06-06",
+    "motorcycleId": "bike-tiger900",
+    "countries": [
+      "United Kingdom"
+    ],
+    "startPlace": "Inverness",
+    "plannedDestination": "Inverness",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "touring",
+    "timezone": "Europe/London",
+    "endDate": "2026-06-10"
+  },
+  {
+    "id": "trip-laos",
+    "authorId": "u-chiara",
+    "title": "Laos Loop — December light",
+    "description": "A circuit through northern Laos in search of forgotten villages and terraced rice paddies, from Vientiane to Luang Prabang and Nong Khiaw. Heading for Phonsavan and the Plain of Jars, with the camera always ready and the Himalayan stoically putting up with the potholed roads.",
+    "cover": "/photos/world/laos-vale-estrada.jpg",
+    "startDate": "2026-12-01",
+    "motorcycleId": "bike-himalayan",
+    "countries": [
+      "Laos"
+    ],
+    "startPlace": "Vientiane",
+    "plannedDestination": "Vientiane",
+    "visibility": "public",
+    "status": "ongoing",
+    "tripType": "aventura",
+    "timezone": "Asia/Vientiane"
+  },
+  {
+    "id": "trip-transalp",
+    "authorId": "u-julien",
+    "title": "Transalp — from Oberstdorf to Lake Garda",
+    "description": "Eight days crossing the Alps from north to south, pass after pass, track after track, off the tarmac whenever the law and courage allowed. The DesertX learned what a pass at 2,500 metres is, and I learned what an Alpine polenta at six in the morning is.",
+    "cover": "/photos/europe-road/alpes-estrada-neve.jpg",
+    "startDate": "2026-09-05",
+    "motorcycleId": "bike-desertx",
+    "countries": [
+      "Germany",
+      "Austria",
+      "Italy"
+    ],
+    "startPlace": "Oberstdorf",
+    "plannedDestination": "Riva del Garda",
+    "visibility": "public",
+    "status": "completed",
+    "tripType": "off-road",
+    "timezone": "Europe/Berlin",
+    "endDate": "2026-09-12"
+  },
+  {
+    "id": "trip-mongolia",
+    "authorId": "u-alvaro",
+    "title": "Mongolia 2027 — heading for the steppe",
+    "description": "In preparation: six weeks of steppe, rivers to ford and nights in yurts. We're gathering parts, tyres, spares and courage. If you have tips about western Mongolia, write to me.",
+    "cover": "/photos/world/mongolia-iurtes-planicie.jpg",
+    "startDate": "2027-06-20",
+    "motorcycleId": "bike-tenere-alvaro",
+    "countries": [
+      "Mongolia"
+    ],
+    "startPlace": "Ulaanbaatar",
+    "plannedDestination": "Ulaanbaatar",
+    "visibility": "public",
+    "status": "planning",
+    "tripType": "aventura",
+    "timezone": "Asia/Ulaanbaatar",
+    "endDate": "2027-07-31"
+  }
+]

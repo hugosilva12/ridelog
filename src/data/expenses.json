@@ -1,0 +1,742 @@
+[
+ {
+  "id": "x-01",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "outros",
+  "amount": 58,
+  "currency": "EUR",
+  "description": "Travel and bike insurance (6 weeks)"
+ },
+ {
+  "id": "x-02",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "outros",
+  "amount": 712,
+  "currency": "EUR",
+  "description": "Flight Porto - Bangkok (one way)"
+ },
+ {
+  "id": "x-03",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "outros",
+  "amount": 189,
+  "currency": "EUR",
+  "description": "Modular helmet and summer gloves"
+ },
+ {
+  "id": "x-04",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "outros",
+  "amount": 75,
+  "currency": "USD",
+  "description": "Visa and temporary bike import fees"
+ },
+ {
+  "id": "x-05",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "atividades",
+  "amount": 300,
+  "currency": "THB",
+  "description": "Wat Pho and Grand Palace ticket"
+ },
+ {
+  "id": "x-06",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-03",
+  "category": "alimentacao",
+  "amount": 90,
+  "currency": "THB",
+  "description": "Pad see ew and iced tea in Thonburi"
+ },
+ {
+  "id": "x-07",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-04",
+  "category": "alimentacao",
+  "amount": 240,
+  "currency": "THB",
+  "description": "Street dinner in Yaowarat: oysters, soup and sugarcane juice"
+ },
+ {
+  "id": "x-08",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-04",
+  "category": "manutencao",
+  "amount": 520,
+  "currency": "THB",
+  "description": "Phone mount, padlock and fuel tank cap"
+ },
+ {
+  "id": "x-09",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-05",
+  "category": "combustivel",
+  "amount": 210,
+  "currency": "THB",
+  "description": "Fuel in Ayutthaya (5.1 L)"
+ },
+ {
+  "id": "x-10",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-05",
+  "category": "atividades",
+  "amount": 150,
+  "currency": "THB",
+  "description": "Ayutthaya ruins entrance fees"
+ },
+ {
+  "id": "x-11",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-06",
+  "category": "alimentacao",
+  "amount": 60,
+  "currency": "THB",
+  "description": "Fish cakes opposite Chaiwatthanaram"
+ },
+ {
+  "id": "x-12",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-07",
+  "category": "combustivel",
+  "amount": 200,
+  "currency": "THB",
+  "description": "Fuel in Nakhon Sawan (4.9 L)"
+ },
+ {
+  "id": "x-13",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-07",
+  "category": "alimentacao",
+  "amount": 70,
+  "currency": "THB",
+  "description": "Fried rice with egg by the river"
+ },
+ {
+  "id": "x-14",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-07",
+  "category": "alojamento",
+  "amount": 350,
+  "currency": "THB",
+  "description": "Guesthouse in Kamphaeng Phet"
+ },
+ {
+  "id": "x-15",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-08",
+  "category": "atividades",
+  "amount": 130,
+  "currency": "THB",
+  "description": "Sukhothai Historical Park + bicycle"
+ },
+ {
+  "id": "x-16",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-08",
+  "category": "alojamento",
+  "amount": 450,
+  "currency": "THB",
+  "description": "Hotel in Sukhothai (1 night)"
+ },
+ {
+  "id": "x-17",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-10",
+  "category": "combustivel",
+  "amount": 190,
+  "currency": "THB",
+  "description": "Fuel in Lampang (4.6 L)"
+ },
+ {
+  "id": "x-18",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-10",
+  "category": "alimentacao",
+  "amount": 60,
+  "currency": "THB",
+  "description": "Kanom jeen nam ngiao in Lampang"
+ },
+ {
+  "id": "x-19",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-10",
+  "category": "alojamento",
+  "amount": 380,
+  "currency": "THB",
+  "description": "Guesthouse in Lampang"
+ },
+ {
+  "id": "x-20",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-11",
+  "category": "alojamento",
+  "amount": 280,
+  "currency": "THB",
+  "description": "Chiang Mai hostel (dorm)"
+ },
+ {
+  "id": "x-21",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-12",
+  "category": "manutencao",
+  "amount": 1150,
+  "currency": "THB",
+  "description": "Service: oil, chain and front brake pads"
+ },
+ {
+  "id": "x-22",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-12",
+  "category": "alimentacao",
+  "amount": 180,
+  "currency": "THB",
+  "description": "Khao soi lunch in Nimman"
+ },
+ {
+  "id": "x-23",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-13",
+  "category": "atividades",
+  "amount": 50,
+  "currency": "THB",
+  "description": "Funicular and entrance to Doi Suthep"
+ },
+ {
+  "id": "x-24",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-14",
+  "category": "combustivel",
+  "amount": 200,
+  "currency": "THB",
+  "description": "Fuel in Mae Malai (4.8 L)"
+ },
+ {
+  "id": "x-25",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-14",
+  "category": "alimentacao",
+  "amount": 35,
+  "currency": "THB",
+  "description": "Iced coffee with condensed milk"
+ },
+ {
+  "id": "x-26",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-14",
+  "category": "alojamento",
+  "amount": 400,
+  "currency": "THB",
+  "description": "Bamboo bungalow in Pai"
+ },
+ {
+  "id": "x-27",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-15",
+  "category": "alimentacao",
+  "amount": 90,
+  "currency": "THB",
+  "description": "Breakfast in Pai"
+ },
+ {
+  "id": "x-28",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-16",
+  "category": "alimentacao",
+  "amount": 60,
+  "currency": "THB",
+  "description": "Khao soi in Soppong"
+ },
+ {
+  "id": "x-29",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-16",
+  "category": "alojamento",
+  "amount": 500,
+  "currency": "THB",
+  "description": "Hotel by Chong Kham lake"
+ },
+ {
+  "id": "x-30",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-17",
+  "category": "atividades",
+  "amount": 500,
+  "currency": "THB",
+  "description": "Longtail boat and temple in Mae Hong Son"
+ },
+ {
+  "id": "x-31",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-18",
+  "category": "combustivel",
+  "amount": 210,
+  "currency": "THB",
+  "description": "Fuel in Mae Sariang (4.9 L)"
+ },
+ {
+  "id": "x-32",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-18",
+  "category": "alojamento",
+  "amount": 500,
+  "currency": "THB",
+  "description": "Guesthouse over the Moei river"
+ },
+ {
+  "id": "x-33",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-19",
+  "category": "combustivel",
+  "amount": 250,
+  "currency": "THB",
+  "description": "Fuel in Chom Thong (6.1 L)"
+ },
+ {
+  "id": "x-34",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-20",
+  "category": "atividades",
+  "amount": 300,
+  "currency": "THB",
+  "description": "Doi Inthanon national park entrance"
+ },
+ {
+  "id": "x-35",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-20",
+  "category": "alimentacao",
+  "amount": 220,
+  "currency": "THB",
+  "description": "Lunch at the summit, noodle soup and coffee"
+ },
+ {
+  "id": "x-36",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-22",
+  "category": "atividades",
+  "amount": 900,
+  "currency": "THB",
+  "description": "Thai cooking class in Chiang Mai"
+ },
+ {
+  "id": "x-37",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-22",
+  "category": "atividades",
+  "amount": 1500,
+  "currency": "THB",
+  "description": "Day at an ethical elephant sanctuary"
+ },
+ {
+  "id": "x-38",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-23",
+  "category": "combustivel",
+  "amount": 140,
+  "currency": "THB",
+  "description": "Fuel in Wiang Pa Pao (3.4 L)"
+ },
+ {
+  "id": "x-39",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-24",
+  "category": "atividades",
+  "amount": 100,
+  "currency": "THB",
+  "description": "White Temple entrance"
+ },
+ {
+  "id": "x-40",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-24",
+  "category": "alimentacao",
+  "amount": 130,
+  "currency": "THB",
+  "description": "Lunch in Chiang Rai"
+ },
+ {
+  "id": "x-41",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-26",
+  "category": "alimentacao",
+  "amount": 100,
+  "currency": "THB",
+  "description": "Yunnan noodles in Doi Mae Salong"
+ },
+ {
+  "id": "x-42",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-28",
+  "category": "combustivel",
+  "amount": 240,
+  "currency": "THB",
+  "description": "Fuel in Phitsanulok (5.8 L)"
+ },
+ {
+  "id": "x-43",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-28",
+  "category": "alimentacao",
+  "amount": 140,
+  "currency": "THB",
+  "description": "Dinner at the Phitsanulok night market"
+ },
+ {
+  "id": "x-44",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-30",
+  "category": "manutencao",
+  "amount": 1800,
+  "currency": "THB",
+  "description": "New Dunlop Trailmax tyres (pair)"
+ },
+ {
+  "id": "x-45",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-30",
+  "category": "manutencao",
+  "amount": 650,
+  "currency": "THB",
+  "description": "Air filter, oil and labour in Chatuchak"
+ },
+ {
+  "id": "x-46",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-11-30",
+  "category": "alojamento",
+  "amount": 900,
+  "currency": "THB",
+  "description": "Hotel in Bangkok (2 nights)"
+ },
+ {
+  "id": "x-47",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-01",
+  "category": "portagens",
+  "amount": 60,
+  "currency": "THB",
+  "description": "Expressway (Bangkok - Hwy 35 exit)"
+ },
+ {
+  "id": "x-48",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-02",
+  "category": "combustivel",
+  "amount": 250,
+  "currency": "THB",
+  "description": "Fuel in Hua Hin (6.0 L)"
+ },
+ {
+  "id": "x-49",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-02",
+  "category": "alojamento",
+  "amount": 600,
+  "currency": "THB",
+  "description": "Bungalow in Hua Hin"
+ },
+ {
+  "id": "x-50",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-03",
+  "category": "combustivel",
+  "amount": 340,
+  "currency": "THB",
+  "description": "Fuel in Chumphon (8.3 L)"
+ },
+ {
+  "id": "x-51",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-03",
+  "category": "portagens",
+  "amount": 30,
+  "currency": "THB",
+  "description": "Bridge toll and surcharge"
+ },
+ {
+  "id": "x-52",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-05",
+  "category": "atividades",
+  "amount": 1200,
+  "currency": "THB",
+  "description": "Kayaking on Cheow Lan and floating house"
+ },
+ {
+  "id": "x-53",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-05",
+  "category": "alojamento",
+  "amount": 700,
+  "currency": "THB",
+  "description": "Floating house in Khao Sok (with dinner)"
+ },
+ {
+  "id": "x-54",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-08",
+  "category": "alimentacao",
+  "amount": 120,
+  "currency": "THB",
+  "description": "Mee hokkien in Phuket Old Town"
+ },
+ {
+  "id": "x-55",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-08",
+  "category": "alojamento",
+  "amount": 1200,
+  "currency": "THB",
+  "description": "Boutique hotel in Phuket"
+ },
+ {
+  "id": "x-56",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-10",
+  "category": "outros",
+  "amount": 250,
+  "currency": "THB",
+  "description": "New bike cover (Phuket)"
+ },
+ {
+  "id": "x-57",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-12",
+  "category": "manutencao",
+  "amount": 400,
+  "currency": "THB",
+  "description": "Chain wash and lube"
+ },
+ {
+  "id": "x-58",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-14",
+  "category": "alimentacao",
+  "amount": 120,
+  "currency": "THB",
+  "description": "Mango sticky rice and coffee in Ao Nang"
+ },
+ {
+  "id": "x-59",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-14",
+  "category": "alojamento",
+  "amount": 800,
+  "currency": "THB",
+  "description": "Bungalow in Ao Nang (2 nights)"
+ },
+ {
+  "id": "x-60",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-19",
+  "category": "atividades",
+  "amount": 500,
+  "currency": "THB",
+  "description": "Longtail boat to Railay"
+ },
+ {
+  "id": "x-61",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-19",
+  "category": "alimentacao",
+  "amount": 160,
+  "currency": "THB",
+  "description": "Breakfast and lunch in Krabi"
+ },
+ {
+  "id": "x-62",
+  "tripId": "trip-thailand",
+  "authorId": "u-sean",
+  "date": "2026-12-22",
+  "category": "alimentacao",
+  "amount": 100,
+  "currency": "THB",
+  "description": "Coffee and noodles at Krabi pier"
+ },
+ {
+  "id": "x-63",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-14",
+  "category": "combustivel",
+  "amount": 22.4,
+  "currency": "EUR",
+  "description": "Fuel in Miranda do Douro"
+ },
+ {
+  "id": "x-64",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-15",
+  "category": "alimentacao",
+  "amount": 18.5,
+  "currency": "EUR",
+  "description": "Lunch and wine tasting in Pinhão"
+ },
+ {
+  "id": "x-65",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-17",
+  "category": "alojamento",
+  "amount": 52,
+  "currency": "EUR",
+  "description": "Stone room in Seia"
+ },
+ {
+  "id": "x-66",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-18",
+  "category": "alimentacao",
+  "amount": 14,
+  "currency": "EUR",
+  "description": "Chanfana in Piódão"
+ },
+ {
+  "id": "x-67",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-20",
+  "category": "combustivel",
+  "amount": 24,
+  "currency": "EUR",
+  "description": "Fuel in Mértola"
+ },
+ {
+  "id": "x-68",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-20",
+  "category": "alojamento",
+  "amount": 48,
+  "currency": "EUR",
+  "description": "Guesthouse in Mértola"
+ },
+ {
+  "id": "x-69",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-21",
+  "category": "alimentacao",
+  "amount": 16,
+  "currency": "EUR",
+  "description": "Grilled fish at Zavial"
+ },
+ {
+  "id": "x-70",
+  "tripId": "trip-portugal",
+  "authorId": "u-sean",
+  "date": "2025-06-22",
+  "category": "atividades",
+  "amount": 3,
+  "currency": "EUR",
+  "description": "Sagres lighthouse entrance"
+ },
+ {
+  "id": "x-71",
+  "tripId": "trip-dolomitas",
+  "authorId": "u-ines",
+  "date": "2026-07-06",
+  "category": "alimentacao",
+  "amount": 32,
+  "currency": "EUR",
+  "description": "Dinner in Candanchú"
+ },
+ {
+  "id": "x-72",
+  "tripId": "trip-dolomitas",
+  "authorId": "u-ines",
+  "date": "2026-07-10",
+  "category": "alojamento",
+  "amount": 95,
+  "currency": "EUR",
+  "description": "Mountain hut near the Stelvio"
+ },
+ {
+  "id": "x-73",
+  "tripId": "trip-dolomitas",
+  "authorId": "u-ines",
+  "date": "2026-07-14",
+  "category": "combustivel",
+  "amount": 27,
+  "currency": "EUR",
+  "description": "Fuel at Passo Pordoi"
+ },
+ {
+  "id": "x-74",
+  "tripId": "trip-dolomitas",
+  "authorId": "u-ines",
+  "date": "2026-07-17",
+  "category": "portagens",
+  "amount": 18,
+  "currency": "EUR",
+  "description": "Tolls and passes in Italy"
+ }
+]

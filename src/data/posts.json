@@ -1,0 +1,1133 @@
+[
+ {
+  "id": "post-01",
+  "authorId": "u-lucia",
+  "tripId": "trip-marrocos",
+  "entryId": "e-marrocos-02",
+  "text": "Chefchaouen is blue right down to the ceiling, the floor and the cats. Álvaro tripped on a blue staircase. The Ténéré slept in a cave garage.",
+  "photos": [
+   "/photos/europe-road/marrocos-carro-montanha.jpg"
+  ],
+  "placeName": "Chefchaouen",
+  "country": "Morocco",
+  "lat": 35.1688,
+  "lng": -5.2636,
+  "localDateTime": "2026-03-09T16:00",
+  "timezone": "Africa/Casablanca",
+  "tripDay": 3,
+  "distanceKm": 310,
+  "tags": [
+   "chefchaouen",
+   "medina"
+  ],
+  "createdAt": "2026-03-09T15:15:00Z"
+ },
+ {
+  "id": "post-02",
+  "authorId": "u-lucia",
+  "tripId": "trip-marrocos",
+  "entryId": "e-marrocos-03",
+  "text": "Tizi n'Tichka with snow on the verges and lorries playing shepherd. Álvaro swears he saw a camel in a woolly hat. I only saw curves.",
+  "photos": [
+   "/photos/europe-road/marrocos-estrada-sol.jpg",
+   "/photos/europe-road/marrocos-estrada-deserto.jpg"
+  ],
+  "placeName": "Tizi n'Tichka",
+  "country": "Morocco",
+  "lat": 31.2972,
+  "lng": -7.3544,
+  "localDateTime": "2026-03-13T13:10",
+  "timezone": "Africa/Casablanca",
+  "tripDay": 7,
+  "distanceKm": 240,
+  "tags": [
+   "atlas",
+   "pass",
+   "snow"
+  ],
+  "createdAt": "2026-03-13T12:25:00Z"
+ },
+ {
+  "id": "post-03",
+  "authorId": "u-alvaro",
+  "tripId": "trip-marrocos",
+  "entryId": "e-marrocos-04",
+  "text": "Todra Gorge and the best mint tea of my life. Lucía called a colour \"pink\" that I was sure was salmon. Heated debate.",
+  "photos": [
+   "/photos/world/marrocos-camelos.jpg"
+  ],
+  "placeName": "Todra Gorge",
+  "country": "Morocco",
+  "lat": 31.5878,
+  "lng": -5.5897,
+  "localDateTime": "2026-03-16T11:30",
+  "timezone": "Africa/Casablanca",
+  "tripDay": 10,
+  "distanceKm": 150,
+  "tags": [
+   "todra",
+   "morocco"
+  ],
+  "createdAt": "2026-03-16T10:45:00Z"
+ },
+ {
+  "id": "post-04",
+  "authorId": "u-lucia",
+  "tripId": "trip-marrocos",
+  "entryId": "e-marrocos-05",
+  "text": "Merzouga. We reached the dunes late in the afternoon, with sand in our helmets and a sunset that looks like a painting. A starry night in a Berber camp.",
+  "photos": [
+   "/photos/world/saara-dunas.jpg",
+   "/photos/world/marrocos-camelos.jpg"
+  ],
+  "placeName": "Merzouga",
+  "country": "Morocco",
+  "lat": 31.0997,
+  "lng": -4.0128,
+  "localDateTime": "2026-03-19T18:40",
+  "timezone": "Africa/Casablanca",
+  "tripDay": 13,
+  "distanceKm": 210,
+  "tags": [
+   "merzouga",
+   "dunes",
+   "sahara"
+  ],
+  "createdAt": "2026-03-19T17:55:00Z"
+ },
+ {
+  "id": "post-05",
+  "authorId": "u-lucia",
+  "tripId": "trip-marrocos",
+  "text": "Last night in Merzouga: campfire, tea and a Lucía explaining the constellations to an Álvaro who was already asleep. Tomorrow we ride back the same way, but we are no longer the same people.",
+  "photos": [
+   "/photos/camp-hotel/fogueira-colina.jpg"
+  ],
+  "placeName": "Merzouga",
+  "country": "Morocco",
+  "lat": 31.0997,
+  "lng": -4.0128,
+  "localDateTime": "2026-03-20T22:30",
+  "timezone": "Africa/Casablanca",
+  "tripDay": 14,
+  "distanceKm": 0,
+  "tags": [
+   "merzouga",
+   "night"
+  ],
+  "createdAt": "2026-03-20T21:30:00Z"
+ },
+ {
+  "id": "post-06",
+  "authorId": "u-james",
+  "tripId": "trip-nc500",
+  "entryId": "e-nc500-02",
+  "text": "Bealach na Bà, the steepest pass in the United Kingdom, with fog and sheep on both sides. The Tiger liked it, I not so much. Cheese scone at the end, and all is well.",
+  "photos": [
+   "/photos/world/escocia-skye-estrada.jpg"
+  ],
+  "placeName": "Bealach na Bà",
+  "country": "United Kingdom",
+  "lat": 57.4,
+  "lng": -5.7,
+  "localDateTime": "2026-06-07T13:20",
+  "timezone": "Europe/London",
+  "tripDay": 2,
+  "distanceKm": 140,
+  "tags": [
+   "nc500",
+   "pass",
+   "scotland"
+  ],
+  "createdAt": "2026-06-07T12:35:00Z"
+ },
+ {
+  "id": "post-07",
+  "authorId": "u-james",
+  "tripId": "trip-nc500",
+  "entryId": "e-nc500-05",
+  "text": "Five days, 600 miles, three of them sunny, a Scottish miracle. Fish and chips in Inverness to celebrate and the Tiger mud-caked up to the handlebars.",
+  "photos": [
+   "/photos/world/escocia-kilchurn.jpg"
+  ],
+  "placeName": "Inverness",
+  "country": "United Kingdom",
+  "lat": 57.4778,
+  "lng": -4.2247,
+  "localDateTime": "2026-06-10T17:30",
+  "timezone": "Europe/London",
+  "tripDay": 5,
+  "distanceKm": 170,
+  "tags": [
+   "nc500",
+   "finish",
+   "inverness"
+  ],
+  "createdAt": "2026-06-10T16:45:00Z"
+ },
+ {
+  "id": "post-08",
+  "authorId": "u-ines",
+  "tripId": "trip-dolomitas",
+  "entryId": "e-dolomitas-01",
+  "text": "Left Coimbra at 7:30 with Dona Greta fully loaded. Double coffee, the A25 opening up and a list of passes that won't fit in the tank of ideas. The journey starts now.",
+  "photos": [
+   "/photos/europe-road/portugal-estrada-curva.jpg"
+  ],
+  "placeName": "Coimbra",
+  "country": "Portugal",
+  "lat": 40.2033,
+  "lng": -8.4103,
+  "localDateTime": "2026-07-04T07:30",
+  "timezone": "Europe/Rome",
+  "tripDay": 1,
+  "distanceKm": 410,
+  "tags": [
+   "departure",
+   "gs",
+   "alps"
+  ],
+  "createdAt": "2026-07-04T05:45:00Z"
+ },
+ {
+  "id": "post-09",
+  "authorId": "u-ines",
+  "tripId": "trip-dolomitas",
+  "entryId": "e-dolomitas-02",
+  "text": "The Pyrenees watching my bike go by, with no traffic and a wide road. Candanchú has some of the best milky coffee. First night in the mountains.",
+  "photos": [
+   "/photos/europe-road/pirineus-estrada.jpg"
+  ],
+  "placeName": "Candanchú",
+  "country": "Spain",
+  "lat": 42.7899,
+  "lng": -0.5362,
+  "localDateTime": "2026-07-06T16:10",
+  "timezone": "Europe/Rome",
+  "tripDay": 3,
+  "distanceKm": 290,
+  "tags": [
+   "pyrenees",
+   "spain"
+  ],
+  "createdAt": "2026-07-06T14:25:00Z"
+ },
+ {
+  "id": "post-10",
+  "authorId": "u-ines",
+  "tripId": "trip-dolomitas",
+  "entryId": "e-dolomitas-03",
+  "text": "Stelvio at 7 am, almost empty. Forty-eight bends and a Dona Greta that seems born for this. 8 degrees at the summit and a 6-euro hot chocolate worth its weight in gold.",
+  "photos": [
+   "/photos/europe-road/alpes-estrada-neve.jpg",
+   "/photos/europe-road/alpes-picos.jpg"
+  ],
+  "placeName": "Passo dello Stelvio",
+  "country": "Italy",
+  "lat": 46.5286,
+  "lng": 10.4533,
+  "localDateTime": "2026-07-10T12:00",
+  "timezone": "Europe/Rome",
+  "tripDay": 7,
+  "distanceKm": 180,
+  "tags": [
+   "stelvio",
+   "alps",
+   "curves"
+  ],
+  "createdAt": "2026-07-10T10:15:00Z"
+ },
+ {
+  "id": "post-11",
+  "authorId": "u-ines",
+  "tripId": "trip-dolomitas",
+  "entryId": "e-dolomitas-04",
+  "text": "Passo Pordoi at the end of the day, with the Dolomites turning pink. Polenta with mushrooms and a balcony where I stayed longer than I should have.",
+  "photos": [
+   "/photos/europe-road/dolomitas-seceda.jpg",
+   "/photos/europe-road/dolomitas-aldeia.jpg"
+  ],
+  "placeName": "Passo Pordoi",
+  "country": "Italy",
+  "lat": 46.4875,
+  "lng": 11.8142,
+  "localDateTime": "2026-07-14T17:40",
+  "timezone": "Europe/Rome",
+  "tripDay": 11,
+  "distanceKm": 120,
+  "tags": [
+   "dolomites",
+   "pordoi"
+  ],
+  "createdAt": "2026-07-14T15:55:00Z"
+ },
+ {
+  "id": "post-12",
+  "authorId": "u-ines",
+  "tripId": "trip-dolomitas",
+  "entryId": "e-dolomitas-05",
+  "text": "Arrived in Cortina d'Ampezzo, 14 days later. Dona Greta put up with me through five countries without a single complaint. I'm the one who smells of oil and polenta.",
+  "photos": [
+   "/photos/europe-road/estrada-montanha-alpes.jpg"
+  ],
+  "placeName": "Cortina d'Ampezzo",
+  "country": "Italy",
+  "lat": 46.5405,
+  "lng": 12.1357,
+  "localDateTime": "2026-07-17T14:30",
+  "timezone": "Europe/Rome",
+  "tripDay": 14,
+  "distanceKm": 90,
+  "tags": [
+   "cortina",
+   "finish"
+  ],
+  "createdAt": "2026-07-17T12:45:00Z"
+ },
+ {
+  "id": "post-13",
+  "authorId": "u-ines",
+  "text": "A tip from someone who has done the Alps three times: always carry a light rain jacket, spare gloves and coins for the toll booths on the passes. I've been through it all and Dona Greta says thank you.",
+  "photos": [
+   "/photos/gear/luvas-amarelas.jpg",
+   "/photos/gear/capacete-visor-iridescente.jpg"
+  ],
+  "placeName": "Coimbra",
+  "country": "Portugal",
+  "lat": 40.2033,
+  "lng": -8.4103,
+  "localDateTime": "2026-08-02T20:10",
+  "timezone": "Europe/Lisbon",
+  "tags": [
+   "tip",
+   "gear"
+  ],
+  "createdAt": "2026-08-02T19:10:00Z"
+ },
+ {
+  "id": "post-14",
+  "authorId": "u-anouk",
+  "tripId": "trip-islandia",
+  "entryId": "e-islandia-02",
+  "text": "Dettifoss with spray filling my visor, a gravel road and black desert. The 890 has never been so happy and I have never been so wet.",
+  "photos": [
+   "/photos/world/islandia-campo-montanha.jpg"
+  ],
+  "placeName": "Dettifoss",
+  "country": "Iceland",
+  "lat": 65.8147,
+  "lng": -16.3844,
+  "localDateTime": "2026-08-04T14:30",
+  "timezone": "Atlantic/Reykjavik",
+  "tripDay": 4,
+  "distanceKm": 260,
+  "tags": [
+   "dettifoss",
+   "waterfall"
+  ],
+  "createdAt": "2026-08-04T14:45:00Z"
+ },
+ {
+  "id": "post-15",
+  "authorId": "u-anouk",
+  "tripId": "trip-islandia",
+  "entryId": "e-islandia-03",
+  "text": "Jökulsárlón: icebergs, curious seals and a crosswind strong enough to blow my bike off the road. I stopped three times just to breathe.",
+  "photos": [
+   "/photos/world/islandia-estrada-montanha.jpg"
+  ],
+  "placeName": "Jökulsárlón",
+  "country": "Iceland",
+  "lat": 64.0485,
+  "lng": -16.1797,
+  "localDateTime": "2026-08-08T16:00",
+  "timezone": "Atlantic/Reykjavik",
+  "tripDay": 8,
+  "distanceKm": 390,
+  "tags": [
+   "glacier",
+   "wind"
+  ],
+  "createdAt": "2026-08-08T16:15:00Z"
+ },
+ {
+  "id": "post-16",
+  "authorId": "u-rafael",
+  "text": "First trip with proper luggage: NC750X, 600 km of road, one night camping in the rain. The under-seat storage is a luxury and my bag is a disaster.",
+  "photos": [
+   "/photos/bikes/aventura-bagagem.jpg",
+   "/photos/camp-hotel/tenda-laranja-arvores.jpg"
+  ],
+  "placeName": "Campos do Jordão",
+  "country": "Brazil",
+  "lat": -22.7396,
+  "lng": -45.5911,
+  "localDateTime": "2026-08-22T18:00",
+  "timezone": "America/Sao_Paulo",
+  "tags": [
+   "nc750x",
+   "first-trip"
+  ],
+  "createdAt": "2026-08-22T21:00:00Z"
+ },
+ {
+  "id": "post-17",
+  "authorId": "u-julien",
+  "tripId": "trip-transalp",
+  "text": "Oberstdorf, departure. The Ducati is loaded, and so is my espresso. Eight days ahead crossing the Alps from pass to pass, with polenta promising itself at every stop.",
+  "photos": [
+   "/photos/europe-road/alpes-estrada-neve.jpg"
+  ],
+  "placeName": "Oberstdorf",
+  "country": "Germany",
+  "lat": 47.4094,
+  "lng": 10.279,
+  "localDateTime": "2026-09-05T08:30",
+  "timezone": "Europe/Berlin",
+  "tripDay": 1,
+  "distanceKm": 0,
+  "tags": [
+   "transalp",
+   "departure",
+   "desertx"
+  ],
+  "createdAt": "2026-09-05T06:30:00Z"
+ },
+ {
+  "id": "post-18",
+  "authorId": "u-julien",
+  "tripId": "trip-transalp",
+  "text": "Passo di Gavia with no pavement for the first few kilometres and a DesertX grinning. I ran out of brakes from sheer excitement. Polenta at 6 am in a hut at 2,600 m.",
+  "photos": [
+   "/photos/europe-road/estrada-montanha-alpes.jpg"
+  ],
+  "placeName": "Passo di Gavia",
+  "country": "Italy",
+  "lat": 46.3419,
+  "lng": 10.4947,
+  "localDateTime": "2026-09-09T10:20",
+  "timezone": "Europe/Rome",
+  "tripDay": 5,
+  "distanceKm": 140,
+  "tags": [
+   "gavia",
+   "alps",
+   "off-road"
+  ],
+  "createdAt": "2026-09-09T08:20:00Z"
+ },
+ {
+  "id": "post-19",
+  "authorId": "u-liam",
+  "text": "Five thousand kilometres of outback later, the Versys is red with dust and I am red from the sun. I waved at every lorry. They waved back, as the law demands.",
+  "photos": [
+   "/photos/hero/aventura-estrada-terra-deserta.jpg",
+   "/photos/bikes/mota-estrada-floresta.jpg"
+  ],
+  "placeName": "Alice Springs",
+  "country": "Australia",
+  "lat": -23.698,
+  "lng": 133.8807,
+  "localDateTime": "2026-09-14T17:40",
+  "timezone": "Australia/Darwin",
+  "tags": [
+   "outback",
+   "australia",
+   "versys"
+  ],
+  "createdAt": "2026-09-14T08:10:00Z"
+ },
+ {
+  "id": "post-20",
+  "authorId": "u-ethan",
+  "text": "Sunday maintenance on the V-Strom: 92,500 km and it still asks for more. I changed the oil, filters, pads and the chain that had more stories than teeth. Next up, a weekend in the Southern Alps of NZ.",
+  "photos": [
+   "/photos/bikes/mota-saco-parede.jpg",
+   "/photos/gear/ferramentas.jpg"
+  ],
+  "placeName": "Queenstown",
+  "country": "New Zealand",
+  "lat": -45.0312,
+  "lng": 168.6626,
+  "localDateTime": "2026-10-04T15:00",
+  "timezone": "Pacific/Auckland",
+  "tags": [
+   "v-strom",
+   "maintenance"
+  ],
+  "createdAt": "2026-10-04T02:00:00Z"
+ },
+ {
+  "id": "post-21",
+  "authorId": "u-alvaro",
+  "text": "First test weekend for Mongolia: new tyres, a puncture repair kit, spare inner tubes and an argument with Lucía about how many litres of water fit in the tank. They don't.",
+  "photos": [
+   "/photos/bikes/mota-escura-terra.jpg",
+   "/photos/gear/ferramentas.jpg"
+  ],
+  "placeName": "Madrid",
+  "country": "Spain",
+  "lat": 40.4168,
+  "lng": -3.7038,
+  "localDateTime": "2026-10-18T11:15",
+  "timezone": "Europe/Madrid",
+  "tags": [
+   "mongolia",
+   "preparation"
+  ],
+  "createdAt": "2026-10-18T10:15:00Z"
+ },
+ {
+  "id": "post-22",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-01",
+  "text": "Day 1, officially on the road. I picked up the CRF300L in Thonburi (3,100 km, tired chain, an elephant sticker I no longer leave home without). In the afternoon, Wat Pho: the reclining Buddha is 46 metres long and the soles of its feet are covered in mother-of-pearl. Not long until the first khao soi.",
+  "photos": [
+   "/photos/thailand-temple/wat-pho-estupas.jpg",
+   "/photos/thailand-temple/buda-em-pe.jpg"
+  ],
+  "placeName": "Wat Pho, Bangkok",
+  "country": "Thailand",
+  "lat": 13.7465,
+  "lng": 100.493,
+  "localDateTime": "2026-11-03T10:30",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 1,
+  "distanceKm": 0,
+  "tags": [
+   "bangkok",
+   "day1",
+   "wat-pho"
+  ],
+  "createdAt": "2026-11-03T03:45:00Z"
+ },
+ {
+  "id": "post-23",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-03",
+  "text": "Ayutthaya: the Buddha head among the roots of the fig tree is one of those images that gets even stranger in person. Each ruin costs 50 baht and is worth every satang. Hwy 32 put up with me, with just one lorry scare.",
+  "photos": [
+   "/photos/thailand-temple/ayutthaya-ruinas-arvores.jpg",
+   "/photos/thailand-temple/ayutthaya-buda-caido.jpg"
+  ],
+  "placeName": "Wat Mahathat",
+  "country": "Thailand",
+  "lat": 14.3569,
+  "lng": 100.5575,
+  "localDateTime": "2026-11-05T15:00",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 3,
+  "distanceKm": 85,
+  "tags": [
+   "ayutthaya",
+   "ruins",
+   "day3"
+  ],
+  "createdAt": "2026-11-05T08:15:00Z"
+ },
+ {
+  "id": "post-24",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-08",
+  "text": "Waking up at 5 am to see the Buddha at Wat Si Chum and finding, besides me, a nun and a dog. What luxury! The 15 metres of Buddha catching the light through that hole in the wall left me speechless.",
+  "photos": [
+   "/photos/thailand-temple/sukhothai-buda.jpg",
+   "/photos/thailand-temple/sukhothai-torres.jpg"
+  ],
+  "placeName": "Wat Si Chum",
+  "country": "Thailand",
+  "lat": 17.0227,
+  "lng": 99.6975,
+  "localDateTime": "2026-11-09T06:45",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 7,
+  "distanceKm": 45,
+  "tags": [
+   "sukhothai",
+   "sunrise",
+   "unesco"
+  ],
+  "createdAt": "2026-11-09T00:00:00Z"
+ },
+ {
+  "id": "post-25",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-09",
+  "text": "Lampang taught me two things today: the rain jacket is always at the bottom of the bag and Thailand only warns you when it is already too late. Two downpours, three hundred lorries and a bowl of kanom jeen nam ngiao to revive me. I'm dry and happy.",
+  "photos": [
+   "/photos/thailand-city/riquexa-rua.jpg",
+   "/photos/thailand-road/rua-arvores.jpg"
+  ],
+  "placeName": "Lampang Centre",
+  "country": "Thailand",
+  "lat": 18.2888,
+  "lng": 99.4908,
+  "localDateTime": "2026-11-10T16:30",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 8,
+  "distanceKm": 210,
+  "tags": [
+   "rain",
+   "lampang",
+   "hwy1"
+  ],
+  "createdAt": "2026-11-10T09:45:00Z"
+ },
+ {
+  "id": "post-26",
+  "authorId": "u-rafael",
+  "text": "Planning Tierra del Fuego: the map already has 14 pins and a budget that scares me. Tips from people who have been are welcome, so far I only have enthusiasm and a weather app.",
+  "photos": [
+   "/photos/world/patagonia-lago-montanhas.jpg"
+  ],
+  "placeName": "São Paulo",
+  "country": "Brazil",
+  "lat": -23.5505,
+  "lng": -46.6333,
+  "localDateTime": "2026-11-10T21:30",
+  "timezone": "America/Sao_Paulo",
+  "tags": [
+   "tierra-del-fuego",
+   "planning"
+  ],
+  "createdAt": "2026-11-11T00:30:00Z"
+ },
+ {
+  "id": "post-27",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-11",
+  "text": "Full service at Khun Somchai's workshop: oil, chain, pads. He showed me the old parts like a proud father. 1,150 baht and the CRF is purring again. Tomorrow we meet the 762 curves.",
+  "photos": [
+   "/photos/workshop-fuel/mota-em-reparacao.jpg",
+   "/photos/workshop-fuel/reparacao-oficina.jpg"
+  ],
+  "placeName": "Workshop in Nimman",
+  "country": "Thailand",
+  "lat": 18.796,
+  "lng": 98.975,
+  "localDateTime": "2026-11-12T11:00",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 10,
+  "distanceKm": 25,
+  "tags": [
+   "maintenance",
+   "chiang-mai",
+   "day10"
+  ],
+  "createdAt": "2026-11-12T04:15:00Z"
+ },
+ {
+  "id": "post-28",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "text": "Today I woke up early to take on the famous 762 curves to Pai. The morning began with fog and an incredible coffee in a small village just outside Chiang Mai.",
+  "photos": [
+   "/photos/thailand-road/curva-sinal-amarelo.jpg",
+   "/photos/thailand-jungle/nevoeiro-arvores.jpg"
+  ],
+  "placeName": "Chiang Mai",
+  "country": "Thailand",
+  "lat": 18.7883,
+  "lng": 98.9853,
+  "localDateTime": "2026-11-14T08:35",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 12,
+  "distanceKm": 183,
+  "tags": [
+   "pai",
+   "762-curves",
+   "fog",
+   "day12"
+  ],
+  "createdAt": "2026-11-14T01:35:00Z"
+ },
+ {
+  "id": "post-29",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-14",
+  "text": "762 curves done and I'm still smiling inside my helmet. In Pai, the canyon at sunset and a street noodle soup to close the day. If anyone asks me which is the best road of the trip so far, I know what to say.",
+  "photos": [
+   "/photos/thailand-road/estrada-montanha-vista.jpg",
+   "/photos/thailand-road/aerea-colinas-verdes.jpg"
+  ],
+  "placeName": "Pai Canyon",
+  "country": "Thailand",
+  "lat": 19.3029,
+  "lng": 98.4419,
+  "localDateTime": "2026-11-14T16:40",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 12,
+  "distanceKm": 70,
+  "tags": [
+   "pai",
+   "762-curves",
+   "canyon"
+  ],
+  "createdAt": "2026-11-14T09:55:00Z"
+ },
+ {
+  "id": "post-30",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-16",
+  "text": "Khao soi in Soppong, by the roadside, with a lady who talks to me in Thai as if I understood everything. I did: she meant that I was too thin. I asked for a second bowl.",
+  "photos": [
+   "/photos/thailand-food/khao-soi-tigela.jpg",
+   "/photos/thailand-food/mesa-pratos.jpg"
+  ],
+  "placeName": "Roadside Restaurant in Soppong",
+  "country": "Thailand",
+  "lat": 19.458,
+  "lng": 98.251,
+  "localDateTime": "2026-11-16T11:20",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 14,
+  "distanceKm": 55,
+  "tags": [
+   "khao-soi",
+   "food",
+   "soppong"
+  ],
+  "createdAt": "2026-11-16T04:35:00Z"
+ },
+ {
+  "id": "post-31",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-21",
+  "text": "Doi Inthanon: 2,565 metres up, 9 degrees and a fog you could cut with a knife. Me in a T-shirt and mesh vest, surrounded by Thais in down jackets up to their ears. The CRF climbed like a champion.",
+  "photos": [
+   "/photos/thailand-jungle/cascata-grande.jpg",
+   "/photos/thailand-jungle/nevoeiro-arvores.jpg"
+  ],
+  "placeName": "Doi Inthanon, Summit",
+  "country": "Thailand",
+  "lat": 18.5882,
+  "lng": 98.4867,
+  "localDateTime": "2026-11-20T11:30",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 18,
+  "distanceKm": 150,
+  "tags": [
+   "doi-inthanon",
+   "cold",
+   "highest-point"
+  ],
+  "createdAt": "2026-11-20T04:45:00Z"
+ },
+ {
+  "id": "post-32",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-23",
+  "text": "The White Temple at 9 am, almost no people. Sculptures, mirrors, hands reaching out of the ground. It is crazy art, in the best sense. Entry 100 baht, worth every one.",
+  "photos": [
+   "/photos/thailand-temple/templo-branco-dragao.jpg",
+   "/photos/thailand-temple/templo-branco-detalhes.jpg",
+   "/photos/thailand-temple/chiang-mai-templo-branco.jpg"
+  ],
+  "placeName": "Wat Rong Khun (White Temple)",
+  "country": "Thailand",
+  "lat": 19.8241,
+  "lng": 99.7632,
+  "localDateTime": "2026-11-24T09:15",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 22,
+  "distanceKm": 115,
+  "tags": [
+   "white-temple",
+   "chiang-rai",
+   "art"
+  ],
+  "createdAt": "2026-11-24T02:30:00Z"
+ },
+ {
+  "id": "post-33",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "entryId": "e-patagonia-01",
+  "text": "Ushuaia, the end of the world, and an Africa Twin with 89,000 km already that wants to do more. A stamp in the passport, an empanada in the stomach and the smile of an old sailor.",
+  "photos": [
+   "/photos/world/patagonia-lago-montanhas.jpg"
+  ],
+  "placeName": "Ushuaia",
+  "country": "Argentina",
+  "lat": -54.8019,
+  "lng": -68.303,
+  "localDateTime": "2026-11-28T10:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 1,
+  "distanceKm": 0,
+  "tags": [
+   "ushuaia",
+   "departure",
+   "ruta40"
+  ],
+  "createdAt": "2026-11-28T13:15:00Z"
+ },
+ {
+  "id": "post-34",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-26",
+  "text": "Back in Bangkok after 320 km of Hwy 1 and the most aggressive traffic of my life. New Dunlop tyres, a new air filter and a lesson: never take a bike in for maintenance without coffee. South next!",
+  "photos": [
+   "/photos/workshop-fuel/reparacao-motor.jpg",
+   "/photos/thailand-city/banguecoque-crepusculo.jpg"
+  ],
+  "placeName": "Workshop in Chatuchak",
+  "country": "Thailand",
+  "lat": 13.799,
+  "lng": 100.55,
+  "localDateTime": "2026-11-30T11:00",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 28,
+  "distanceKm": 320,
+  "tags": [
+   "bangkok",
+   "tyres",
+   "maintenance"
+  ],
+  "createdAt": "2026-11-30T04:15:00Z"
+ },
+ {
+  "id": "post-35",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "entryId": "e-patagonia-02",
+  "text": "Ruta 40 with an 80 km/h crosswind. Guanacos watching me go by and a road without end. The Africa Twin leans over and I hang on.",
+  "photos": [
+   "/photos/world/patagonia-lago-montanhas.jpg"
+  ],
+  "placeName": "Rio Grande",
+  "country": "Argentina",
+  "lat": -53.7877,
+  "lng": -67.709,
+  "localDateTime": "2026-11-30T16:30",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 3,
+  "distanceKm": 210,
+  "tags": [
+   "ruta40",
+   "wind"
+  ],
+  "createdAt": "2026-11-30T19:45:00Z"
+ },
+ {
+  "id": "post-36",
+  "authorId": "u-chiara",
+  "tripId": "trip-laos",
+  "entryId": "e-laos-01",
+  "text": "Vientiane at sunset: a brass-coloured Mekong, an ice-cold Beerlao and a Himalayan resting against a palm tree. I said little but saw a lot.",
+  "photos": [
+   "/photos/world/laos-aldeia-rio.jpg"
+  ],
+  "placeName": "Vientiane",
+  "country": "Laos",
+  "lat": 17.9757,
+  "lng": 102.6331,
+  "localDateTime": "2026-12-01T16:00",
+  "timezone": "Asia/Vientiane",
+  "tripDay": 1,
+  "distanceKm": 0,
+  "tags": [
+   "vientiane",
+   "mekong"
+  ],
+  "createdAt": "2026-12-01T09:15:00Z"
+ },
+ {
+  "id": "post-37",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-29",
+  "text": "Kayaking on Cheow Lan lake, in Khao Sok. Karsts everywhere, monkeys and me paddling badly. At night, a floating house and rain on the roof. If this is living, I don't want anything else.",
+  "photos": [
+   "/photos/thailand-beach/karsts-praia.jpg",
+   "/photos/thailand-jungle/cascata-selva.jpg"
+  ],
+  "placeName": "Khao Sok National Park",
+  "country": "Thailand",
+  "lat": 8.912,
+  "lng": 98.529,
+  "localDateTime": "2026-12-05T10:00",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 33,
+  "distanceKm": 270,
+  "tags": [
+   "khao-sok",
+   "kayak",
+   "forest"
+  ],
+  "createdAt": "2026-12-05T03:15:00Z"
+ },
+ {
+  "id": "post-38",
+  "authorId": "u-chiara",
+  "tripId": "trip-laos",
+  "entryId": "e-laos-03",
+  "text": "Luang Prabang at 6 am: orange-robed monks in a silent line, the smell of incense, soft light. I photographed from a distance, out of respect. The rest is only on my memory card.",
+  "photos": [
+   "/photos/world/laos-arrozais-terraco.jpg"
+  ],
+  "placeName": "Luang Prabang",
+  "country": "Laos",
+  "lat": 19.8856,
+  "lng": 102.1347,
+  "localDateTime": "2026-12-06T06:10",
+  "timezone": "Asia/Vientiane",
+  "tripDay": 6,
+  "distanceKm": 230,
+  "tags": [
+   "luang-prabang",
+   "monks"
+  ],
+  "createdAt": "2026-12-05T23:25:00Z"
+ },
+ {
+  "id": "post-39",
+  "authorId": "u-chiara",
+  "tripId": "trip-laos",
+  "entryId": "e-laos-04",
+  "text": "Kuang Si at 8 am with the pools to myself for 20 minutes. Turquoise water, rescued bears and a lot of silence. Tripod, ND filter and plenty of patience.",
+  "photos": [
+   "/photos/world/laos-aldeia-rio.jpg",
+   "/photos/world/laos-vale-estrada.jpg"
+  ],
+  "placeName": "Kuang Si Falls",
+  "country": "Laos",
+  "lat": 19.7516,
+  "lng": 101.9923,
+  "localDateTime": "2026-12-08T10:45",
+  "timezone": "Asia/Vientiane",
+  "tripDay": 8,
+  "distanceKm": 60,
+  "tags": [
+   "kuang-si",
+   "waterfall"
+  ],
+  "createdAt": "2026-12-08T04:00:00Z"
+ },
+ {
+  "id": "post-40",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-30",
+  "text": "Mee hokkien in a Sino-Portuguese house in Phuket old town. Thick noodles, prawn, squid and a sauce I won't forget. The colourful streets in the late afternoon are pure cinema.",
+  "photos": [
+   "/photos/thailand-food/noodles-ovo.jpg",
+   "/photos/thailand-city/tuktuk-noite.jpg"
+  ],
+  "placeName": "Phuket Old Town",
+  "country": "Thailand",
+  "lat": 7.884,
+  "lng": 98.388,
+  "localDateTime": "2026-12-08T19:00",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 36,
+  "distanceKm": 220,
+  "tags": [
+   "phuket",
+   "mee-hokkien",
+   "old-town"
+  ],
+  "createdAt": "2026-12-08T12:15:00Z"
+ },
+ {
+  "id": "post-41",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-31",
+  "text": "Cape Promthep, the last sunset of southern Phuket, with fishing boats like dots on the horizon. A French couple gave me a beer. It isn't all about bikes.",
+  "photos": [
+   "/photos/thailand-beach/mar-dia.jpg",
+   "/photos/thailand-beach/longtail-ilha-rochosa.jpg"
+  ],
+  "placeName": "Cape Promthep",
+  "country": "Thailand",
+  "lat": 7.76,
+  "lng": 98.305,
+  "localDateTime": "2026-12-10T18:10",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 38,
+  "distanceKm": 40,
+  "tags": [
+   "phuket",
+   "sunset",
+   "promthep"
+  ],
+  "createdAt": "2026-12-10T11:25:00Z"
+ },
+ {
+  "id": "post-42",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "entryId": "e-patagonia-03",
+  "text": "Perito Moreno: a blue wall, cracking. I spent two hours on the walkway just listening to the ice fall in chunks the size of buildings.",
+  "photos": [
+   "/photos/world/patagonia-glaciar.jpg",
+   "/photos/world/patagonia-rio-glaciar.jpg"
+  ],
+  "placeName": "Perito Moreno",
+  "country": "Argentina",
+  "lat": -50.496,
+  "lng": -73.137,
+  "localDateTime": "2026-12-10T11:30",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 13,
+  "distanceKm": 80,
+  "tags": [
+   "glacier",
+   "perito-moreno"
+  ],
+  "createdAt": "2026-12-10T14:45:00Z"
+ },
+ {
+  "id": "post-43",
+  "authorId": "u-chiara",
+  "tripId": "trip-laos",
+  "entryId": "e-laos-05",
+  "text": "Nong Khiaw. Dramatic cliffs, a green river and a room over the water with no signal. I'm considering not going back to civilisation.",
+  "photos": [
+   "/photos/world/laos-vale-estrada.jpg"
+  ],
+  "placeName": "Nong Khiaw",
+  "country": "Laos",
+  "lat": 20.5667,
+  "lng": 102.6167,
+  "localDateTime": "2026-12-12T17:20",
+  "timezone": "Asia/Vientiane",
+  "tripDay": 12,
+  "distanceKm": 140,
+  "tags": [
+   "nong-khiaw",
+   "laos"
+  ],
+  "createdAt": "2026-12-12T10:35:00Z"
+ },
+ {
+  "id": "post-44",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "entryId": "e-patagonia-04",
+  "text": "El Chaltén and Fitz Roy peeking out between clouds. Five minutes without wind and I took off my helmet to listen to the silence.",
+  "photos": [
+   "/photos/world/patagonia-rio-glaciar.jpg"
+  ],
+  "placeName": "Ruta 23",
+  "country": "Argentina",
+  "lat": -49.3315,
+  "lng": -72.886,
+  "localDateTime": "2026-12-12T13:45",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 15,
+  "distanceKm": 215,
+  "tags": [
+   "fitz-roy",
+   "el-chalten"
+  ],
+  "createdAt": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "post-45",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "text": "Today I stopped at a petrol station in the middle of nowhere, with a red fuel pump and a dog on guard. 180 km without a soul. The owner offered me mate and a story from 1978. I accepted both.",
+  "photos": [
+   "/photos/workshop-fuel/bomba-deserto.jpg"
+  ],
+  "placeName": "Ruta 40, Santa Cruz",
+  "country": "Argentina",
+  "lat": -49.9,
+  "lng": -70.1,
+  "localDateTime": "2026-12-14T12:10",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 17,
+  "distanceKm": 180,
+  "tags": [
+   "patagonia",
+   "fuel-station",
+   "mate"
+  ],
+  "createdAt": "2026-12-14T15:10:00Z"
+ },
+ {
+  "id": "post-46",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-33",
+  "text": "1,237 steps at Tiger Cave Temple at 7:30 in the morning, competing with monkeys for my snack. My legs no longer feel anything, but the view of karsts to the horizon cured me. Coming down was worse!",
+  "photos": [
+   "/photos/thailand-beach/ilha-vista-aerea.jpg",
+   "/photos/thailand-beach/phi-phi-baia.jpg"
+  ],
+  "placeName": "Wat Tham Suea (Tiger Cave Temple)",
+  "country": "Thailand",
+  "lat": 8.12,
+  "lng": 98.925,
+  "localDateTime": "2026-12-19T07:30",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 47,
+  "distanceKm": 50,
+  "tags": [
+   "krabi",
+   "tiger-cave",
+   "steps"
+  ],
+  "createdAt": "2026-12-19T00:45:00Z"
+ },
+ {
+  "id": "post-47",
+  "authorId": "u-sean",
+  "tripId": "trip-thailand",
+  "entryId": "e-th-34",
+  "text": "Krabi, 50 days of travel, 3,970 km logged, two pairs of ripped trousers and a bike that has put up with everything. I'm on the pier watching the boats head home. I still don't know if I want to go back.",
+  "photos": [
+   "/photos/thailand-beach/longtail-ancorados.jpg",
+   "/photos/thailand-beach/barcos-flutuando.jpg"
+  ],
+  "placeName": "Krabi Town Pier",
+  "country": "Thailand",
+  "lat": 8.0863,
+  "lng": 98.9063,
+  "localDateTime": "2026-12-22T18:30",
+  "timezone": "Asia/Bangkok",
+  "tripDay": 50,
+  "distanceKm": 25,
+  "tags": [
+   "krabi",
+   "reflection",
+   "day50"
+  ],
+  "createdAt": "2026-12-22T11:45:00Z"
+ },
+ {
+  "id": "post-48",
+  "authorId": "u-klaus",
+  "tripId": "trip-patagonia",
+  "entryId": "e-patagonia-05",
+  "text": "Arrived in El Calafate in a light drizzle and with a lion's appetite. Roast lamb for 22 euros and a blue lake that made me forget the tiredness. New tyres tomorrow.",
+  "photos": [
+   "/photos/world/patagonia-lago-montanhas.jpg"
+  ],
+  "placeName": "El Calafate",
+  "country": "Argentina",
+  "lat": -50.3374,
+  "lng": -72.2648,
+  "localDateTime": "2026-12-22T17:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "tripDay": 25,
+  "distanceKm": 250,
+  "tags": [
+   "calafate",
+   "rest"
+  ],
+  "createdAt": "2026-12-22T20:15:00Z"
+ }
+]

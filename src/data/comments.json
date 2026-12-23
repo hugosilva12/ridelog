@@ -1,0 +1,653 @@
+[
+ {
+  "id": "c-78",
+  "targetType": "trip",
+  "targetId": "trip-portugal",
+  "authorId": "u-ines",
+  "text": "Miranda to Sagres on a Ténéré, that's the kind of trip that inspires me. Nice one!",
+  "createdAt": "2025-06-23T10:00:00Z"
+ },
+ {
+  "id": "c-52",
+  "targetType": "post",
+  "targetId": "post-04",
+  "authorId": "u-ines",
+  "text": "What a marvel, Lucía. Dunes and stars, a combination I'd love to repeat.",
+  "createdAt": "2026-03-19T18:45:00Z"
+ },
+ {
+  "id": "c-53",
+  "targetType": "post",
+  "targetId": "post-04",
+  "authorId": "u-alvaro",
+  "text": "Lucía says she knows the constellations but she was actually making up names. Don't tell anyone.",
+  "createdAt": "2026-03-19T19:55:00Z"
+ },
+ {
+  "id": "c-54",
+  "targetType": "post",
+  "targetId": "post-04",
+  "authorId": "u-sean",
+  "text": "Fantastic photos. The Sahara goes straight onto the list for after Vietnam.",
+  "createdAt": "2026-03-19T22:55:00Z"
+ },
+ {
+  "id": "c-61",
+  "targetType": "post",
+  "targetId": "post-06",
+  "authorId": "u-ines",
+  "text": "Cheese scone and Bealach na Bà. Scottish perfection, James.",
+  "createdAt": "2026-06-07T13:10:00Z"
+ },
+ {
+  "id": "c-62",
+  "targetType": "post",
+  "targetId": "post-07",
+  "authorId": "u-sean",
+  "text": "Five days and three of them sunny! That's Scottish luck.",
+  "createdAt": "2026-06-10T18:05:00Z"
+ },
+ {
+  "id": "c-48",
+  "targetType": "post",
+  "targetId": "post-10",
+  "authorId": "u-sean",
+  "text": "Stelvio in the morning without the crowds is a luxury! What tyres are you running on Dona Greta?",
+  "createdAt": "2026-07-10T11:25:00Z"
+ },
+ {
+  "id": "c-49",
+  "targetType": "post",
+  "targetId": "post-10",
+  "authorId": "u-ines",
+  "text": "Metzeler Karoo 4, @seanontheroad. Serious grip and they last me thousands of km.",
+  "parentId": "c-48",
+  "createdAt": "2026-07-10T13:55:00Z"
+ },
+ {
+  "id": "c-50",
+  "targetType": "post",
+  "targetId": "post-10",
+  "authorId": "u-julien",
+  "text": "I was there in September and it was packed. Good strategy of yours.",
+  "createdAt": "2026-07-10T15:15:00Z"
+ },
+ {
+  "id": "c-51",
+  "targetType": "post",
+  "targetId": "post-11",
+  "authorId": "u-james",
+  "text": "The Dolomites! Did you miss your classic end-of-day coffee? It must have been a delight.",
+  "createdAt": "2026-07-14T16:55:00Z"
+ },
+ {
+  "id": "c-69",
+  "targetType": "post",
+  "targetId": "post-13",
+  "authorId": "u-lucia",
+  "text": "Good tip, Inês. Coins for the tolls are essential, I've lost a pass because of it before.",
+  "createdAt": "2026-08-02T19:50:00Z"
+ },
+ {
+  "id": "c-60",
+  "targetType": "post",
+  "targetId": "post-14",
+  "authorId": "u-klaus",
+  "text": "Dettifoss with spray on the visor, I know it well. The most powerful waterfall in Europe deserves a wet helmet.",
+  "createdAt": "2026-08-04T16:35:00Z"
+ },
+ {
+  "id": "c-59",
+  "targetType": "post",
+  "targetId": "post-15",
+  "authorId": "u-lucia",
+  "text": "Iceland! You have to tell us more about the crosswinds. They say it blows with a vengeance.",
+  "createdAt": "2026-08-08T17:00:00Z"
+ },
+ {
+  "id": "c-71",
+  "targetType": "post",
+  "targetId": "post-17",
+  "authorId": "u-ines",
+  "text": "Have a good ride, Julien! Watch out on the first stage, the Fernpass is treacherous in the rain.",
+  "createdAt": "2026-09-05T07:30:00Z"
+ },
+ {
+  "id": "c-72",
+  "targetType": "post",
+  "targetId": "post-18",
+  "authorId": "u-alvaro",
+  "text": "Unpaved Gavia on a DesertX is the best combination in the world. Healthy envy.",
+  "createdAt": "2026-09-09T09:50:00Z"
+ },
+ {
+  "id": "c-68",
+  "targetType": "post",
+  "targetId": "post-19",
+  "authorId": "u-james",
+  "text": "Waving at trucks is the best tradition of the outback. Respect.",
+  "createdAt": "2026-09-14T09:00:00Z"
+ },
+ {
+  "id": "c-67",
+  "targetType": "post",
+  "targetId": "post-20",
+  "authorId": "u-rafael",
+  "text": "V-Strom and 92,500 km! That's a legend. What oil do you use?",
+  "createdAt": "2026-10-04T03:00:00Z"
+ },
+ {
+  "id": "c-63",
+  "targetType": "post",
+  "targetId": "post-21",
+  "authorId": "u-julien",
+  "text": "Water in the tank? For Mongolia, take a filter and a 10-litre jerry can. I've heard it's madness without them.",
+  "createdAt": "2026-10-18T10:45:00Z"
+ },
+ {
+  "id": "c-64",
+  "targetType": "post",
+  "targetId": "post-21",
+  "authorId": "u-alvaro",
+  "text": "Good tip, @julien.desertx. I already had the jerry can on the list, just the filter missing.",
+  "parentId": "c-63",
+  "createdAt": "2026-10-18T12:15:00Z"
+ },
+ {
+  "id": "c-01",
+  "targetType": "post",
+  "targetId": "post-22",
+  "authorId": "u-ines",
+  "text": "Wat Pho is a classic! Ready for the 250 baht massages? They say the ones there are legendary and painful.",
+  "createdAt": "2026-11-03T05:20:00Z"
+ },
+ {
+  "id": "c-02",
+  "targetType": "post",
+  "targetId": "post-22",
+  "authorId": "u-sean",
+  "text": "@ines.e.a.gs I promise to try, but after six weeks on a bike I really need one.",
+  "parentId": "c-01",
+  "createdAt": "2026-11-03T08:20:00Z"
+ },
+ {
+  "id": "c-03",
+  "targetType": "post",
+  "targetId": "post-22",
+  "authorId": "u-klaus",
+  "text": "Safe travels, Sean. One tip: always drink bottled water from a sealed bottle for the first few days, the stomach adapts more slowly than the legs.",
+  "createdAt": "2026-11-03T08:45:00Z"
+ },
+ {
+  "id": "c-04",
+  "targetType": "post",
+  "targetId": "post-23",
+  "authorId": "u-julien",
+  "text": "Ayutthaya by motorbike is a luxury. By the way, what's the chain like on second-hand CRF300Ls over there? My DesertX is always begging for a new one.",
+  "createdAt": "2026-11-05T10:15:00Z"
+ },
+ {
+  "id": "c-05",
+  "targetType": "post",
+  "targetId": "post-23",
+  "authorId": "u-sean",
+  "text": "Original chain and already looking pretty tired. I swapped it in Chiang Mai for a new one, 1,150 baht with full service.",
+  "parentId": "c-04",
+  "createdAt": "2026-11-05T13:15:00Z"
+ },
+ {
+  "id": "c-06",
+  "targetType": "post",
+  "targetId": "post-24",
+  "authorId": "u-chiara",
+  "text": "These photos! I have to go back to Sukhothai at sunrise. Did you use a tripod or lean against a wall?",
+  "createdAt": "2026-11-09T01:00:00Z"
+ },
+ {
+  "id": "c-07",
+  "targetType": "post",
+  "targetId": "post-24",
+  "authorId": "u-sean",
+  "text": "Leaning against a laterite wall, Chiara. A phone and a held breath solve a lot.",
+  "parentId": "c-06",
+  "createdAt": "2026-11-09T03:20:00Z"
+ },
+ {
+  "id": "c-08",
+  "targetType": "post",
+  "targetId": "post-25",
+  "authorId": "u-james",
+  "text": "Two storms in one day? Welcome to my life as a Leeds biker. Rain jacket always to hand, mate!",
+  "createdAt": "2026-11-10T10:35:00Z"
+ },
+ {
+  "id": "c-09",
+  "targetType": "post",
+  "targetId": "post-25",
+  "authorId": "u-sean",
+  "text": "Lesson learned. Now it's always at the top of the bag. You should have seen my face with water pouring into my boots.",
+  "parentId": "c-08",
+  "createdAt": "2026-11-10T13:55:00Z"
+ },
+ {
+  "id": "c-10",
+  "targetType": "post",
+  "targetId": "post-25",
+  "authorId": "u-ines",
+  "text": "Kanom jeen nam ngiao is perfect for rainy days. Already missing it.",
+  "createdAt": "2026-11-10T15:05:00Z"
+ },
+ {
+  "id": "c-65",
+  "targetType": "post",
+  "targetId": "post-26",
+  "authorId": "u-sean",
+  "text": "Tierra del Fuego is a dream! Start with the tyres and the waterproofs, the rest sorts itself out on the road.",
+  "createdAt": "2026-11-11T02:10:00Z"
+ },
+ {
+  "id": "c-66",
+  "targetType": "post",
+  "targetId": "post-26",
+  "authorId": "u-klaus",
+  "text": "I'm riding down that road right now. Ruta 40 is a friend of wind and silence. Write to me if you want tips.",
+  "createdAt": "2026-11-11T03:50:00Z"
+ },
+ {
+  "id": "c-11",
+  "targetType": "post",
+  "targetId": "post-27",
+  "authorId": "u-alvaro",
+  "text": "A good mechanic is worth gold! How was the chain, very stretched or just dry? Asking as a professional mechanic.",
+  "createdAt": "2026-11-12T04:55:00Z"
+ },
+ {
+  "id": "c-12",
+  "targetType": "post",
+  "targetId": "post-27",
+  "authorId": "u-sean",
+  "text": "@alvaro.tenere it was dry with a few stiff links, I didn't even touch the sprockets again. Lubed it and tensioning was enough.",
+  "parentId": "c-11",
+  "createdAt": "2026-11-12T07:35:00Z"
+ },
+ {
+  "id": "c-13",
+  "targetType": "post",
+  "targetId": "post-27",
+  "authorId": "u-rafael",
+  "text": "Which garage in Chiang Mai? I'm going there in February with the NC and want to feel at ease.",
+  "createdAt": "2026-11-12T12:35:00Z"
+ },
+ {
+  "id": "c-14",
+  "targetType": "post",
+  "targetId": "post-27",
+  "authorId": "u-sean",
+  "text": "The garage in Nimman, ask for Khun Somchai. I've already left a review in the app, you'll like it.",
+  "parentId": "c-13",
+  "createdAt": "2026-11-12T14:55:00Z"
+ },
+ {
+  "id": "c-15",
+  "targetType": "post",
+  "targetId": "post-28",
+  "authorId": "u-julien",
+  "text": "762 curves! A road to dream about. You're lucky to catch the morning with fog, it's magical. Did the tyres hold up well?",
+  "createdAt": "2026-11-14T03:35:00Z"
+ },
+ {
+  "id": "c-17",
+  "targetType": "post",
+  "targetId": "post-28",
+  "authorId": "u-liam",
+  "text": "Hay que ir despacito. I rode the curves in February and only stopped for the condensed-milk coffee in Mae Malai. Worth every baht.",
+  "createdAt": "2026-11-14T04:55:00Z"
+ },
+ {
+  "id": "c-16",
+  "targetType": "post",
+  "targetId": "post-28",
+  "authorId": "u-sean",
+  "text": "The worn Dunlops still held, but I missed grip on the descent. I have new tyres waiting in Bangkok.",
+  "parentId": "c-15",
+  "createdAt": "2026-11-14T05:35:00Z"
+ },
+ {
+  "id": "c-18",
+  "targetType": "post",
+  "targetId": "post-28",
+  "authorId": "u-lucia",
+  "text": "Marvellous Sean, it looks like a film. Did you stay in central Pai or on the outskirts?",
+  "createdAt": "2026-11-14T08:15:00Z"
+ },
+ {
+  "id": "c-19",
+  "targetType": "post",
+  "targetId": "post-28",
+  "authorId": "u-sean",
+  "text": "I stayed in a bamboo bungalow near the canyon, 400 baht a night with breakfast.",
+  "parentId": "c-18",
+  "createdAt": "2026-11-14T08:55:00Z"
+ },
+ {
+  "id": "c-20",
+  "targetType": "post",
+  "targetId": "post-29",
+  "authorId": "u-klaus",
+  "text": "The sunset at Pai Canyon is one of the best in the region. Be careful on the ridges, they're narrow and don't forgive you at night.",
+  "createdAt": "2026-11-14T11:05:00Z"
+ },
+ {
+  "id": "c-21",
+  "targetType": "post",
+  "targetId": "post-29",
+  "authorId": "u-chiara",
+  "text": "I went last December. I photographed the canyon at 5pm and ran out of battery. Learn from my mistakes: bring a power bank.",
+  "createdAt": "2026-11-14T13:35:00Z"
+ },
+ {
+  "id": "c-74",
+  "targetType": "entry",
+  "targetId": "e-th-13",
+  "authorId": "u-julien",
+  "text": "This stage is amazing. Are you carrying an action camera? I'd love to see the 762 curves on video.",
+  "createdAt": "2026-11-14T15:00:00Z"
+ },
+ {
+  "id": "c-75",
+  "targetType": "entry",
+  "targetId": "e-th-13",
+  "authorId": "u-sean",
+  "text": "I've got a GoPro but the battery lasts less than my optimism. I'm already editing.",
+  "createdAt": "2026-11-14T17:30:00Z"
+ },
+ {
+  "id": "c-22",
+  "targetType": "post",
+  "targetId": "post-30",
+  "authorId": "u-ines",
+  "text": "Khao soi is perfect. By the way, spicy or mild? I ask because I order mild and lose the locals' respect.",
+  "createdAt": "2026-11-16T05:25:00Z"
+ },
+ {
+  "id": "c-23",
+  "targetType": "post",
+  "targetId": "post-30",
+  "authorId": "u-sean",
+  "text": "I ordered medium and cried. The lady brought me an iced tea, laughing at me.",
+  "parentId": "c-22",
+  "createdAt": "2026-11-16T07:15:00Z"
+ },
+ {
+  "id": "c-24",
+  "targetType": "post",
+  "targetId": "post-30",
+  "authorId": "u-rafael",
+  "text": "When you get to Mae Hong Son, try the khao soi at the restaurant by the lake. They say it's the best.",
+  "createdAt": "2026-11-16T08:35:00Z"
+ },
+ {
+  "id": "c-25",
+  "targetType": "post",
+  "targetId": "post-31",
+  "authorId": "u-anouk",
+  "text": "9 degrees in the middle of Southeast Asia! Did the bike cope well with the thin air? My 890 complained at 2,500 m.",
+  "createdAt": "2026-11-20T06:05:00Z"
+ },
+ {
+  "id": "c-26",
+  "targetType": "post",
+  "targetId": "post-31",
+  "authorId": "u-sean",
+  "text": "The CRF300L is fuel-injected, so I barely noticed. What I did notice was the cold in my summer gloves.",
+  "parentId": "c-25",
+  "createdAt": "2026-11-20T09:15:00Z"
+ },
+ {
+  "id": "c-27",
+  "targetType": "post",
+  "targetId": "post-31",
+  "authorId": "u-ethan",
+  "text": "We get days like that in Queenstown too, T-shirt in the morning and a down jacket in the afternoon. Magnificent!",
+  "createdAt": "2026-11-20T10:05:00Z"
+ },
+ {
+  "id": "c-77",
+  "targetType": "entry",
+  "targetId": "e-th-21",
+  "authorId": "u-chiara",
+  "text": "Doi Inthanon on a clear day is another story, but the fog adds drama. Beautiful!",
+  "createdAt": "2026-11-20T12:40:00Z"
+ },
+ {
+  "id": "c-73",
+  "targetType": "trip",
+  "targetId": "trip-thailand",
+  "authorId": "u-klaus",
+  "text": "Following this trip is my end-of-day pastime. Keep going, Sean!",
+  "createdAt": "2026-11-20T18:10:00Z"
+ },
+ {
+  "id": "c-28",
+  "targetType": "post",
+  "targetId": "post-32",
+  "authorId": "u-lucia",
+  "text": "What a crazy temple! I don't know if it's the most beautiful or the strangest in the world. I loved the mirror details.",
+  "createdAt": "2026-11-24T03:15:00Z"
+ },
+ {
+  "id": "c-29",
+  "targetType": "post",
+  "targetId": "post-32",
+  "authorId": "u-julien",
+  "text": "I arrived at 11am and it was like a fairground. You did well to get up early, Sean.",
+  "createdAt": "2026-11-24T05:10:00Z"
+ },
+ {
+  "id": "c-30",
+  "targetType": "post",
+  "targetId": "post-32",
+  "authorId": "u-sean",
+  "text": "@julien.desertx can't imagine, the luck was waking up with the chickens. Even so, there was a coach group at 9:30.",
+  "parentId": "c-29",
+  "createdAt": "2026-11-24T06:10:00Z"
+ },
+ {
+  "id": "c-76",
+  "targetType": "trip",
+  "targetId": "trip-thailand",
+  "authorId": "u-ines",
+  "text": "What a trip! The Chiang Rai photos made me jealous.",
+  "createdAt": "2026-11-26T20:00:00Z"
+ },
+ {
+  "id": "c-31",
+  "targetType": "post",
+  "targetId": "post-34",
+  "authorId": "u-klaus",
+  "text": "New tyres before the South, good decision. The roads there get heavier rain and the limestone curves are treacherous.",
+  "createdAt": "2026-11-30T05:45:00Z"
+ },
+ {
+  "id": "c-32",
+  "targetType": "post",
+  "targetId": "post-34",
+  "authorId": "u-liam",
+  "text": "Dunlop Trailmax are excellent, I used them in Australia. Good choice!",
+  "createdAt": "2026-11-30T07:55:00Z"
+ },
+ {
+  "id": "c-33",
+  "targetType": "post",
+  "targetId": "post-37",
+  "authorId": "u-chiara",
+  "text": "Khao Sok! I want to go. Did you do the kayak trip early in the morning? They say there are fewer boats and the light is better.",
+  "createdAt": "2026-12-05T03:45:00Z"
+ },
+ {
+  "id": "c-34",
+  "targetType": "post",
+  "targetId": "post-37",
+  "authorId": "u-sean",
+  "text": "I set off at 6:30, Chiara, with just a guide and a Belgian couple. The mist over the lake was worth every minute of sleep.",
+  "parentId": "c-33",
+  "createdAt": "2026-12-05T05:25:00Z"
+ },
+ {
+  "id": "c-35",
+  "targetType": "post",
+  "targetId": "post-37",
+  "authorId": "u-ethan",
+  "text": "If you see a gibbon, send me a photo, please.",
+  "createdAt": "2026-12-05T06:35:00Z"
+ },
+ {
+  "id": "c-79",
+  "targetType": "trip",
+  "targetId": "trip-laos",
+  "authorId": "u-sean",
+  "text": "Safe travels, Chiara! I'm waiting to see the Phonsavan photos.",
+  "createdAt": "2026-12-05T19:00:00Z"
+ },
+ {
+  "id": "c-57",
+  "targetType": "post",
+  "targetId": "post-39",
+  "authorId": "u-sean",
+  "text": "Turquoise water and silence! Are you already writing the next article for National Geographic?",
+  "createdAt": "2026-12-08T05:30:00Z"
+ },
+ {
+  "id": "c-58",
+  "targetType": "post",
+  "targetId": "post-39",
+  "authorId": "u-chiara",
+  "text": "Only if they pay in Beerlao, Sean!",
+  "parentId": "c-57",
+  "createdAt": "2026-12-08T08:50:00Z"
+ },
+ {
+  "id": "c-36",
+  "targetType": "post",
+  "targetId": "post-40",
+  "authorId": "u-ines",
+  "text": "Mee hokkien! My favourite food in Phuket. Have you had the chance to try the oh-tao yet?",
+  "createdAt": "2026-12-08T13:15:00Z"
+ },
+ {
+  "id": "c-37",
+  "targetType": "post",
+  "targetId": "post-40",
+  "authorId": "u-sean",
+  "text": "Not yet, @ines.e.a.gs, but it's on the list for tomorrow. I promise to review it carefully.",
+  "parentId": "c-36",
+  "createdAt": "2026-12-08T16:45:00Z"
+ },
+ {
+  "id": "c-38",
+  "targetType": "post",
+  "targetId": "post-41",
+  "authorId": "u-alvaro",
+  "text": "Sunset at Cape Promthep! Watch out for the monkeys in the car park, they stole a helmet from me there. I'm still paying for it.",
+  "createdAt": "2026-12-10T12:45:00Z"
+ },
+ {
+  "id": "c-39",
+  "targetType": "post",
+  "targetId": "post-41",
+  "authorId": "u-julien",
+  "text": "Well, when you're back in France, the beer's on me. But only if you bring photos of all the sunsets.",
+  "createdAt": "2026-12-10T15:45:00Z"
+ },
+ {
+  "id": "c-55",
+  "targetType": "post",
+  "targetId": "post-42",
+  "authorId": "u-anouk",
+  "text": "Perito Moreno! I've always wanted to go. Was it very hard to get there by motorbike? Is there strong wind in the area?",
+  "createdAt": "2026-12-10T15:45:00Z"
+ },
+ {
+  "id": "c-56",
+  "targetType": "post",
+  "targetId": "post-42",
+  "authorId": "u-klaus",
+  "text": "Some wind, @anouk.noord, but the road is paved all the way to the park. You can go with peace of mind.",
+  "parentId": "c-55",
+  "createdAt": "2026-12-10T16:45:00Z"
+ },
+ {
+  "id": "c-70",
+  "targetType": "post",
+  "targetId": "post-45",
+  "authorId": "u-ethan",
+  "text": "Mate with a gaucho in the middle of nowhere, that's how you live. Good road, Klaus!",
+  "createdAt": "2026-12-14T16:20:00Z"
+ },
+ {
+  "id": "c-40",
+  "targetType": "post",
+  "targetId": "post-46",
+  "authorId": "u-james",
+  "text": "1,237 steps? I've done them with one leg down. Respect! Your legs come back in three days.",
+  "createdAt": "2026-12-19T01:45:00Z"
+ },
+ {
+  "id": "c-41",
+  "targetType": "post",
+  "targetId": "post-46",
+  "authorId": "u-lucia",
+  "text": "I'd only go if there was a cable car. Congratulations on the courage, Sean.",
+  "createdAt": "2026-12-19T03:45:00Z"
+ },
+ {
+  "id": "c-42",
+  "targetType": "post",
+  "targetId": "post-46",
+  "authorId": "u-sean",
+  "text": "@lucia.sobre.dos.ruedas there's no cable car, but the monkeys act as private security. Going down was worse!",
+  "parentId": "c-41",
+  "createdAt": "2026-12-19T04:10:00Z"
+ },
+ {
+  "id": "c-43",
+  "targetType": "post",
+  "targetId": "post-47",
+  "authorId": "u-klaus",
+  "text": "Fifty days, three thousand nine hundred and seventy kilometres. Congratulations, Sean. The road doesn't end, it just changes colour.",
+  "createdAt": "2026-12-22T12:25:00Z"
+ },
+ {
+  "id": "c-44",
+  "targetType": "post",
+  "targetId": "post-47",
+  "authorId": "u-ines",
+  "text": "What a trip! Do you have a destination for the next one? Vietnam, right? The Ho Chi Minh route calls for a bike like yours.",
+  "createdAt": "2026-12-22T13:20:00Z"
+ },
+ {
+  "id": "c-45",
+  "targetType": "post",
+  "targetId": "post-47",
+  "authorId": "u-sean",
+  "text": "March 2027, @ines.e.a.gs. If any companions turn up, all the better.",
+  "parentId": "c-44",
+  "createdAt": "2026-12-22T14:20:00Z"
+ },
+ {
+  "id": "c-46",
+  "targetType": "post",
+  "targetId": "post-47",
+  "authorId": "u-chiara",
+  "text": "Congratulations! When you pass through Laos, the Himalayan and I will be around for a coffee in Nong Khiaw.",
+  "createdAt": "2026-12-22T14:35:00Z"
+ },
+ {
+  "id": "c-47",
+  "targetType": "post",
+  "targetId": "post-47",
+  "authorId": "u-rafael",
+  "text": "Inspiring! I'll use your account as a compass for my first big trip.",
+  "createdAt": "2026-12-22T18:25:00Z"
+ }
+]

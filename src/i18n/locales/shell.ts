@@ -1,0 +1,32 @@
+import type { Dict } from '..'
+
+const d: Dict = {
+  'quick.title': { pt: 'O que queres registar?', en: 'What do you want to log?', th: 'อยากบันทึกอะไร?' },
+  'quick.inTrip': { pt: 'na viagem “{trip}”', en: 'on the trip “{trip}”', th: 'ในทริป “{trip}”' },
+  'quick.createTripFirst': { pt: 'Cria primeiro uma viagem', en: 'Create a trip first', th: 'สร้างทริปก่อน' },
+  'quick.newPost': { pt: 'Nova publicação', en: 'New post', th: 'โพสต์ใหม่' },
+  'quick.newPostSub': { pt: 'Partilha uma foto ou história com a comunidade', en: 'Share a photo or story with the community', th: 'แชร์รูปหรือเรื่องราวกับชุมชน' },
+  'quick.newTrip': { pt: 'Nova viagem', en: 'New trip', th: 'ทริปใหม่' },
+  'quick.newTripSub': { pt: 'Planeia ou começa uma aventura', en: 'Plan or start an adventure', th: 'วางแผนหรือเริ่มการผจญภัย' },
+  'ui.fullscreen': { pt: 'Ecrã inteiro', en: 'Fullscreen', th: 'เต็มจอ' },
+  'ui.prevPhoto': { pt: 'Foto anterior', en: 'Previous photo', th: 'รูปก่อนหน้า' },
+  'ui.nextPhoto': { pt: 'Foto seguinte', en: 'Next photo', th: 'รูปถัดไป' },
+  'ui.noImage': { pt: 'Sem imagem', en: 'No image', th: 'ไม่มีรูป' },
+  'ui.gallery': { pt: 'Galeria', en: 'Gallery', th: 'แกลเลอรี' },
+  'ui.camera': { pt: 'Câmara', en: 'Camera', th: 'กล้อง' },
+  'ui.saving': { pt: 'A guardar…', en: 'Saving…', th: 'กำลังบันทึก…' },
+  'ui.removePhoto': { pt: 'Remover fotografia', en: 'Remove photo', th: 'ลบรูป' },
+  'ui.onlyImages': { pt: 'Só são aceites imagens.', en: 'Only images are accepted.', th: 'รองรับเฉพาะรูปภาพ' },
+  'ui.photoSaveFail': { pt: 'Não foi possível guardar a fotografia.', en: 'Could not save the photo.', th: 'ไม่สามารถบันทึกรูปได้' },
+  'notifText.like': { pt: 'gostou da tua publicação.', en: 'liked your post.', th: 'ถูกใจโพสต์ของคุณ' },
+  'notifText.comment': { pt: 'comentou a tua publicação.', en: 'commented on your post.', th: 'แสดงความคิดเห็นในโพสต์ของคุณ' },
+  'notifText.reply': { pt: 'respondeu ao teu comentário.', en: 'replied to your comment.', th: 'ตอบกลับความคิดเห็นของคุณ' },
+  'notifText.follow': { pt: 'começou a seguir-te.', en: 'started following you.', th: 'เริ่มติดตามคุณ' },
+  'notifText.likeComment': { pt: 'gostou do teu comentário.', en: 'liked your comment.', th: 'ถูกใจความคิดเห็นของคุณ' },
+  'notifText.likeEntry': { pt: 'gostou do teu registo.', en: 'liked your log entry.', th: 'ถูกใจบันทึกของคุณ' },
+  'notifText.mention': { pt: 'mencionou-te num comentário.', en: 'mentioned you in a comment.', th: 'กล่าวถึงคุณในความคิดเห็น' },
+  'notifText.commented': { pt: 'comentou:', en: 'commented:', th: 'แสดงความคิดเห็น:' },
+  'notifText.replied': { pt: 'respondeu:', en: 'replied:', th: 'ตอบกลับ:' },
+  'ui.rating': { pt: 'Classificação', en: 'Rating', th: 'คะแนน' },
+}
+export default d

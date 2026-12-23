@@ -1,0 +1,87 @@
+[
+ {
+  "userId": "u-sean",
+  "postId": "post-10",
+  "createdAt": "2026-07-10T21:57:00Z"
+ },
+ {
+  "userId": "u-sean",
+  "postId": "post-42",
+  "createdAt": "2026-12-11T13:43:00Z"
+ },
+ {
+  "userId": "u-sean",
+  "postId": "post-04",
+  "createdAt": "2026-03-20T04:47:00Z"
+ },
+ {
+  "userId": "u-sean",
+  "postId": "post-39",
+  "createdAt": "2026-12-08T22:42:00Z"
+ },
+ {
+  "userId": "u-sean",
+  "postId": "post-14",
+  "createdAt": "2026-08-06T02:59:00Z"
+ },
+ {
+  "userId": "u-ines",
+  "postId": "post-28",
+  "createdAt": "2026-11-14T11:32:00Z"
+ },
+ {
+  "userId": "u-ines",
+  "postId": "post-32",
+  "createdAt": "2026-11-25T22:59:00Z"
+ },
+ {
+  "userId": "u-chiara",
+  "postId": "post-29",
+  "createdAt": "2026-11-16T05:12:00Z"
+ },
+ {
+  "userId": "u-klaus",
+  "postId": "post-31",
+  "createdAt": "2026-11-20T23:56:00Z"
+ },
+ {
+  "userId": "u-julien",
+  "postId": "post-28",
+  "createdAt": "2026-11-15T13:48:00Z"
+ },
+ {
+  "userId": "u-rafael",
+  "postId": "post-27",
+  "createdAt": "2026-11-13T17:44:00Z"
+ },
+ {
+  "userId": "u-rafael",
+  "postId": "post-34",
+  "createdAt": "2026-11-30T08:51:00Z"
+ },
+ {
+  "userId": "u-liam",
+  "postId": "post-28",
+  "createdAt": "2026-11-14T12:52:00Z"
+ },
+ {
+  "userId": "u-lucia",
+  "postId": "post-37",
+  "createdAt": "2026-12-06T19:17:00Z"
+ },
+ {
+  "userId": "u-ethan",
+  "postId": "post-46",
+  "createdAt": "2026-12-19T13:55:00Z"
+ },
+ {
+  "userId": "u-anouk",
+  "postId": "post-40",
+  "createdAt": "2026-12-08T13:20:00Z"
+ },
+ {
+  "userId": "u-alvaro",
+  "postId": "post-27",
+  "createdAt": "2026-11-12T19:11:00Z"
+ }
+]

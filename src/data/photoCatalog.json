@@ -1,0 +1,1612 @@
+{
+  "hero": [
+    {
+      "id": "hero-01",
+      "path": "/photos/hero/montanha-cenico.jpg",
+      "alt": "Motociclista numa estrada de montanha cénica",
+      "unsplashId": "photo-1761415476148-4637cc80d5d0",
+      "credit": "Ben Kupke"
+    },
+    {
+      "id": "hero-02",
+      "path": "/photos/hero/acima-das-nuvens.jpg",
+      "alt": "Dois motociclistas numa estrada acima das nuvens",
+      "unsplashId": "photo-1771427795503-74fa80babf5d",
+      "credit": "Volodymyr Diadechko"
+    },
+    {
+      "id": "hero-03",
+      "path": "/photos/hero/estrada-ceu-nublado.jpg",
+      "alt": "Mota numa estrada sob céu nublado",
+      "unsplashId": "photo-1768410318116-9b6bcb7ec927",
+      "credit": "Unsplash"
+    },
+    {
+      "id": "hero-04",
+      "path": "/photos/hero/mota-rumo-as-montanhas.jpg",
+      "alt": "Mota clássica parada ao entardecer numa estrada de montanha",
+      "unsplashId": "photo-1596687760372-4c0d266059a7",
+      "credit": "Glen Alejandro"
+    },
+    {
+      "id": "hero-05",
+      "path": "/photos/hero/africa-twin-vale.jpg",
+      "alt": "Motociclista e Africa Twin diante de montanhas sob céu dramático",
+      "unsplashId": "photo-1575312363468-c8455fb38a76",
+      "credit": "Benjamin Hassel"
+    },
+    {
+      "id": "hero-06",
+      "path": "/photos/hero/aventura-estrada-terra-deserta.jpg",
+      "alt": "Motociclista de aventura numa estrada de terra",
+      "unsplashId": "photo-1667862224967-a25abfb769a1",
+      "credit": "Patrick Hendry"
+    }
+  ],
+  "thailand-road": [
+    {
+      "id": "thailand-road-01",
+      "path": "/photos/thailand-road/curva-verde-colinas.jpg",
+      "alt": "Curva de estrada numa colina verdejante",
+      "unsplashId": "photo-1708885820200-11a6707e7bdc",
+      "credit": "Nopparuj Lamaikul"
+    },
+    {
+      "id": "thailand-road-02",
+      "path": "/photos/thailand-road/estrada-montanha-vista.jpg",
+      "alt": "Estrada sinuosa de montanha tailandesa",
+      "unsplashId": "photo-1708448215291-88ecc5987aab",
+      "credit": "Nopparuj Lamaikul"
+    },
+    {
+      "id": "thailand-road-03",
+      "path": "/photos/thailand-road/curva-sinal-amarelo.jpg",
+      "alt": "Curva com sinal amarelo na montanha",
+      "unsplashId": "photo-1708885820297-b2d754574e26",
+      "credit": "Nopparuj Lamaikul"
+    },
+    {
+      "id": "thailand-road-04",
+      "path": "/photos/thailand-road/curva-arvores.jpg",
+      "alt": "Estrada curva rodeada de árvores",
+      "unsplashId": "photo-1708885820188-6c3d7ac0e021",
+      "credit": "Nopparuj Lamaikul"
+    },
+    {
+      "id": "thailand-road-05",
+      "path": "/photos/thailand-road/estrada-aerea-arvores.jpg",
+      "alt": "Vista aérea de estrada sinuosa entre árvores",
+      "unsplashId": "photo-1719886389524-5af1035e9662",
+      "credit": "Mike Holp"
+    },
+    {
+      "id": "thailand-road-06",
+      "path": "/photos/thailand-road/estrada-perto-arvore.jpg",
+      "alt": "Estrada junto a árvores ao longo do dia",
+      "unsplashId": "photo-1565099892185-1cebf10eff8f",
+      "credit": "Il Vagabiondo"
+    },
+    {
+      "id": "thailand-road-07",
+      "path": "/photos/thailand-road/relvado-montanha.jpg",
+      "alt": "Paisagem de montanha verde",
+      "unsplashId": "photo-1559620566-7b7c05dd4b82",
+      "credit": "topcools tee"
+    },
+    {
+      "id": "thailand-road-08",
+      "path": "/photos/thailand-road/aerea-floresta-densa.jpg",
+      "alt": "Estrada sinuosa por floresta densa de montanha",
+      "unsplashId": "photo-1796580010842-c7a0b17f2672",
+      "credit": "Amonwat Dumkrut"
+    },
+    {
+      "id": "thailand-road-09",
+      "path": "/photos/thailand-road/aerea-colinas-verdes.jpg",
+      "alt": "Estrada sinuosa entre colinas verdes e floresta",
+      "unsplashId": "photo-1796580010854-9ac8aea8e6db",
+      "credit": "Amonwat Dumkrut"
+    },
+    {
+      "id": "thailand-road-10",
+      "path": "/photos/thailand-road/aldeia-aerea.jpg",
+      "alt": "Vista aérea de um templo e aldeia na montanha",
+      "unsplashId": "photo-1719886369830-ce1e0e4a483d",
+      "credit": "Mike Holp"
+    },
+    {
+      "id": "thailand-road-11",
+      "path": "/photos/thailand-road/carro-bermas.jpg",
+      "alt": "Berma de estrada de montanha com marcação vermelha e branca",
+      "unsplashId": "photo-1678266650032-9545ae19fd5d",
+      "credit": "Golden Antelope"
+    },
+    {
+      "id": "thailand-road-12",
+      "path": "/photos/thailand-road/rua-arvores.jpg",
+      "alt": "Estrada ladeada de árvores",
+      "unsplashId": "photo-1678266749416-fbcc7e3dc68d",
+      "credit": "Golden Antelope"
+    },
+    {
+      "id": "thailand-road-13",
+      "path": "/photos/thailand-road/estrada-vazia-verde.jpg",
+      "alt": "Estrada vazia rodeada de vegetação luxuriante",
+      "unsplashId": "photo-1741093255199-74cdc46c069c",
+      "credit": "Ben Smith"
+    },
+    {
+      "id": "thailand-road-14",
+      "path": "/photos/thailand-road/aerea-estrada-floresta.jpg",
+      "alt": "Estrada de montanha vista de cima",
+      "unsplashId": "photo-1796579995814-a7d24f90a5fa",
+      "credit": "Amonwat Dumkrut"
+    }
+  ],
+  "thailand-temple": [
+    {
+      "id": "thailand-temple-01",
+      "path": "/photos/thailand-temple/buda-em-pe.jpg",
+      "alt": "Estátua e templo tailandês ao dia",
+      "unsplashId": "photo-1528181304800-259b08848526",
+      "credit": "Mathew Schwartz"
+    },
+    {
+      "id": "thailand-temple-02",
+      "path": "/photos/thailand-temple/templo-branco-dragao.jpg",
+      "alt": "Templo branco ornamentado com dragão e reflexo",
+      "unsplashId": "photo-1767273222963-3570e66ccb2e",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-03",
+      "path": "/photos/thailand-temple/templos-laranja.jpg",
+      "alt": "Templos laranja à luz do dia",
+      "unsplashId": "photo-1563492065599-3520f775eeed",
+      "credit": "Alejandro Cartagena"
+    },
+    {
+      "id": "thailand-temple-04",
+      "path": "/photos/thailand-temple/templo-dourado-por-do-sol.jpg",
+      "alt": "Templo dourado iluminado ao pôr do sol",
+      "unsplashId": "photo-1762950297584-23ea657c1bf8",
+      "credit": "Haley Hong"
+    },
+    {
+      "id": "thailand-temple-05",
+      "path": "/photos/thailand-temple/wat-benchamabophit.jpg",
+      "alt": "Wat Benchamabophit emoldurado por arco de mármore",
+      "unsplashId": "photo-1582468546235-9bf31e5bc4a1",
+      "credit": "Joshua Rawson-Harris"
+    },
+    {
+      "id": "thailand-temple-06",
+      "path": "/photos/thailand-temple/templo-branco-detalhes.jpg",
+      "alt": "Pormenores de um complexo de templo branco",
+      "unsplashId": "photo-1767274032382-cc480d878804",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-07",
+      "path": "/photos/thailand-temple/templo-dourado-lago.jpg",
+      "alt": "Edifício dourado junto a um lago",
+      "unsplashId": "photo-1671188869472-5603df379c45",
+      "credit": "Aleksandra B."
+    },
+    {
+      "id": "thailand-temple-08",
+      "path": "/photos/thailand-temple/estupas-brancas.jpg",
+      "alt": "Complexo de templo com estupas brancas",
+      "unsplashId": "photo-1780776386940-769d45f5bd2e",
+      "credit": "Marcel L."
+    },
+    {
+      "id": "thailand-temple-09",
+      "path": "/photos/thailand-temple/edificio-branco-agua.jpg",
+      "alt": "Edifício branco junto à água",
+      "unsplashId": "photo-1671188893377-ee825a53d27f",
+      "credit": "Aleksandra B."
+    },
+    {
+      "id": "thailand-temple-10",
+      "path": "/photos/thailand-temple/templo-reflexo.jpg",
+      "alt": "Templo branco refletido em água calma",
+      "unsplashId": "photo-1767273212329-286103009ce7",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-11",
+      "path": "/photos/thailand-temple/edificio-sobre-agua.jpg",
+      "alt": "Grande edifício sobre a água",
+      "unsplashId": "photo-1736128015122-5f4289b27c68",
+      "credit": "Vasant"
+    },
+    {
+      "id": "thailand-temple-12",
+      "path": "/photos/thailand-temple/wat-arun-por-do-sol.jpg",
+      "alt": "Wat Arun iluminado ao pôr do sol",
+      "unsplashId": "photo-1762950297550-1d8d7cce12ae",
+      "credit": "Haley Hong"
+    },
+    {
+      "id": "thailand-temple-13",
+      "path": "/photos/thailand-temple/wat-pho-estupas.jpg",
+      "alt": "Estupas ornamentadas do Wat Pho em Banguecoque",
+      "unsplashId": "photo-1562602833-0f4ab2fc46e3",
+      "credit": "Alejandro Cartagena"
+    },
+    {
+      "id": "thailand-temple-14",
+      "path": "/photos/thailand-temple/ayutthaya-torre.jpg",
+      "alt": "Torre com muitos pináculos em Ayutthaya",
+      "unsplashId": "photo-1680960395754-50ab855f5d9a",
+      "credit": "Hongbin"
+    },
+    {
+      "id": "thailand-temple-15",
+      "path": "/photos/thailand-temple/ayutthaya-ruinas-arvores.jpg",
+      "alt": "Ruínas antigas de Ayutthaya entre árvores",
+      "unsplashId": "photo-1768745267604-d34ec845ffed",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-16",
+      "path": "/photos/thailand-temple/ayutthaya-templos-tijolo.jpg",
+      "alt": "Ruínas de templos de tijolo em Ayutthaya",
+      "unsplashId": "photo-1768745266918-ce4f0f79e643",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-17",
+      "path": "/photos/thailand-temple/ayutthaya-buda-caido.jpg",
+      "alt": "Ruínas de tijolo com estátua de Buda tombada",
+      "unsplashId": "photo-1768745267540-43a20db810cd",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-18",
+      "path": "/photos/thailand-temple/ayutthaya-budas.jpg",
+      "alt": "Templo antigo com estátuas de Buda",
+      "unsplashId": "photo-1768147096031-8b94de2aa194",
+      "credit": "Rowan Heuvel"
+    },
+    {
+      "id": "thailand-temple-19",
+      "path": "/photos/thailand-temple/sukhothai-buda.jpg",
+      "alt": "Grande Buda em Sukhothai",
+      "unsplashId": "photo-1721558715004-fa65bea38083",
+      "credit": "Yothin Inbanleng"
+    },
+    {
+      "id": "thailand-temple-20",
+      "path": "/photos/thailand-temple/sukhothai-torres.jpg",
+      "alt": "Ruínas antigas com torres altas em Sukhothai",
+      "unsplashId": "photo-1707789518579-a0a57b7041c7",
+      "credit": "CJ"
+    },
+    {
+      "id": "thailand-temple-21",
+      "path": "/photos/thailand-temple/chiang-mai-templo-branco.jpg",
+      "alt": "Vista aérea de templo branco rodeado de árvores",
+      "unsplashId": "photo-1512553353614-82a7370096dc",
+      "credit": "Bharath Mohan"
+    },
+    {
+      "id": "thailand-temple-22",
+      "path": "/photos/thailand-temple/chiang-mai-buda.jpg",
+      "alt": "Estátua de Buda em Chiang Mai",
+      "unsplashId": "photo-1578157695179-d7b7ddeb2f53",
+      "credit": "Peter Borter"
+    }
+  ],
+  "thailand-city": [
+    {
+      "id": "thailand-city-01",
+      "path": "/photos/thailand-city/riquexa-rua.jpg",
+      "alt": "Dois tuk-tuks numa rua",
+      "unsplashId": "photo-1508009603885-50cf7c579365",
+      "credit": "Florian Wehde"
+    },
+    {
+      "id": "thailand-city-02",
+      "path": "/photos/thailand-city/chinatown-banguecoque.jpg",
+      "alt": "Rua movimentada em Chinatown, Banguecoque, com néons",
+      "unsplashId": "photo-1786299595714-1232f3419f5d",
+      "credit": "Alexander Kaufmann"
+    },
+    {
+      "id": "thailand-city-03",
+      "path": "/photos/thailand-city/banguecoque-crepusculo.jpg",
+      "alt": "Horizonte de Banguecoque ao crepúsculo",
+      "unsplashId": "photo-1523731407965-2430cd12f5e4",
+      "credit": "Andreas Brücker"
+    },
+    {
+      "id": "thailand-city-04",
+      "path": "/photos/thailand-city/danca-do-leao.jpg",
+      "alt": "Dança do leão numa rua cheia em Banguecoque",
+      "unsplashId": "photo-1786299595068-a2cb82752a5b",
+      "credit": "Alexander Kaufmann"
+    },
+    {
+      "id": "thailand-city-05",
+      "path": "/photos/thailand-city/rua-hora-dourada.jpg",
+      "alt": "Veículos numa rua entre edifícios à hora dourada",
+      "unsplashId": "photo-1513568720563-6a5b8c6caab3",
+      "credit": "Geoff Greenwood"
+    },
+    {
+      "id": "thailand-city-06",
+      "path": "/photos/thailand-city/barco-rio-edificio.jpg",
+      "alt": "Barco na água com grande edifício ao fundo",
+      "unsplashId": "photo-1668107710159-10fbbab2a9dd",
+      "credit": "Kamil Pietrzak"
+    },
+    {
+      "id": "thailand-city-07",
+      "path": "/photos/thailand-city/templo-rio-noite.jpg",
+      "alt": "Templo iluminado à noite junto ao rio",
+      "unsplashId": "photo-1762463785987-89a469603173",
+      "credit": "Andreas Johansson"
+    },
+    {
+      "id": "thailand-city-08",
+      "path": "/photos/thailand-city/letreiro-amarelo.jpg",
+      "alt": "Letreiro amarelo aceso em Banguecoque",
+      "unsplashId": "photo-1565065984462-ba608fda9ae1",
+      "credit": "One Zen"
+    },
+    {
+      "id": "thailand-city-09",
+      "path": "/photos/thailand-city/comer-na-rua.jpg",
+      "alt": "Pessoas a comer na rua",
+      "unsplashId": "photo-1551717309-88444dbe54f5",
+      "credit": "Joshua Rawson-Harris"
+    },
+    {
+      "id": "thailand-city-10",
+      "path": "/photos/thailand-city/mercado-noturno.jpg",
+      "alt": "Pessoas num mercado noturno",
+      "unsplashId": "photo-1549366970-12e51ffda710",
+      "credit": "Gena Okami"
+    },
+    {
+      "id": "thailand-city-11",
+      "path": "/photos/thailand-city/tuktuk-noite.jpg",
+      "alt": "Tuk-tuk estacionado numa rua vibrante à noite",
+      "unsplashId": "photo-1764571292428-38d75087fe21",
+      "credit": "Joshua Rawson-Harris"
+    },
+    {
+      "id": "thailand-city-12",
+      "path": "/photos/thailand-city/tuktuk-velocidade.jpg",
+      "alt": "Tuk-tuk a passar velozmente pelas ruas",
+      "unsplashId": "photo-1764571292405-bce822aec0d2",
+      "credit": "Joshua Rawson-Harris"
+    },
+    {
+      "id": "thailand-city-13",
+      "path": "/photos/thailand-city/tuktuk-azul-amarelo.jpg",
+      "alt": "Tuk-tuk azul e amarelo na estrada",
+      "unsplashId": "photo-1583491470869-ca0b9fa90216",
+      "credit": "Mos Sukjaroenkraisri"
+    },
+    {
+      "id": "thailand-city-14",
+      "path": "/photos/thailand-city/rua-neon-noite.jpg",
+      "alt": "Rua movimentada de noite com letreiros de néon",
+      "unsplashId": "photo-1691576260411-f0a5c982bb75",
+      "credit": "Sana H"
+    }
+  ],
+  "thailand-food": [
+    {
+      "id": "thailand-food-01",
+      "path": "/photos/thailand-food/chapeu-conico.jpg",
+      "alt": "Vendedora de chapéu cónico junto a grelhados de rua",
+      "unsplashId": "photo-1506781961370-37a89d6b3095",
+      "credit": "Lisheng Chang"
+    },
+    {
+      "id": "thailand-food-02",
+      "path": "/photos/thailand-food/vendedora-barraca.jpg",
+      "alt": "Senhora a preparar comida numa barraca de rua",
+      "unsplashId": "photo-1758346972201-f8b5f851bc87",
+      "credit": "Kelvin Zyteng"
+    },
+    {
+      "id": "thailand-food-03",
+      "path": "/photos/thailand-food/cozinhar-rua.jpg",
+      "alt": "Mulher a cozinhar comida de rua",
+      "unsplashId": "photo-1552912470-ee2e96439539",
+      "credit": "Vernon Raineil Cenzon"
+    },
+    {
+      "id": "thailand-food-04",
+      "path": "/photos/thailand-food/mercado-flutuante-noite.jpg",
+      "alt": "Pessoas num mercado flutuante à noite",
+      "unsplashId": "photo-1774781523108-2b6203d25ec7",
+      "credit": "Simon Hurry"
+    },
+    {
+      "id": "thailand-food-05",
+      "path": "/photos/thailand-food/mercado-dia.jpg",
+      "alt": "Pessoas num mercado durante o dia",
+      "unsplashId": "photo-1628324716243-0c9c29971a58",
+      "credit": "Streets of Food"
+    },
+    {
+      "id": "thailand-food-06",
+      "path": "/photos/thailand-food/espetadas-carne.jpg",
+      "alt": "Espetadas de carne em exposição",
+      "unsplashId": "photo-1568882041008-c0954e91caba",
+      "credit": "Markus Winkler"
+    },
+    {
+      "id": "thailand-food-07",
+      "path": "/photos/thailand-food/cozinheiro-ingredientes.jpg",
+      "alt": "Cozinheiro a preparar comida de rua com ingredientes frescos",
+      "unsplashId": "photo-1785011070032-e7c04afab462",
+      "credit": "Kevin Zymela"
+    },
+    {
+      "id": "thailand-food-08",
+      "path": "/photos/thailand-food/barraca-cozinheiro.jpg",
+      "alt": "Homem a cozinhar numa barraca de comida",
+      "unsplashId": "photo-1552538962-40822613a09d",
+      "credit": "Joshua Rawson-Harris"
+    },
+    {
+      "id": "thailand-food-09",
+      "path": "/photos/thailand-food/barraca-noturna.jpg",
+      "alt": "Vendedores numa barraca de mercado noturno",
+      "unsplashId": "photo-1758346971195-1570adf84cec",
+      "credit": "Kelvin Zyteng"
+    },
+    {
+      "id": "thailand-food-10",
+      "path": "/photos/thailand-food/pad-thai-prato.jpg",
+      "alt": "Prato de pad thai numa mesa de madeira",
+      "unsplashId": "photo-1637806930600-37fa8892069d",
+      "credit": "John Aledia"
+    },
+    {
+      "id": "thailand-food-11",
+      "path": "/photos/thailand-food/pad-thai-mesa.jpg",
+      "alt": "Prato de noodles tailandeses numa mesa de madeira",
+      "unsplashId": "photo-1637806931098-af30b519be53",
+      "credit": "John Aledia"
+    },
+    {
+      "id": "thailand-food-12",
+      "path": "/photos/thailand-food/mesa-pratos.jpg",
+      "alt": "Mesa com vários pratos tailandeses",
+      "unsplashId": "photo-1675150277436-9c7348972c11",
+      "credit": "Alexandra Tran"
+    },
+    {
+      "id": "thailand-food-13",
+      "path": "/photos/thailand-food/banquete-tailandes.jpg",
+      "alt": "Variedade de pratos tailandeses",
+      "unsplashId": "photo-1763647818427-326fa8e6699f",
+      "credit": "Christopher Chung"
+    },
+    {
+      "id": "thailand-food-14",
+      "path": "/photos/thailand-food/caril-tailandes.jpg",
+      "alt": "Duas taças de caril tailandês com arroz",
+      "unsplashId": "photo-1788016487976-83c66e2d602c",
+      "credit": "Inc inductgroup"
+    },
+    {
+      "id": "thailand-food-15",
+      "path": "/photos/thailand-food/arroz-frito-ovo.jpg",
+      "alt": "Arroz frito com ovo estrelado",
+      "unsplashId": "photo-1627308595186-e6bb36712645",
+      "credit": "Vicky Ng"
+    },
+    {
+      "id": "thailand-food-16",
+      "path": "/photos/thailand-food/caril-na-panela.jpg",
+      "alt": "Mulher a mexer caril numa panela grande",
+      "unsplashId": "photo-1785482462820-da99afaca580",
+      "credit": "Alizy Xiao"
+    },
+    {
+      "id": "thailand-food-17",
+      "path": "/photos/thailand-food/khao-soi-tigela.jpg",
+      "alt": "Tigela de noodles em caldo tailandês",
+      "unsplashId": "photo-1646850148817-c3a5e8a35fd9",
+      "credit": "Kittitep Khotchalee"
+    },
+    {
+      "id": "thailand-food-18",
+      "path": "/photos/thailand-food/noodles-ovo.jpg",
+      "alt": "Tigela de noodles com carne e ovo",
+      "unsplashId": "photo-1779080415812-9352be4ee3f4",
+      "credit": "Kix Chains"
+    }
+  ],
+  "thailand-beach": [
+    {
+      "id": "thailand-beach-01",
+      "path": "/photos/thailand-beach/pileh-lagoon.jpg",
+      "alt": "Barcos longtail na lagoa Pileh entre falésias calcárias",
+      "unsplashId": "photo-1686238349945-82074ce9f02f",
+      "credit": "Yannick Apollon"
+    },
+    {
+      "id": "thailand-beach-02",
+      "path": "/photos/thailand-beach/karsts-praia.jpg",
+      "alt": "Penhascos calcários junto a uma praia tropical",
+      "unsplashId": "photo-1773378998468-dca683d776e7",
+      "credit": "Ulziibayar Badamdorj"
+    },
+    {
+      "id": "thailand-beach-03",
+      "path": "/photos/thailand-beach/barcos-madeira.jpg",
+      "alt": "Cinco barcos de madeira castanhos",
+      "unsplashId": "photo-1552465011-b4e21bf6e79a",
+      "credit": "Sumit Chinchane"
+    },
+    {
+      "id": "thailand-beach-04",
+      "path": "/photos/thailand-beach/longtail-ilha-rochosa.jpg",
+      "alt": "Barcos longtail numa praia tropical com ilha rochosa",
+      "unsplashId": "photo-1770198303881-9a4f5f467e35",
+      "credit": "Margo Evardson"
+    },
+    {
+      "id": "thailand-beach-05",
+      "path": "/photos/thailand-beach/ilha-vista-aerea.jpg",
+      "alt": "Vista aérea de uma ilha",
+      "unsplashId": "photo-1538475711279-0373b6bc754e",
+      "credit": "Shawn"
+    },
+    {
+      "id": "thailand-beach-06",
+      "path": "/photos/thailand-beach/mar-dia.jpg",
+      "alt": "Mar tropical durante o dia",
+      "unsplashId": "photo-1575515602219-a177b8cc5e99",
+      "credit": "Jonny Clow"
+    },
+    {
+      "id": "thailand-beach-07",
+      "path": "/photos/thailand-beach/longtail-ancorados.jpg",
+      "alt": "Barcos longtail ancorados junto a uma ilha tropical",
+      "unsplashId": "photo-1770198304885-4a2e22587f31",
+      "credit": "Margo Evardson"
+    },
+    {
+      "id": "thailand-beach-08",
+      "path": "/photos/thailand-beach/barcos-flutuando.jpg",
+      "alt": "Grupo de barcos a flutuar na água",
+      "unsplashId": "photo-1710005631041-a0efc9795e8f",
+      "credit": "Nopparuj Lamaikul"
+    },
+    {
+      "id": "thailand-beach-09",
+      "path": "/photos/thailand-beach/longtail-areia.jpg",
+      "alt": "Barcos longtail alinhados na praia de areia",
+      "unsplashId": "photo-1770198304978-3239e4b4563d",
+      "credit": "Margo Evardson"
+    },
+    {
+      "id": "thailand-beach-10",
+      "path": "/photos/thailand-beach/phi-phi-baia.jpg",
+      "alt": "Barcos na baía de Phi Phi sob nuvens douradas",
+      "unsplashId": "photo-1506665531195-3566af2b4dfa",
+      "credit": "Evan Krause"
+    },
+    {
+      "id": "thailand-beach-11",
+      "path": "/photos/thailand-beach/maya-bay.jpg",
+      "alt": "Barcos em Maya Bay entre falésias calcárias",
+      "unsplashId": "photo-1534008897995-27a23e859048",
+      "credit": "Mulberry Digital"
+    },
+    {
+      "id": "thailand-beach-12",
+      "path": "/photos/thailand-beach/praia-do-alto.jpg",
+      "alt": "Vista de uma praia tropical a partir de uma colina",
+      "unsplashId": "photo-1601225612316-b4733315a717",
+      "credit": "Bradley Prentice"
+    },
+    {
+      "id": "thailand-beach-13",
+      "path": "/photos/thailand-beach/longtail-caiaques.jpg",
+      "alt": "Barcos longtail e caiaques numa praia tropical",
+      "unsplashId": "photo-1761465063742-aac680af138e",
+      "credit": "Jean Carlo Emer"
+    },
+    {
+      "id": "thailand-beach-14",
+      "path": "/photos/thailand-beach/barcos-ilha-pedra.jpg",
+      "alt": "Barcos no mar junto a uma ilha rochosa",
+      "unsplashId": "photo-1494949360228-4e9bde560065",
+      "credit": "Marcin Kaliński"
+    }
+  ],
+  "thailand-jungle": [
+    {
+      "id": "thailand-jungle-01",
+      "path": "/photos/thailand-jungle/cascata-jardim.jpg",
+      "alt": "Pequena cascata sobre rochas com musgo",
+      "unsplashId": "photo-1560851691-ebb64b584d3d",
+      "credit": "Mandy Choi"
+    },
+    {
+      "id": "thailand-jungle-02",
+      "path": "/photos/thailand-jungle/nevoeiro-arvores.jpg",
+      "alt": "Árvores verdes com nevoeiro",
+      "unsplashId": "photo-1520971701055-e0849efc558f",
+      "credit": "Hannah Tims"
+    },
+    {
+      "id": "thailand-jungle-03",
+      "path": "/photos/thailand-jungle/cascata-floresta.jpg",
+      "alt": "Cascata na floresta",
+      "unsplashId": "photo-1658846058611-5b5f340da5ba",
+      "credit": "Jens De Decker"
+    },
+    {
+      "id": "thailand-jungle-04",
+      "path": "/photos/thailand-jungle/aldeia-nevoeiro.jpg",
+      "alt": "Aldeia no meio da floresta num dia de nevoeiro",
+      "unsplashId": "photo-1699156334118-b08209cd7857",
+      "credit": "Mike Anderson"
+    },
+    {
+      "id": "thailand-jungle-05",
+      "path": "/photos/thailand-jungle/trilho-floresta.jpg",
+      "alt": "Trilho de terra no meio da floresta",
+      "unsplashId": "photo-1685868787744-4767f7ae2bdd",
+      "credit": "Hervé Marmillot"
+    },
+    {
+      "id": "thailand-jungle-06",
+      "path": "/photos/thailand-jungle/cascata-pequena.jpg",
+      "alt": "Pequena cascata no meio da floresta",
+      "unsplashId": "photo-1720788979123-295e71b66f0e",
+      "credit": "Steven Watson"
+    },
+    {
+      "id": "thailand-jungle-07",
+      "path": "/photos/thailand-jungle/cascata-grande.jpg",
+      "alt": "Grande cascata no meio da floresta",
+      "unsplashId": "photo-1675165309772-28436d37e837",
+      "credit": "Peter Orsel"
+    },
+    {
+      "id": "thailand-jungle-08",
+      "path": "/photos/thailand-jungle/cascatas-verdes.jpg",
+      "alt": "Cascatas entre árvores verdes",
+      "unsplashId": "photo-1611590716234-c0e2c72af2ea",
+      "credit": "Tom Shakir"
+    },
+    {
+      "id": "thailand-jungle-09",
+      "path": "/photos/thailand-jungle/cascata-arco-iris.jpg",
+      "alt": "Cascata com arco-íris",
+      "unsplashId": "photo-1672933278724-b6228c091054",
+      "credit": "Yoav Aziz"
+    },
+    {
+      "id": "thailand-jungle-10",
+      "path": "/photos/thailand-jungle/cascata-selva.jpg",
+      "alt": "Cascata no meio da floresta",
+      "unsplashId": "photo-1711899940253-693cc29419ec",
+      "credit": "Sao Sao"
+    },
+    {
+      "id": "thailand-jungle-11",
+      "path": "/photos/thailand-jungle/cascata-na-mata.jpg",
+      "alt": "Cascata numa floresta",
+      "unsplashId": "photo-1669732704369-e04c464be7d5",
+      "credit": "Jens De Decker"
+    },
+    {
+      "id": "thailand-jungle-12",
+      "path": "/photos/thailand-jungle/arrozais-nevoeiro.jpg",
+      "alt": "Pessoa a caminhar em arrozais verdes sob montanha nevoenta",
+      "unsplashId": "photo-1558005530-a7958896ec60",
+      "credit": "Geio Tischler"
+    },
+    {
+      "id": "thailand-jungle-13",
+      "path": "/photos/thailand-jungle/montanhas-floresta.jpg",
+      "alt": "Cadeia de montanhas com árvores em primeiro plano",
+      "unsplashId": "photo-1636619297931-639561e2bd44",
+      "credit": "Alexandra Smielova"
+    },
+    {
+      "id": "thailand-jungle-14",
+      "path": "/photos/thailand-jungle/cascata-rochas.jpg",
+      "alt": "Cascatas na floresta durante o dia",
+      "unsplashId": "photo-1605025473042-862c89f018ff",
+      "credit": "Robin Canfield"
+    }
+  ],
+  "bikes": [
+    {
+      "id": "bikes-01",
+      "path": "/photos/bikes/yamaha-laranja.jpg",
+      "alt": "Yamaha laranja e preta estacionada",
+      "unsplashId": "photo-1764748067741-1215f8975c22",
+      "credit": "Ilya Godze"
+    },
+    {
+      "id": "bikes-02",
+      "path": "/photos/bikes/mota-laranja-montanhas.jpg",
+      "alt": "Mota laranja numa estrada de montanha",
+      "unsplashId": "photo-1764748067775-95bee5e4f0b0",
+      "credit": "Ilya Godze"
+    },
+    {
+      "id": "bikes-03",
+      "path": "/photos/bikes/mota-colina-relvada.jpg",
+      "alt": "Mota numa colina relvada sobre uma paisagem florestal",
+      "unsplashId": "photo-1781036725018-51e4499354c6",
+      "credit": "Karandeep G"
+    },
+    {
+      "id": "bikes-04",
+      "path": "/photos/bikes/mota-escura-terra.jpg",
+      "alt": "Mota escura numa estrada de terra sinuosa",
+      "unsplashId": "photo-1781036725046-56d24290d1bd",
+      "credit": "Karandeep G"
+    },
+    {
+      "id": "bikes-05",
+      "path": "/photos/bikes/duas-motas-estrada.jpg",
+      "alt": "Duas motas na estrada durante o dia",
+      "unsplashId": "photo-1567948316574-b6da7e7eb2e4",
+      "credit": "Benjamin le Roux"
+    },
+    {
+      "id": "bikes-06",
+      "path": "/photos/bikes/bmw-aventura-rochas.jpg",
+      "alt": "BMW de aventura prateada em terreno rochoso",
+      "unsplashId": "photo-1764747995649-e8cdc3d1dffb",
+      "credit": "Ilya Godze"
+    },
+    {
+      "id": "bikes-07",
+      "path": "/photos/bikes/trail-terra-montanhas.jpg",
+      "alt": "Motociclista em estrada de terra com montanhas",
+      "unsplashId": "photo-1764747995496-463d6286f9f0",
+      "credit": "Ilya Godze"
+    },
+    {
+      "id": "bikes-08",
+      "path": "/photos/bikes/mota-estrada-floresta.jpg",
+      "alt": "Mota preta numa estrada florestal",
+      "unsplashId": "photo-1762672233490-51df7332f139",
+      "credit": "Pedro Ferreira"
+    },
+    {
+      "id": "bikes-09",
+      "path": "/photos/bikes/trail-nevoeiro-agua.jpg",
+      "alt": "Motociclista em estrada de terra junto à água com nevoeiro",
+      "unsplashId": "photo-1758550470738-e45122a0b5b0",
+      "credit": "DM David"
+    },
+    {
+      "id": "bikes-10",
+      "path": "/photos/bikes/mota-erva-alta.jpg",
+      "alt": "Mota num campo de erva alta",
+      "unsplashId": "photo-1722244836918-827bfc9053fe",
+      "credit": "Kevin Thomas"
+    },
+    {
+      "id": "bikes-11",
+      "path": "/photos/bikes/aventura-bagagem.jpg",
+      "alt": "Motociclista de aventura com bagagem",
+      "unsplashId": "photo-1758550713936-8bffa7ca3485",
+      "credit": "DM David"
+    },
+    {
+      "id": "bikes-12",
+      "path": "/photos/bikes/aventura-personalizada.jpg",
+      "alt": "Mota de aventura personalizada ao ar livre",
+      "unsplashId": "photo-1758550470788-86196ba62218",
+      "credit": "DM David"
+    },
+    {
+      "id": "bikes-13",
+      "path": "/photos/bikes/duas-motas-terra.jpg",
+      "alt": "Duas motas numa estrada de terra",
+      "unsplashId": "photo-1666907418714-1b5f85aaf146",
+      "credit": "Patrick Hendry"
+    },
+    {
+      "id": "bikes-14",
+      "path": "/photos/bikes/mota-preta-terra.jpg",
+      "alt": "Mota preta numa estrada de terra",
+      "unsplashId": "photo-1582092722992-b2f960bafbfb",
+      "credit": "Jeremy Bishop"
+    },
+    {
+      "id": "bikes-15",
+      "path": "/photos/bikes/mota-campo-verde.jpg",
+      "alt": "Motociclista de preto num campo verde",
+      "unsplashId": "photo-1629294148914-678ba902dd49",
+      "credit": "Angry._.Kat"
+    },
+    {
+      "id": "bikes-16",
+      "path": "/photos/bikes/aventura-branca-prata.jpg",
+      "alt": "Mota de aventura branca e prata ao ar livre",
+      "unsplashId": "photo-1764747995485-e4ce322e8aa9",
+      "credit": "Ilya Godze"
+    },
+    {
+      "id": "bikes-17",
+      "path": "/photos/bikes/aventura-estrada-barranco.jpg",
+      "alt": "Duas motas de aventura junto a um barranco laranja",
+      "unsplashId": "photo-1796645517955-e40ae8b35eb3",
+      "credit": "Duc Van"
+    },
+    {
+      "id": "bikes-18",
+      "path": "/photos/bikes/tres-aventura-floresta.jpg",
+      "alt": "Três motas de aventura numa estrada florestal outonal",
+      "unsplashId": "photo-1796645516900-120932af60a7",
+      "credit": "Duc Van"
+    },
+    {
+      "id": "bikes-19",
+      "path": "/photos/bikes/aventura-bagageira-oceano.jpg",
+      "alt": "Mota com bagageiras junto ao oceano",
+      "unsplashId": "photo-1796645517758-e1bb9c07aad6",
+      "credit": "Duc Van"
+    },
+    {
+      "id": "bikes-20",
+      "path": "/photos/bikes/mota-saco-parede.jpg",
+      "alt": "Mota com saco junto a uma parede",
+      "unsplashId": "photo-1723121248439-88ffcb5d94c5",
+      "credit": "Forest Plum"
+    },
+    {
+      "id": "bikes-21",
+      "path": "/photos/bikes/mota-montanha-distancia.jpg",
+      "alt": "Mota estacionada com montanhas ao fundo",
+      "unsplashId": "photo-1540881515465-a77ee081ac31",
+      "credit": "Samrat Khadka"
+    },
+    {
+      "id": "bikes-22",
+      "path": "/photos/bikes/mota-beira-estrada-verde.jpg",
+      "alt": "Mota numa estrada com vegetação luxuriante",
+      "unsplashId": "photo-1773492748436-c3d5aedf311d",
+      "credit": "Bhavesh Kumawat"
+    },
+    {
+      "id": "bikes-23",
+      "path": "/photos/bikes/royal-enfield-duas.jpg",
+      "alt": "Duas Royal Enfield na estrada",
+      "unsplashId": "photo-1550149550-33b46c745e03",
+      "credit": "Royal Enfield"
+    },
+    {
+      "id": "bikes-24",
+      "path": "/photos/bikes/royal-enfield-terra.jpg",
+      "alt": "Motociclista numa estrada de terra",
+      "unsplashId": "photo-1768408283146-5ed230f139b6",
+      "credit": "Shishir Verma"
+    },
+    {
+      "id": "bikes-25",
+      "path": "/photos/bikes/vintage-montanhas.jpg",
+      "alt": "Mota clássica com montanhas ao fundo",
+      "unsplashId": "photo-1770983026181-b71438e39159",
+      "credit": "Sabin Kumar"
+    },
+    {
+      "id": "bikes-26",
+      "path": "/photos/bikes/triumph-vermelha-cinza.jpg",
+      "alt": "Mota de aventura vermelha e preta estacionada",
+      "unsplashId": "photo-1783449445156-94c34f24ff60",
+      "credit": "Ronnzy Moto"
+    },
+    {
+      "id": "bikes-27",
+      "path": "/photos/bikes/triumph-capacete.jpg",
+      "alt": "Capacete branco pousado numa mota de aventura",
+      "unsplashId": "photo-1767484046339-cb1079fea1f2",
+      "credit": "James Lo"
+    },
+    {
+      "id": "bikes-28",
+      "path": "/photos/bikes/aventura-palmeiras.jpg",
+      "alt": "Mota de aventura junto a palmeiras",
+      "unsplashId": "photo-1767652784202-214920d12a85",
+      "credit": "Priyansh Patidar"
+    },
+    {
+      "id": "bikes-29",
+      "path": "/photos/bikes/bmw-rua-calcada.jpg",
+      "alt": "Mota preta numa rua de calçada",
+      "unsplashId": "photo-1723200997805-9bf4ae3f99b1",
+      "credit": "Claude Nai"
+    }
+  ],
+  "gear": [
+    {
+      "id": "gear-01",
+      "path": "/photos/gear/capacete-vermelho-preto.jpg",
+      "alt": "Capacete preto e vermelho",
+      "unsplashId": "photo-1590506995460-d0d9892b54da",
+      "credit": "Jusdevoyage"
+    },
+    {
+      "id": "gear-02",
+      "path": "/photos/gear/capacete-laranja.jpg",
+      "alt": "Capacete preto e laranja numa mota",
+      "unsplashId": "photo-1611004061856-ccc3cbe944b2",
+      "credit": "Nick van der Vegt"
+    },
+    {
+      "id": "gear-03",
+      "path": "/photos/gear/capacete-visor-iridescente.jpg",
+      "alt": "Capacete preto mate com viseira iridescente",
+      "unsplashId": "photo-1787832285754-14bec8337be0",
+      "credit": "Tobias Schaffarzyk"
+    },
+    {
+      "id": "gear-04",
+      "path": "/photos/gear/capacete-chao.jpg",
+      "alt": "Capacete no chão junto a uma mota",
+      "unsplashId": "photo-1649027421785-6827863f0891",
+      "credit": "Sam Carter"
+    },
+    {
+      "id": "gear-05",
+      "path": "/photos/gear/capacete-integral.jpg",
+      "alt": "Capacete integral branco e preto",
+      "unsplashId": "photo-1627530980937-b8721b91506a",
+      "credit": "Brock Wegner"
+    },
+    {
+      "id": "gear-06",
+      "path": "/photos/gear/capacete-amarelo-neon.jpg",
+      "alt": "Capacete com detalhes amarelo néon",
+      "unsplashId": "photo-1764428950309-179dfb0eb55f",
+      "credit": "Sanaila Rasheed"
+    },
+    {
+      "id": "gear-07",
+      "path": "/photos/gear/capacete-mochila.jpg",
+      "alt": "Capacete branco ao lado de mochila preta",
+      "unsplashId": "photo-1541417770319-381fc687373c",
+      "credit": "Rick Barrett"
+    },
+    {
+      "id": "gear-08",
+      "path": "/photos/gear/luvas-amarelas.jpg",
+      "alt": "Luvas de cabedal castanhas de motociclista",
+      "unsplashId": "photo-1642850470069-769d2dcc85f8",
+      "credit": "Atom Riders"
+    },
+    {
+      "id": "gear-09",
+      "path": "/photos/gear/luvas-corrida.jpg",
+      "alt": "Luvas de mota pretas e brancas no asfalto",
+      "unsplashId": "photo-1792591965213-0df73aff658d",
+      "credit": "Albert"
+    },
+    {
+      "id": "gear-10",
+      "path": "/photos/gear/botas-pretas.jpg",
+      "alt": "Luvas de cabedal pretas de motociclista",
+      "unsplashId": "photo-1605669226801-86285dacf048",
+      "credit": "Kristian Angelo"
+    },
+    {
+      "id": "gear-11",
+      "path": "/photos/gear/ferramentas.jpg",
+      "alt": "Conjunto de ferramentas",
+      "unsplashId": "photo-1549636367-13c144c47063",
+      "credit": "Ryan Waring"
+    },
+    {
+      "id": "gear-12",
+      "path": "/photos/gear/capacete-vermelho.jpg",
+      "alt": "Capacete integral vermelho",
+      "unsplashId": "photo-1494030575520-dd03dd6aeb04",
+      "credit": "Quilia"
+    }
+  ],
+  "europe-road": [
+    {
+      "id": "europe-road-01",
+      "path": "/photos/europe-road/pirineus-estrada.jpg",
+      "alt": "Estrada junto a montanha nos Pirenéus",
+      "unsplashId": "photo-1536168708735-971ef4b5f80e",
+      "credit": "Frédéric Perez"
+    },
+    {
+      "id": "europe-road-02",
+      "path": "/photos/europe-road/alpes-estrada-neve.jpg",
+      "alt": "Estrada sinuosa nos Alpes com montanhas nevadas",
+      "unsplashId": "photo-1733522688659-b8a33c406a37",
+      "credit": "Robert Schmölzer"
+    },
+    {
+      "id": "europe-road-03",
+      "path": "/photos/europe-road/alpes-picos.jpg",
+      "alt": "Estrada sinuosa rumo a picos alpinos",
+      "unsplashId": "photo-1748894808078-9f1a68474d91",
+      "credit": "Andreas Haslinger"
+    },
+    {
+      "id": "europe-road-04",
+      "path": "/photos/europe-road/vale-autoestrada.jpg",
+      "alt": "Estrada num vale de montanha com raios de sol",
+      "unsplashId": "photo-1784813489002-628dbba24aff",
+      "credit": "Florian Schindler"
+    },
+    {
+      "id": "europe-road-05",
+      "path": "/photos/europe-road/estrada-vale-marco.jpg",
+      "alt": "Estrada de montanha sinuosa num vale",
+      "unsplashId": "photo-1645196582789-26e6aa764371",
+      "credit": "Marco Forno"
+    },
+    {
+      "id": "europe-road-06",
+      "path": "/photos/europe-road/estrada-cerca-madeira.jpg",
+      "alt": "Estrada com cerca de madeira",
+      "unsplashId": "photo-1636619304128-491ef2941da4",
+      "credit": "Alexandra Smielova"
+    },
+    {
+      "id": "europe-road-07",
+      "path": "/photos/europe-road/estrada-campo-alpes.jpg",
+      "alt": "Estrada de cimento junto a campo verde com montanha",
+      "unsplashId": "photo-1562498396-878c1dd84644",
+      "credit": "Thomas Galler"
+    },
+    {
+      "id": "europe-road-08",
+      "path": "/photos/europe-road/estrada-montanha-alpes.jpg",
+      "alt": "Estrada sinuosa com montanha ao fundo",
+      "unsplashId": "photo-1637577684296-18b5e293c9ca",
+      "credit": "G M"
+    },
+    {
+      "id": "europe-road-09",
+      "path": "/photos/europe-road/vale-verde-casas.jpg",
+      "alt": "Vale verde com casas e estrada sinuosa",
+      "unsplashId": "photo-1764080400236-43a06ab6ec18",
+      "credit": "Josef Litoš"
+    },
+    {
+      "id": "europe-road-10",
+      "path": "/photos/europe-road/estrada-que-leva-montanha.jpg",
+      "alt": "Estrada a subir a montanha",
+      "unsplashId": "photo-1658309266844-331746044e9b",
+      "credit": "Daniela Bay"
+    },
+    {
+      "id": "europe-road-11",
+      "path": "/photos/europe-road/portugal-estrada-floresta.jpg",
+      "alt": "Estrada sinuosa no meio de floresta verde",
+      "unsplashId": "photo-1620998258282-bc3bd5fee9e9",
+      "credit": "Damir Babacic"
+    },
+    {
+      "id": "europe-road-12",
+      "path": "/photos/europe-road/portugal-estrada-nevoeiro.jpg",
+      "alt": "Estrada com nevoeiro no meio do campo",
+      "unsplashId": "photo-1696418002932-b86d448b324d",
+      "credit": "Ivan Rohovchenko"
+    },
+    {
+      "id": "europe-road-13",
+      "path": "/photos/europe-road/portugal-estrada-curva.jpg",
+      "alt": "Estrada curva junto a um edifício",
+      "unsplashId": "photo-1695712646065-00fd100b390f",
+      "credit": "Ricardo Resende"
+    },
+    {
+      "id": "europe-road-14",
+      "path": "/photos/europe-road/portugal-estrada-cerca.jpg",
+      "alt": "Estrada com cerca e árvores nos dois lados",
+      "unsplashId": "photo-1673961041894-d5d9650b0ff1",
+      "credit": "Ricardo Resende"
+    },
+    {
+      "id": "europe-road-15",
+      "path": "/photos/europe-road/portugal-terra-batida.jpg",
+      "alt": "Estrada de terra com uma árvore ao lado",
+      "unsplashId": "photo-1685268142654-39cafe34d9bd",
+      "credit": "Christophe Hautier"
+    },
+    {
+      "id": "europe-road-16",
+      "path": "/photos/europe-road/marrocos-estrada-deserto.jpg",
+      "alt": "Estrada sinuosa no meio do deserto",
+      "unsplashId": "photo-1729442045650-8753bd2e6d93",
+      "credit": "Bradley Pritchard Jones"
+    },
+    {
+      "id": "europe-road-17",
+      "path": "/photos/europe-road/marrocos-estrada-sol.jpg",
+      "alt": "Estrada deserta ao sol em Marrocos",
+      "unsplashId": "photo-1641687157261-f6434f15f6de",
+      "credit": "Oussama Abouchatir"
+    },
+    {
+      "id": "europe-road-18",
+      "path": "/photos/europe-road/marrocos-carro-montanha.jpg",
+      "alt": "Carro numa estrada junto a uma montanha",
+      "unsplashId": "photo-1675793199343-82538d6a5a03",
+      "credit": "Alena Torgonskaya"
+    },
+    {
+      "id": "europe-road-19",
+      "path": "/photos/europe-road/dolomitas-seceda.jpg",
+      "alt": "Picos recortados de Seceda nas Dolomitas",
+      "unsplashId": "photo-1534106474077-f9e9c6f5a47c",
+      "credit": "Michiel Ronde"
+    },
+    {
+      "id": "europe-road-20",
+      "path": "/photos/europe-road/dolomitas-aldeia.jpg",
+      "alt": "Colinas verdes com aldeia e montanhas",
+      "unsplashId": "photo-1765424729354-b6b07ff7a8bf",
+      "credit": "Dean Zhang"
+    }
+  ],
+  "world": [
+    {
+      "id": "world-01",
+      "path": "/photos/world/vietname-arrozais-mu-cang-chai.jpg",
+      "alt": "Arrozais dourados em Mu Cang Chai, Vietname",
+      "unsplashId": "photo-1609412058473-c199497c3c5d",
+      "credit": "Hoach Le Dinh"
+    },
+    {
+      "id": "world-02",
+      "path": "/photos/world/vietname-rua-hanoi.jpg",
+      "alt": "Rua movimentada em Hanói decorada com bandeiras",
+      "unsplashId": "photo-1743485754066-f45e26489e9a",
+      "credit": "Kevin Charit"
+    },
+    {
+      "id": "world-03",
+      "path": "/photos/world/vietname-motas-rua.jpg",
+      "alt": "Grupo de pessoas de mota numa rua do Vietname",
+      "unsplashId": "photo-1644377931361-8a509fa5c4cd",
+      "credit": "Leonie Clough"
+    },
+    {
+      "id": "world-04",
+      "path": "/photos/world/laos-aldeia-rio.jpg",
+      "alt": "Aldeia junto a um rio largo no Laos",
+      "unsplashId": "photo-1771783572346-9a4d8a4d967b",
+      "credit": "Kevin Charit"
+    },
+    {
+      "id": "world-05",
+      "path": "/photos/world/laos-arrozais-terraco.jpg",
+      "alt": "Arrozais em socalcos num vale do Laos",
+      "unsplashId": "photo-1570366583862-f91883984fde",
+      "credit": "Krisztian Tabori"
+    },
+    {
+      "id": "world-06",
+      "path": "/photos/world/laos-vale-estrada.jpg",
+      "alt": "Vale verde com estrada sinuosa",
+      "unsplashId": "photo-1772165054044-6b34e58cc1e2",
+      "credit": "Mayur Arvind"
+    },
+    {
+      "id": "world-07",
+      "path": "/photos/world/nz-estrada-neve.jpg",
+      "alt": "Estrada rumo a montanhas nevadas",
+      "unsplashId": "photo-1527663114068-0881cb89bc66",
+      "credit": "Casey Horner"
+    },
+    {
+      "id": "world-08",
+      "path": "/photos/world/nz-estrada-montanhas.jpg",
+      "alt": "Montanhas nevadas junto a uma estrada",
+      "unsplashId": "photo-1554629942-0c17bf68b884",
+      "credit": "Mads Schmidt Rasmussen"
+    },
+    {
+      "id": "world-09",
+      "path": "/photos/world/islandia-campo-montanha.jpg",
+      "alt": "Campo e montanha junto à água na Islândia",
+      "unsplashId": "photo-1519092437326-bfd121eb53ae",
+      "credit": "Josh Reid"
+    },
+    {
+      "id": "world-10",
+      "path": "/photos/world/islandia-estrada-falesia.jpg",
+      "alt": "Estrada de asfalto junto a falésia",
+      "unsplashId": "photo-1503104538136-7491acef4d5d",
+      "credit": "Rory Hennessey"
+    },
+    {
+      "id": "world-11",
+      "path": "/photos/world/islandia-estrada-montanha.jpg",
+      "alt": "Estrada de cimento junto a montanha",
+      "unsplashId": "photo-1613379293095-d81837c1502d",
+      "credit": "Tom Podmore"
+    },
+    {
+      "id": "world-12",
+      "path": "/photos/world/patagonia-lago-montanhas.jpg",
+      "alt": "Montanhas junto a um lago na Patagónia",
+      "unsplashId": "photo-1558517286-8a9cb0b8c793",
+      "credit": "Snowscat"
+    },
+    {
+      "id": "world-13",
+      "path": "/photos/world/patagonia-rio-glaciar.jpg",
+      "alt": "Montanhas nevadas sobre um rio e vegetação",
+      "unsplashId": "photo-1772171838855-96e0e49438fc",
+      "credit": "Samuel Quek"
+    },
+    {
+      "id": "world-14",
+      "path": "/photos/world/patagonia-glaciar.jpg",
+      "alt": "Glaciar no Parque Nacional Los Glaciares",
+      "unsplashId": "photo-1552751753-0fc84ae5b6c8",
+      "credit": "Hans-Jürgen Weinhardt"
+    },
+    {
+      "id": "world-15",
+      "path": "/photos/world/mongolia-iurte.jpg",
+      "alt": "Iurte solitária na estepe verde da Mongólia",
+      "unsplashId": "photo-1785042379212-af7cb35739d9",
+      "credit": "Kaitlin 99"
+    },
+    {
+      "id": "world-16",
+      "path": "/photos/world/mongolia-iurtes-planicie.jpg",
+      "alt": "Iurtes tradicionais numa vasta planície",
+      "unsplashId": "photo-1760776679643-0e28cbcd4214",
+      "credit": "C Cai"
+    },
+    {
+      "id": "world-17",
+      "path": "/photos/world/mongolia-estepe-montanhas.jpg",
+      "alt": "Estepe com montanhas nevadas ao fundo",
+      "unsplashId": "photo-1589654615616-6756a5653100",
+      "credit": "Bolatbek Gabiden"
+    },
+    {
+      "id": "world-18",
+      "path": "/photos/world/noruega-estrada-montanha.jpg",
+      "alt": "Estrada de asfalto junto a montanha na Noruega",
+      "unsplashId": "photo-1619117491206-fdf1558d6a52",
+      "credit": "Maria van Schoor"
+    },
+    {
+      "id": "world-19",
+      "path": "/photos/world/noruega-estrada-agua.jpg",
+      "alt": "Estrada vazia junto à água na Noruega",
+      "unsplashId": "photo-1511028931355-082bb4781053",
+      "credit": "Nicki Eliza Schinow"
+    },
+    {
+      "id": "world-20",
+      "path": "/photos/world/escocia-skye-estrada.jpg",
+      "alt": "Estrada sinuosa na Ilha de Skye",
+      "unsplashId": "photo-1476990789491-712b869b91a5",
+      "credit": "v2osk"
+    },
+    {
+      "id": "world-21",
+      "path": "/photos/world/escocia-kilchurn.jpg",
+      "alt": "Castelo de Kilchurn refletido no Loch Awe",
+      "unsplashId": "photo-1589489873423-d1745278a8f4",
+      "credit": "Connor Mollison"
+    },
+    {
+      "id": "world-22",
+      "path": "/photos/world/ladakh-estrada.jpg",
+      "alt": "Estrada junto a cordilheira em Ladaque",
+      "unsplashId": "photo-1617824077360-7a77db40aae1",
+      "credit": "Vatsal Bhatt"
+    },
+    {
+      "id": "world-23",
+      "path": "/photos/world/ladakh-rios-sangam.jpg",
+      "alt": "Confluência dos rios Indo e Zanskar em Ladaque",
+      "unsplashId": "photo-1619837374214-f5b9eb80876d",
+      "credit": "Prabhav Kashyap Godavarthy"
+    },
+    {
+      "id": "world-24",
+      "path": "/photos/world/ladakh-lago-turquesa.jpg",
+      "alt": "Lago turquesa rodeado de montanhas áridas",
+      "unsplashId": "photo-1773575133321-92249861395c",
+      "credit": "Paddma Sambhav"
+    },
+    {
+      "id": "world-25",
+      "path": "/photos/world/saara-dunas.jpg",
+      "alt": "Dunas de areia no deserto do Saara",
+      "unsplashId": "photo-1542401886-65d6c61db217",
+      "credit": "Wolfgang Hasselmann"
+    },
+    {
+      "id": "world-26",
+      "path": "/photos/world/marrocos-camelos.jpg",
+      "alt": "Camelos no deserto",
+      "unsplashId": "photo-1559586616-361e18714958",
+      "credit": "Carlos Leret"
+    }
+  ],
+  "portraits": [
+    {
+      "id": "portraits-01",
+      "path": "/photos/portraits/sorriso-camisola-bege.jpg",
+      "alt": "Homem sorridente junto a uma mota azul numa floresta",
+      "unsplashId": "photo-1789997622435-d68a8e4fce1c",
+      "credit": "Victor Melo"
+    },
+    {
+      "id": "portraits-02",
+      "path": "/photos/portraits/homem-casaco-escuro.jpg",
+      "alt": "Homem sorridente de casaco escuro junto à mota",
+      "unsplashId": "photo-1789997660038-1bdacc992f9f",
+      "credit": "Victor Melo"
+    },
+    {
+      "id": "portraits-03",
+      "path": "/photos/portraits/capacete-sorriso.jpg",
+      "alt": "Homem de capacete a sorrir para a câmara",
+      "unsplashId": "photo-1714015262711-f60a8759729c",
+      "credit": "Andrés Mendoza"
+    },
+    {
+      "id": "portraits-04",
+      "path": "/photos/portraits/capacete-sorrindo-camara.jpg",
+      "alt": "Homem de capacete a sorrir",
+      "unsplashId": "photo-1641537495767-d12e8e607cec",
+      "credit": "Alexey Demidov"
+    },
+    {
+      "id": "portraits-05",
+      "path": "/photos/portraits/mulher-casaco-couro.jpg",
+      "alt": "Mulher de casaco de couro sentada numa mota",
+      "unsplashId": "photo-1779212542813-00babf71ff02",
+      "credit": "Alex Shablo"
+    },
+    {
+      "id": "portraits-06",
+      "path": "/photos/portraits/mulher-mota-desportiva.jpg",
+      "alt": "Mulher numa mota desportiva na rua",
+      "unsplashId": "photo-1559913516-d47b38fab290",
+      "credit": "Zac Wolff"
+    },
+    {
+      "id": "portraits-07",
+      "path": "/photos/portraits/jovem-oculos-mota.jpg",
+      "alt": "Jovem de óculos de sol numa mota",
+      "unsplashId": "photo-1781106477764-4b05a9d9e955",
+      "credit": "Mohammad Al Jannat Rakin"
+    },
+    {
+      "id": "portraits-08",
+      "path": "/photos/portraits/homem-barba-ruiva.jpg",
+      "alt": "Homem de barba ruiva e chapéu",
+      "unsplashId": "photo-1677672939515-0f94f335304c",
+      "credit": "Angry._.Kat"
+    },
+    {
+      "id": "portraits-09",
+      "path": "/photos/portraits/homem-barba-oculos.jpg",
+      "alt": "Homem de barba e óculos numa mota",
+      "unsplashId": "photo-1648840464250-7d22434df9c7",
+      "credit": "Sandip Kalal"
+    },
+    {
+      "id": "portraits-10",
+      "path": "/photos/portraits/mulher-capacete-sorriso.jpg",
+      "alt": "Mulher sorridente de camisa branca com capacete preto",
+      "unsplashId": "photo-1581389331552-624c413b420e",
+      "credit": "Logan Weaver"
+    },
+    {
+      "id": "portraits-11",
+      "path": "/photos/portraits/mulher-ruiva-capacete.jpg",
+      "alt": "Mulher ruiva de capacete",
+      "unsplashId": "photo-1705523342114-3de719f8afbd",
+      "credit": "Viraj Upadhyay"
+    },
+    {
+      "id": "portraits-12",
+      "path": "/photos/portraits/homem-verde-sorriso.jpg",
+      "alt": "Homem sorridente de casaco verde",
+      "unsplashId": "photo-1598966739654-5e9a252d8c32",
+      "credit": "Ali Kazal"
+    },
+    {
+      "id": "portraits-13",
+      "path": "/photos/portraits/homem-chapeu-palha.jpg",
+      "alt": "Homem sorridente de chapéu de palha",
+      "unsplashId": "photo-1787780799165-6e8c1aed55e7",
+      "credit": "Christian Buehner"
+    }
+  ],
+  "camp-hotel": [
+    {
+      "id": "camp-hotel-01",
+      "path": "/photos/camp-hotel/tenda-laranja-arvores.jpg",
+      "alt": "Vista de dentro de uma tenda laranja para a floresta",
+      "unsplashId": "photo-1504280390367-361c6d9f38f4",
+      "credit": "Scott Goodwill"
+    },
+    {
+      "id": "camp-hotel-02",
+      "path": "/photos/camp-hotel/tenda-por-do-sol.jpg",
+      "alt": "Tenda montada na floresta ao pôr do sol",
+      "unsplashId": "photo-1631635589499-afd87d52bf64",
+      "credit": "Dave Hoefler"
+    },
+    {
+      "id": "camp-hotel-03",
+      "path": "/photos/camp-hotel/tendas-agua.jpg",
+      "alt": "Tendas montadas junto a um lago",
+      "unsplashId": "photo-1576176539998-0237d1ac6a85",
+      "credit": "Victor Larracuente"
+    },
+    {
+      "id": "camp-hotel-04",
+      "path": "/photos/camp-hotel/tenda-noite.jpg",
+      "alt": "Tenda castanha junto a árvores à noite",
+      "unsplashId": "photo-1537905569824-f89f14cceb68",
+      "credit": "Josh Hild"
+    },
+    {
+      "id": "camp-hotel-05",
+      "path": "/photos/camp-hotel/tenda-lago-turquesa.jpg",
+      "alt": "Tenda laranja junto a um lago turquesa",
+      "unsplashId": "photo-1788072746232-f78ac4753774",
+      "credit": "Hanna Lazar"
+    },
+    {
+      "id": "camp-hotel-06",
+      "path": "/photos/camp-hotel/tenda-topo-montanha.jpg",
+      "alt": "Tenda no topo de uma montanha com o sol ao fundo",
+      "unsplashId": "photo-1510312305653-8ed496efae75",
+      "credit": "Kevin Ianeselli"
+    },
+    {
+      "id": "camp-hotel-07",
+      "path": "/photos/camp-hotel/beliche-hostel.jpg",
+      "alt": "Beliche de metal preto num hostel",
+      "unsplashId": "photo-1555854877-bab0e564b8d5",
+      "credit": "Marcus Loke"
+    },
+    {
+      "id": "camp-hotel-08",
+      "path": "/photos/camp-hotel/dormitorio-janela.jpg",
+      "alt": "Quarto com vários beliches junto a uma janela",
+      "unsplashId": "photo-1709805619372-40de3f158e83",
+      "credit": "Zoshua Colah"
+    },
+    {
+      "id": "camp-hotel-09",
+      "path": "/photos/camp-hotel/dormitorio-luz.jpg",
+      "alt": "Dormitório com beliches e luz do sol",
+      "unsplashId": "photo-1768289269971-6171457bed13",
+      "credit": "Aditya Karande"
+    },
+    {
+      "id": "camp-hotel-10",
+      "path": "/photos/camp-hotel/cama-quarto.jpg",
+      "alt": "Cama com roupa de cama branca e cinzenta",
+      "unsplashId": "photo-1623625434462-e5e42318ae49",
+      "credit": "Alen Rojnić"
+    },
+    {
+      "id": "camp-hotel-11",
+      "path": "/photos/camp-hotel/fogueira-montanha.jpg",
+      "alt": "Fogueira junto a uma montanha",
+      "unsplashId": "photo-1533414417583-f0ab99151186",
+      "credit": "Courtnie Tosana"
+    },
+    {
+      "id": "camp-hotel-12",
+      "path": "/photos/camp-hotel/fogueira-pinheiros.jpg",
+      "alt": "Fogueira na floresta com montanha ao fundo",
+      "unsplashId": "photo-1623177738943-93ad69fff0f1",
+      "credit": "Brian Beckwith"
+    },
+    {
+      "id": "camp-hotel-13",
+      "path": "/photos/camp-hotel/fogueira-praia-por-do-sol.jpg",
+      "alt": "Fogueira na praia com o pôr do sol",
+      "unsplashId": "photo-1623281815088-50f84d7a220b",
+      "credit": "Jasper Gronewold"
+    },
+    {
+      "id": "camp-hotel-14",
+      "path": "/photos/camp-hotel/fogueira-colina.jpg",
+      "alt": "Fogueira numa colina",
+      "unsplashId": "photo-1556191327-3d630d25073d",
+      "credit": "Timon Wanner"
+    }
+  ],
+  "workshop-fuel": [
+    {
+      "id": "workshop-fuel-01",
+      "path": "/photos/workshop-fuel/mecanico-garagem.jpg",
+      "alt": "Homem a trabalhar numa mota na garagem",
+      "unsplashId": "photo-1636761358757-0a616eb9e17e",
+      "credit": "Angry._.Kat"
+    },
+    {
+      "id": "workshop-fuel-02",
+      "path": "/photos/workshop-fuel/reparacao-motor.jpg",
+      "alt": "Homem a reparar o motor de uma mota",
+      "unsplashId": "photo-1623220988124-bcd1bad9a408",
+      "credit": "Mufid Majnun"
+    },
+    {
+      "id": "workshop-fuel-03",
+      "path": "/photos/workshop-fuel/reparacao-oficina.jpg",
+      "alt": "Pessoa a trabalhar numa mota",
+      "unsplashId": "photo-1650569663338-f6921d483868",
+      "credit": "Mick Haupt"
+    },
+    {
+      "id": "workshop-fuel-04",
+      "path": "/photos/workshop-fuel/mota-em-reparacao.jpg",
+      "alt": "Mota a ser reparada numa oficina",
+      "unsplashId": "photo-1762604462286-472334549804",
+      "credit": "Kenny Letsoin"
+    },
+    {
+      "id": "workshop-fuel-05",
+      "path": "/photos/workshop-fuel/quadro-oficina.jpg",
+      "alt": "Quadro de mota a ser trabalhado numa garagem",
+      "unsplashId": "photo-1762604462368-aa69fdbb482e",
+      "credit": "Kenny Letsoin"
+    },
+    {
+      "id": "workshop-fuel-06",
+      "path": "/photos/workshop-fuel/limpar-capacete.jpg",
+      "alt": "Homem a limpar o capacete junto à mota",
+      "unsplashId": "photo-1578474005126-89909099fed6",
+      "credit": "Garin Chadwick"
+    },
+    {
+      "id": "workshop-fuel-07",
+      "path": "/photos/workshop-fuel/mota-garagem-maquina.jpg",
+      "alt": "Mota numa garagem junto a uma máquina",
+      "unsplashId": "photo-1650487371433-18b636d60138",
+      "credit": "NØRR FØTOGRAFIE"
+    },
+    {
+      "id": "workshop-fuel-08",
+      "path": "/photos/workshop-fuel/mota-vermelha-bomba.jpg",
+      "alt": "Mota vermelha à frente de uma bomba de gasolina",
+      "unsplashId": "photo-1726737575790-81d95d92754c",
+      "credit": "Dark Ace Studios"
+    },
+    {
+      "id": "workshop-fuel-09",
+      "path": "/photos/workshop-fuel/bomba-noite.jpg",
+      "alt": "Bomba de gasolina à noite",
+      "unsplashId": "photo-1768784210790-7630d85c059a",
+      "credit": "Olivier Wang"
+    },
+    {
+      "id": "workshop-fuel-10",
+      "path": "/photos/workshop-fuel/bomba-deserto.jpg",
+      "alt": "Posto de combustível com cobertura vermelha no deserto",
+      "unsplashId": "photo-1786108503363-4829ff5754c5",
+      "credit": "Aliaksei Lepik"
+    }
+  ]
+}
