@@ -1,14 +1,14 @@
 # RIDELOG — Every road tells a story
 
-Plataforma social de viagens de mota: diário de viagem com mapa, fotografias, avaliações de lugares, garagem, estatísticas e comunidade. MVP **100 % front-end**, sem backend, sem serviços pagos e sem API keys.
+A social platform for motorcycle travel: trip diary with maps, photos, place reviews, a garage, statistics and a community. This MVP is **100% front-end** — no backend, no paid services, no API keys.
 
-Cenário de demonstração: **Sean Slater (@seanontheroad)**, a explorar a Tailândia numa Honda CRF300L — *Lost in Thailand 🇹🇭*.
+Demo scenario: **Sean Slater (@seanontheroad)** riding through Thailand on a Honda CRF300L — *Lost in Thailand 🇹🇭*.
 
 ## Stack
 
 React 19 · TypeScript (strict) · Vite · Tailwind CSS v4 · React Router · Framer Motion · Lucide · React-Leaflet + OpenStreetMap · Zustand · React Hook Form + Zod · date-fns · Recharts · IndexedDB (`idb`) · PWA (`vite-plugin-pwa`) · Vitest.
 
-## Executar localmente
+## Run locally
 
 ```bash
 npm install
@@ -16,49 +16,58 @@ npm run dev       # http://localhost:5173
 npm run lint      # oxlint
 npm run test      # vitest
 npm run build     # tsc + vite build  -> dist/
-npm run preview   # servir o build
+npm run preview   # serve the production build
 ```
 
-Na página de login usa **“Experimentar como Sean”**. Contas de exemplo (ex.: `sean@ridelog.app`) aceitam a password `ridelog123` (autenticação simulada).
+On the login page use **"Try as Sean"**. Sample accounts (e.g. `sean@ridelog.app`) accept the password `ridelog123` (mock authentication).
 
-## Arquitetura
+## Languages
+
+English (default), Portuguese and Thai. Switch with the PT / EN / TH control in the sidebar or the landing page header; the choice is saved in `localStorage`.
+
+- UI strings live in `src/i18n/locales/*.ts` as `{ pt, en, th }` entries and are merged automatically. Use `t('key', { vars })` in components.
+- Dates and numbers follow the active language.
+- Demo content (posts, diaries, reviews) is written in English and is not translated.
+
+## Architecture
 
 ```
 src/
-  types/          modelo de domínio (Dataset, Trip, TripEntry, Post, Review…)
-  data/           seeds JSON (users, trips, tripEntries, places, reviews, posts…, routes.geojson)
+  types/          domain model (Dataset, Trip, TripEntry, Post, Review…)
+  data/           JSON seeds (users, trips, tripEntries, places, reviews, posts…, routes.geojson)
   repositories/   DataGateway (LocalGateway / RestGateway), seed loader, photoStore (IndexedDB)
-  services/       lógica de negócio pura: stats, currency, validation (Zod), backup, queries, feed, explore
-  stores/         Zustand: dataStore (ações + persistência), authStore (mock), uiStore (toasts/confirm)
-  components/     ui kit, layout, map, trips, feed, garage, reviews…
-  pages/          uma página por rota (lazy)
+  services/       pure business logic: stats, currency, validation (Zod), backup, queries, feed, explore
+  stores/         Zustand: dataStore (actions + persistence), authStore (mock), uiStore (toasts/confirm)
+  i18n/           translation helper + locale dictionaries
+  components/     UI kit, layout, map, trips, feed, garage, reviews…
+  pages/          one lazy-loaded page per route
 ```
 
-Separação UI / lógica: os componentes só leem do `useDb()` e escrevem através de ações do `dataStore`; a lógica de domínio (estatísticas, filtros, validação) vive em `services/` e é testada.
+UI and logic are kept apart: components read through `useDb()` and write through `dataStore` actions. Domain logic (statistics, filters, validation) lives in `services/` and is unit tested.
 
-## Persistência
+## Persistence
 
-- **Seeds**: os ficheiros `src/data/*.json` são o estado inicial. Uma app estática não consegue reescrevê-los; por isso, na primeira utilização são carregados e copiados para `localStorage` (`ridelog:dataset`, versionado por `DATA_VERSION`).
-- **Alterações** (posts, gostos, comentários, registos, despesas, avaliações…) persistem em `localStorage` (debounce) e sobrevivem ao refresh.
-- **Fotografias carregadas** pelo utilizador são comprimidas (≤1600 px) e guardadas em **IndexedDB**; os registos guardam a referência `idb:<id>`.
-- **Sessão** mock em `localStorage`; passwords de contas registadas guardam-se apenas como hash SHA-256 (nunca texto simples).
-- **Definições → Dados**: exportar JSON (inclui fotos locais), importar JSON (validação Zod + integridade referencial), repor dados de demonstração.
-- **Migração para API REST**: os stores dependem apenas da interface `DataGateway` (`src/repositories/gateway.ts`). Existe um esqueleto `RestGateway`; para o ativar basta trocar a instância exportada `gateway`. Os componentes não mudam.
+- **Seeds** — the files in `src/data/*.json` are the initial state. A static app cannot rewrite them, so on first use they are loaded and copied into `localStorage` (`ridelog:dataset`, versioned by `DATA_VERSION`). When `DATA_VERSION` increases, stored data from older versions is replaced by the fresh seed.
+- **Changes** (posts, likes, comments, diary entries, expenses, reviews…) are saved to `localStorage` (debounced) and survive a refresh.
+- **Uploaded photos** are compressed (max 1600 px) and stored in **IndexedDB**; records keep an `idb:<id>` reference.
+- **Session** is a mock stored in `localStorage`. Passwords of accounts created in the app are kept only as a SHA-256 hash, never as plain text.
+- **Settings → Data**: export JSON (includes local photos), import JSON (Zod validation + referential integrity checks), reset demo data.
+- **Moving to a REST API** — stores depend only on the `DataGateway` interface (`src/repositories/gateway.ts`). A `RestGateway` skeleton exists; swap the exported `gateway` instance to enable it. Components do not change.
 
-## Mapas
+## Maps
 
-React-Leaflet com tiles standard do OpenStreetMap, com atribuição visível (política de utilização do OSM respeitada: sem pré-carregamento em massa, sem cache offline de tiles). Percursos: GeoJSON local de demonstração quando existe; caso contrário a ligação entre paragens é identificada como **percurso aproximado**. Os quilómetros apresentados são sempre os **registados** nos momentos do diário — nunca distâncias em linha reta.
+React-Leaflet with standard OpenStreetMap tiles and visible attribution, following the OSM tile usage policy (no bulk prefetching, no offline tile caching). Routes come from a local demo GeoJSON when available; otherwise the line between stops is labelled **approximate route**. Distances shown are always the **recorded** kilometres from diary entries — never straight-line estimates.
 
-## PWA e offline
+## PWA and offline
 
-Manifest + ícones + service worker (app shell e fotografias locais em cache). Todos os dados e fotografias locais funcionam offline; os tiles do mapa exigem ligação.
+Web manifest, icons and a service worker (app shell and local photos cached). All local data and photos work offline; map tiles need a connection.
 
-## Publicar
+## Deploy
 
-**Vercel** — importar o repositório (framework Vite). `vercel.json` já reescreve todas as rotas para `index.html`.
+**Vercel** — import the repository (Vite framework preset). `vercel.json` rewrites every route to `index.html`, so deep links work after a refresh.
 
-**Netlify** — build `npm run build`, publish `dist`. `public/_redirects` (`/* /index.html 200`) trata das rotas SPA após refresh.
+**Netlify** — build command `npm run build`, publish directory `dist`. `public/_redirects` (`/* /index.html 200`) handles SPA routes.
 
-## Créditos
+## Credits
 
-Fotografias: Unsplash (licença Unsplash). Mapas © OpenStreetMap contributors. Taxas de câmbio **demonstrativas** (mock). Todos os utilizadores, viagens e textos são fictícios.
+Photos: Unsplash (Unsplash License). Maps © OpenStreetMap contributors. Exchange rates are **demonstration values** (mock). All users, trips and texts are fictional.
