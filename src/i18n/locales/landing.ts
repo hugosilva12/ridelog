@@ -41,6 +41,7 @@ const d: Dict = {
   'landing.createAccount': { pt: 'Criar conta', en: 'Create account', th: 'สร้างบัญชี' },
   'landing.trySean': { pt: 'Experimentar como Sean', en: 'Try as Sean', th: 'ลองเป็นฌอน' },
   'landing.footerDemo': { pt: 'Demo sem backend. Dados fictícios. Mapas © OpenStreetMap contributors. Fotografias Unsplash.', en: 'Backend-free demo. Fictional data. Maps © OpenStreetMap contributors. Photos from Unsplash.', th: 'เดโมไม่มีแบ็กเอนด์ ข้อมูลสมมติ แผนที่ © OpenStreetMap contributors รูปภาพจาก Unsplash' },
+  'landing.developedBy': { pt: 'Desenvolvido por Hugo', en: 'Developed by Hugo', th: 'พัฒนาโดย Hugo' },
   'landing.register': { pt: 'Registar', en: 'Sign up', th: 'สมัครสมาชิก' },
 
   'auth.tagline': { pt: 'A estrada é tua. A história também.', en: 'The road is yours. So is the story.', th: 'ถนนเป็นของคุณ เรื่องราวก็เช่นกัน' },

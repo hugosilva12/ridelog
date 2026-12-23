@@ -162,7 +162,7 @@ export default function Landing() {
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div><Logo light /><p className="mt-3 text-sm text-sand/60">Every road tells a story.</p></div>
           <nav className="flex flex-wrap gap-x-8 gap-y-2 text-sm" aria-label="Rodapé"><a href="#viagens" className="hover:text-orange">{t('landing.navTrips')}</a><a href="#mapa" className="hover:text-orange">{t('landing.navMap')}</a><Link to="/login" className="hover:text-orange">{t('landing.signIn')}</Link><Link to="/register" className="hover:text-orange">{t('landing.register')}</Link></nav>
-          <p className="max-w-xs text-xs text-sand/50">{t('landing.footerDemo')}</p>
+          <p className="max-w-xs text-xs text-sand/50">{t('landing.footerDemo')}<br /><span className="mt-1 inline-block font-semibold text-sand/80">{t('landing.developedBy')}</span></p>
         </div>
       </footer>
     </div>
